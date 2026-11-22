@@ -1,0 +1,27 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data: ApacheJIT has no stated license, so the CSV is not redistributed here.
+# Download it with the URL and SHA-256 in data/SOURCE.md.
+data/*.csv
+data/repos/
+
+# Papers: publisher PDFs are not redistributed (see papers/READING_GUIDE.md for citations).
+papers/*.pdf
+
+# Local tool settings
+.claude/
+
+# Personal planning notes (kept local only)
+SWE402_*.md
+
+# Model artifacts are rebuilt by the notebooks
+models/*.joblib
