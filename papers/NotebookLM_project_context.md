@@ -11,7 +11,7 @@
 ## What I am building
 RiskGate, a commit-risk review assistant.
 - A reviewer pastes a GitHub commit link into a web page (Streamlit).
-- The backend (FastAPI) fetches the commit from the GitHub API and computes single-commit change metrics: la, ld, nf, nd, ns, ent (fix only if its definition can be reproduced).
+- The backend (FastAPI) fetches the commit from the GitHub API and computes single-commit change metrics: la, ld, nf, nd, ns, ent. The `fix` column is NOT used: EDA showed it is an artifact of how the dataset was built (no fix=True before 2010; clean commits linked to bug fixes were removed), so it leaks the label. The `project` column is not used either (hadoop subproject names reveal the label).
 - A classifier trained on ApacheJIT predicts the probability that the commit is bug-inducing.
 - A LangGraph agent picks tools by request type: a document question uses retrieval only; a commit evaluation calls /predict, turns the top risk factors into a search query, and retrieves code review guidelines (Google eng-practices, OWASP Code Review Guide) with RAG.
 - A 3-zone gate: high-risk commits always go to human approval (web buttons first, Telegram as a thin extra channel); low-risk commits are saved automatically; in the gray zone a hosted judge model (Jev) can add human review within a +5% budget, never remove it. Approval creates a GitHub issue on a dummy repo.
