@@ -1,0 +1,94 @@
+{
+ "commit_id": "7bbb88ba4dfd58064d8be3f0a5405a639df9c07e",
+ "project": "apache/camel",
+ "repo": "apache/camel",
+ "year": 2014,
+ "csv": {
+  "la": 88.0,
+  "ld": 19.0,
+  "nf": 7.0,
+  "nd": 1.0,
+  "ns": 2.0,
+  "ent": 1.66057834525901
+ },
+ "parents": [
+  "2f856a6bf67ad994e48a950e4f6dc1e859e287b8"
+ ],
+ "author_time": "1405672605",
+ "commit_time": "1405755533",
+ "subject": "CAMEL-7364: Rest DSL allows to configure properties for rest configuration.",
+ "files_no_renames": [
+  {
+   "path": "camel-core/src/main/java/org/apache/camel/model/rest/RestConfigurationDefinition.java",
+   "added": 26,
+   "deleted": 16
+  },
+  {
+   "path": "camel-core/src/main/java/org/apache/camel/model/rest/RestPropertyDefinition.java",
+   "added": 52,
+   "deleted": 0
+  },
+  {
+   "path": "camel-core/src/main/resources/org/apache/camel/model/rest/jaxb.index",
+   "added": 1,
+   "deleted": 0
+  },
+  {
+   "path": "camel-core/src/test/java/org/apache/camel/component/rest/FromRestConfigurationTest.java",
+   "added": 2,
+   "deleted": 1
+  },
+  {
+   "path": "components/camel-spring/src/test/resources/org/apache/camel/component/rest/SpringFromRestConfigurationTest.xml",
+   "added": 3,
+   "deleted": 1
+  },
+  {
+   "path": "components/camel-test-blueprint/src/test/java/org/apache/camel/test/blueprint/component/rest/FromRestConfigurationTest.java",
+   "added": 1,
+   "deleted": 0
+  },
+  {
+   "path": "components/camel-test-blueprint/src/test/resources/org/apache/camel/test/blueprint/component/rest/FromRestConfigurationTest.xml",
+   "added": 3,
+   "deleted": 1
+  }
+ ],
+ "files_renames": [
+  {
+   "path": "camel-core/src/main/java/org/apache/camel/model/rest/RestConfigurationDefinition.java",
+   "added": 26,
+   "deleted": 16
+  },
+  {
+   "path": "camel-core/src/main/java/org/apache/camel/model/rest/RestPropertyDefinition.java",
+   "added": 52,
+   "deleted": 0
+  },
+  {
+   "path": "camel-core/src/main/resources/org/apache/camel/model/rest/jaxb.index",
+   "added": 1,
+   "deleted": 0
+  },
+  {
+   "path": "camel-core/src/test/java/org/apache/camel/component/rest/FromRestConfigurationTest.java",
+   "added": 2,
+   "deleted": 1
+  },
+  {
+   "path": "components/camel-spring/src/test/resources/org/apache/camel/component/rest/SpringFromRestConfigurationTest.xml",
+   "added": 3,
+   "deleted": 1
+  },
+  {
+   "path": "components/camel-test-blueprint/src/test/java/org/apache/camel/test/blueprint/component/rest/FromRestConfigurationTest.java",
+   "added": 1,
+   "deleted": 0
+  },
+  {
+   "path": "components/camel-test-blueprint/src/test/resources/org/apache/camel/test/blueprint/component/rest/FromRestConfigurationTest.xml",
+   "added": 3,
+   "deleted": 1
+  }
+ ]
+}

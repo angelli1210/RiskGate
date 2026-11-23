@@ -1,0 +1,54 @@
+{
+ "commit_id": "1ce8b0ddfbbd7a2723bb5e8af44cad2482e1edbb",
+ "project": "apache/cassandra",
+ "repo": "apache/cassandra",
+ "year": 2011,
+ "csv": {
+  "la": 17.0,
+  "ld": 2.0,
+  "nf": 3.0,
+  "nd": 2.0,
+  "ns": 3.0,
+  "ent": 0.9132829641650992
+ },
+ "parents": [
+  "afeeefabeacb8ac53095efdbc6b7e05c94480cb3"
+ ],
+ "author_time": "1315426058",
+ "commit_time": "1315426058",
+ "subject": "Fix inconsistency of the CLI syntax when {} should be used instead of [{}] patch by Jake Luciani; reviewed by Pavel Yaskevich for CASSANDRA-3119",
+ "files_no_renames": [
+  {
+   "path": "CHANGES.txt",
+   "added": 2,
+   "deleted": 1
+  },
+  {
+   "path": "src/java/org/apache/cassandra/cli/CliClient.java",
+   "added": 14,
+   "deleted": 1
+  },
+  {
+   "path": "test/unit/org/apache/cassandra/cli/CliTest.java",
+   "added": 1,
+   "deleted": 0
+  }
+ ],
+ "files_renames": [
+  {
+   "path": "CHANGES.txt",
+   "added": 2,
+   "deleted": 1
+  },
+  {
+   "path": "src/java/org/apache/cassandra/cli/CliClient.java",
+   "added": 14,
+   "deleted": 1
+  },
+  {
+   "path": "test/unit/org/apache/cassandra/cli/CliTest.java",
+   "added": 1,
+   "deleted": 0
+  }
+ ]
+}

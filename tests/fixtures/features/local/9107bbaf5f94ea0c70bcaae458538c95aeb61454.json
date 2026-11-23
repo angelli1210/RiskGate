@@ -1,0 +1,114 @@
+{
+ "commit_id": "9107bbaf5f94ea0c70bcaae458538c95aeb61454",
+ "project": "apache/zookeeper",
+ "repo": "apache/zookeeper",
+ "year": 2009,
+ "csv": {
+  "la": 81.0,
+  "ld": 23.0,
+  "nf": 9.0,
+  "nd": 4.0,
+  "ns": 2.0,
+  "ent": 2.51922596188425
+ },
+ "parents": [
+  "d3bed4d6ff788cd800aca503d9d6a57e0cf75da9"
+ ],
+ "author_time": "1249601012",
+ "commit_time": "1249601012",
+ "subject": "ZOOKEEPER-484.  Clients get SESSION MOVED exception when switching from follower to a leader. (mahadev)",
+ "files_no_renames": [
+  {
+   "path": "CHANGES.txt",
+   "added": 3,
+   "deleted": 0
+  },
+  {
+   "path": "src/java/main/org/apache/zookeeper/server/NIOServerCnxn.java",
+   "added": 2,
+   "deleted": 5
+  },
+  {
+   "path": "src/java/main/org/apache/zookeeper/server/PrepRequestProcessor.java",
+   "added": 1,
+   "deleted": 1
+  },
+  {
+   "path": "src/java/main/org/apache/zookeeper/server/ServerCnxn.java",
+   "added": 4,
+   "deleted": 0
+  },
+  {
+   "path": "src/java/main/org/apache/zookeeper/server/ZooKeeperServer.java",
+   "added": 11,
+   "deleted": 0
+  },
+  {
+   "path": "src/java/main/org/apache/zookeeper/server/quorum/FollowerHandler.java",
+   "added": 3,
+   "deleted": 0
+  },
+  {
+   "path": "src/java/main/org/apache/zookeeper/server/quorum/LeaderZooKeeperServer.java",
+   "added": 3,
+   "deleted": 5
+  },
+  {
+   "path": "src/java/test/org/apache/zookeeper/test/QuorumTest.java",
+   "added": 37,
+   "deleted": 0
+  },
+  {
+   "path": "src/java/test/org/apache/zookeeper/test/SessionTest.java",
+   "added": 17,
+   "deleted": 12
+  }
+ ],
+ "files_renames": [
+  {
+   "path": "CHANGES.txt",
+   "added": 3,
+   "deleted": 0
+  },
+  {
+   "path": "src/java/main/org/apache/zookeeper/server/NIOServerCnxn.java",
+   "added": 2,
+   "deleted": 5
+  },
+  {
+   "path": "src/java/main/org/apache/zookeeper/server/PrepRequestProcessor.java",
+   "added": 1,
+   "deleted": 1
+  },
+  {
+   "path": "src/java/main/org/apache/zookeeper/server/ServerCnxn.java",
+   "added": 4,
+   "deleted": 0
+  },
+  {
+   "path": "src/java/main/org/apache/zookeeper/server/ZooKeeperServer.java",
+   "added": 11,
+   "deleted": 0
+  },
+  {
+   "path": "src/java/main/org/apache/zookeeper/server/quorum/FollowerHandler.java",
+   "added": 3,
+   "deleted": 0
+  },
+  {
+   "path": "src/java/main/org/apache/zookeeper/server/quorum/LeaderZooKeeperServer.java",
+   "added": 3,
+   "deleted": 5
+  },
+  {
+   "path": "src/java/test/org/apache/zookeeper/test/QuorumTest.java",
+   "added": 37,
+   "deleted": 0
+  },
+  {
+   "path": "src/java/test/org/apache/zookeeper/test/SessionTest.java",
+   "added": 17,
+   "deleted": 12
+  }
+ ]
+}

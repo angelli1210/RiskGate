@@ -1,0 +1,54 @@
+{
+ "commit_id": "6eacc0de303e4d29e083b89c1f53615c1dfa291e",
+ "project": "apache/kafka",
+ "repo": "apache/kafka",
+ "year": 2016,
+ "csv": {
+  "la": 42.0,
+  "ld": 0.0,
+  "nf": 3.0,
+  "nd": 2.0,
+  "ns": 1.0,
+  "ent": 1.5347890105350301
+ },
+ "parents": [
+  "fd6efbe0b7f18beb506f112350b30b7209a2f5cc"
+ ],
+ "author_time": "1458077542",
+ "commit_time": "1458077542",
+ "subject": "KAFKA-3260 - Added SourceTask.commitRecord",
+ "files_no_renames": [
+  {
+   "path": "connect/api/src/main/java/org/apache/kafka/connect/source/SourceTask.java",
+   "added": 16,
+   "deleted": 0
+  },
+  {
+   "path": "connect/runtime/src/main/java/org/apache/kafka/connect/runtime/WorkerSourceTask.java",
+   "added": 9,
+   "deleted": 0
+  },
+  {
+   "path": "connect/runtime/src/test/java/org/apache/kafka/connect/runtime/WorkerSourceTaskTest.java",
+   "added": 17,
+   "deleted": 0
+  }
+ ],
+ "files_renames": [
+  {
+   "path": "connect/api/src/main/java/org/apache/kafka/connect/source/SourceTask.java",
+   "added": 16,
+   "deleted": 0
+  },
+  {
+   "path": "connect/runtime/src/main/java/org/apache/kafka/connect/runtime/WorkerSourceTask.java",
+   "added": 9,
+   "deleted": 0
+  },
+  {
+   "path": "connect/runtime/src/test/java/org/apache/kafka/connect/runtime/WorkerSourceTaskTest.java",
+   "added": 17,
+   "deleted": 0
+  }
+ ]
+}

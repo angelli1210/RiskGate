@@ -1,0 +1,279 @@
+{
+ "commit_id": "7c1a29be35bd1d125a0dfec5a87af78c87a64b20",
+ "project": "apache/ignite",
+ "repo": "apache/ignite",
+ "year": 2015,
+ "csv": {
+  "la": 1177.0,
+  "ld": 762.0,
+  "nf": 25.0,
+  "nd": 9.0,
+  "ns": 1.0,
+  "ent": 3.99153349892336
+ },
+ "parents": [
+  "fe50f546169b6768b629d2a44675b9231437563a"
+ ],
+ "author_time": "1422802081",
+ "commit_time": "1422802081",
+ "subject": "# IGNITE-32: reworked db metadata parser to use dialect.",
+ "files_no_renames": [
+  {
+   "path": "modules/core/src/main/java/org/apache/ignite/cache/query/CacheQueryTableColumnMetadata.java",
+   "added": 143,
+   "deleted": 0
+  },
+  {
+   "path": "modules/core/src/main/java/org/apache/ignite/cache/query/CacheQueryTableMetadata.java",
+   "added": 134,
+   "deleted": 0
+  },
+  {
+   "path": "modules/core/src/main/java/org/apache/ignite/cache/query/CacheQueryTypeDescriptor.java",
+   "added": 0,
+   "deleted": 135
+  },
+  {
+   "path": "modules/core/src/main/java/org/apache/ignite/cache/query/CacheQueryTypeMetadata.java",
+   "added": 38,
+   "deleted": 105
+  },
+  {
+   "path": "modules/core/src/main/java/org/apache/ignite/cache/store/jdbc/JdbcCacheStore.java",
+   "added": 51,
+   "deleted": 46
+  },
+  {
+   "path": "modules/core/src/main/java/org/apache/ignite/cache/store/jdbc/JdbcPojoCacheStore.java",
+   "added": 11,
+   "deleted": 9
+  },
+  {
+   "path": "modules/core/src/test/config/store/jdbc/Ignite.xml",
+   "added": 8,
+   "deleted": 8
+  },
+  {
+   "path": "modules/schema-load/pom.xml",
+   "added": 1,
+   "deleted": 0
+  },
+  {
+   "path": "modules/schema-load/src/main/java/org/apache/ignite/schema/generator/XmlGenerator.java",
+   "added": 54,
+   "deleted": 68
+  },
+  {
+   "path": "modules/schema-load/src/main/java/org/apache/ignite/schema/model/PojoDescriptor.java",
+   "added": 171,
+   "deleted": 77
+  },
+  {
+   "path": "modules/schema-load/src/main/java/org/apache/ignite/schema/model/PojoField.java",
+   "added": 65,
+   "deleted": 97
+  },
+  {
+   "path": "modules/schema-load/src/main/java/org/apache/ignite/schema/parser/DatabaseMetadataParser.java",
+   "added": 80,
+   "deleted": 225
+  },
+  {
+   "path": "modules/schema-load/src/main/java/org/apache/ignite/schema/parser/DbColumn.java",
+   "added": 76,
+   "deleted": 0
+  },
+  {
+   "path": "modules/schema-load/src/main/java/org/apache/ignite/schema/parser/DbIndex.java",
+   "added": 39,
+   "deleted": 0
+  },
+  {
+   "path": "modules/schema-load/src/main/java/org/apache/ignite/schema/parser/DbTable.java",
+   "added": 98,
+   "deleted": 0
+  },
+  {
+   "path": "modules/schema-load/src/main/java/org/apache/ignite/schema/parser/dialect/DB2MetadataDialect.java",
+   "added": 30,
+   "deleted": 0
+  },
+  {
+   "path": "modules/schema-load/src/main/java/org/apache/ignite/schema/parser/dialect/DatabaseMetadataDialect.java",
+   "added": 45,
+   "deleted": 0
+  },
+  {
+   "path": "modules/schema-load/src/main/java/org/apache/ignite/schema/parser/dialect/JdbcMetadataDialect.java",
+   "added": 115,
+   "deleted": 0
+  },
+  {
+   "path": "modules/schema-load/src/main/java/org/apache/ignite/schema/parser/dialect/OracleMetadataDialect.java",
+   "added": 33,
+   "deleted": 0
+  },
+  {
+   "path": "modules/schema-load/src/main/java/org/apache/ignite/schema/ui/MessageBox.java",
+   "added": 3,
+   "deleted": 9
+  },
+  {
+   "path": "modules/schema-load/src/main/java/org/apache/ignite/schema/ui/SchemaLoadApp.java",
+   "added": 20,
+   "deleted": 18
+  },
+  {
+   "path": "modules/schema-load/src/test/java/org/apache/ignite/schema/load/BaseSchemaLoaderSelfTest.java",
+   "added": 6,
+   "deleted": 7
+  },
+  {
+   "path": "modules/schema-load/src/test/java/org/apache/ignite/schema/load/generator/PojoGeneratorSelfTest.java",
+   "added": 1,
+   "deleted": 1
+  },
+  {
+   "path": "modules/schema-load/src/test/java/org/apache/ignite/schema/load/generator/XmlGeneratorSelfTest.java",
+   "added": 5,
+   "deleted": 7
+  },
+  {
+   "path": "modules/schema-load/src/test/java/org/apache/ignite/schema/load/model/Ignite.xml",
+   "added": 32,
+   "deleted": 32
+  },
+  {
+   "path": "modules/schema-load/src/test/java/org/apache/ignite/schema/load/parser/DbMetadataParserSelfTest.java",
+   "added": 2,
+   "deleted": 2
+  }
+ ],
+ "files_renames": [
+  {
+   "path": "modules/core/src/main/java/org/apache/ignite/cache/query/{CacheQueryTypeDescriptor.java => CacheQueryTableColumnMetadata.java}",
+   "added": 59,
+   "deleted": 51
+  },
+  {
+   "path": "modules/core/src/main/java/org/apache/ignite/cache/query/CacheQueryTableMetadata.java",
+   "added": 134,
+   "deleted": 0
+  },
+  {
+   "path": "modules/core/src/main/java/org/apache/ignite/cache/query/CacheQueryTypeMetadata.java",
+   "added": 38,
+   "deleted": 105
+  },
+  {
+   "path": "modules/core/src/main/java/org/apache/ignite/cache/store/jdbc/JdbcCacheStore.java",
+   "added": 51,
+   "deleted": 46
+  },
+  {
+   "path": "modules/core/src/main/java/org/apache/ignite/cache/store/jdbc/JdbcPojoCacheStore.java",
+   "added": 11,
+   "deleted": 9
+  },
+  {
+   "path": "modules/core/src/test/config/store/jdbc/Ignite.xml",
+   "added": 8,
+   "deleted": 8
+  },
+  {
+   "path": "modules/schema-load/pom.xml",
+   "added": 1,
+   "deleted": 0
+  },
+  {
+   "path": "modules/schema-load/src/main/java/org/apache/ignite/schema/generator/XmlGenerator.java",
+   "added": 54,
+   "deleted": 68
+  },
+  {
+   "path": "modules/schema-load/src/main/java/org/apache/ignite/schema/model/PojoDescriptor.java",
+   "added": 171,
+   "deleted": 77
+  },
+  {
+   "path": "modules/schema-load/src/main/java/org/apache/ignite/schema/model/PojoField.java",
+   "added": 65,
+   "deleted": 97
+  },
+  {
+   "path": "modules/schema-load/src/main/java/org/apache/ignite/schema/parser/DatabaseMetadataParser.java",
+   "added": 80,
+   "deleted": 225
+  },
+  {
+   "path": "modules/schema-load/src/main/java/org/apache/ignite/schema/parser/DbColumn.java",
+   "added": 76,
+   "deleted": 0
+  },
+  {
+   "path": "modules/schema-load/src/main/java/org/apache/ignite/schema/parser/DbIndex.java",
+   "added": 39,
+   "deleted": 0
+  },
+  {
+   "path": "modules/schema-load/src/main/java/org/apache/ignite/schema/parser/DbTable.java",
+   "added": 98,
+   "deleted": 0
+  },
+  {
+   "path": "modules/schema-load/src/main/java/org/apache/ignite/schema/parser/dialect/DB2MetadataDialect.java",
+   "added": 30,
+   "deleted": 0
+  },
+  {
+   "path": "modules/schema-load/src/main/java/org/apache/ignite/schema/parser/dialect/DatabaseMetadataDialect.java",
+   "added": 45,
+   "deleted": 0
+  },
+  {
+   "path": "modules/schema-load/src/main/java/org/apache/ignite/schema/parser/dialect/JdbcMetadataDialect.java",
+   "added": 115,
+   "deleted": 0
+  },
+  {
+   "path": "modules/schema-load/src/main/java/org/apache/ignite/schema/parser/dialect/OracleMetadataDialect.java",
+   "added": 33,
+   "deleted": 0
+  },
+  {
+   "path": "modules/schema-load/src/main/java/org/apache/ignite/schema/ui/MessageBox.java",
+   "added": 3,
+   "deleted": 9
+  },
+  {
+   "path": "modules/schema-load/src/main/java/org/apache/ignite/schema/ui/SchemaLoadApp.java",
+   "added": 20,
+   "deleted": 18
+  },
+  {
+   "path": "modules/schema-load/src/test/java/org/apache/ignite/schema/load/BaseSchemaLoaderSelfTest.java",
+   "added": 6,
+   "deleted": 7
+  },
+  {
+   "path": "modules/schema-load/src/test/java/org/apache/ignite/schema/load/generator/PojoGeneratorSelfTest.java",
+   "added": 1,
+   "deleted": 1
+  },
+  {
+   "path": "modules/schema-load/src/test/java/org/apache/ignite/schema/load/generator/XmlGeneratorSelfTest.java",
+   "added": 5,
+   "deleted": 7
+  },
+  {
+   "path": "modules/schema-load/src/test/java/org/apache/ignite/schema/load/model/Ignite.xml",
+   "added": 32,
+   "deleted": 32
+  },
+  {
+   "path": "modules/schema-load/src/test/java/org/apache/ignite/schema/load/parser/DbMetadataParserSelfTest.java",
+   "added": 2,
+   "deleted": 2
+  }
+ ]
+}

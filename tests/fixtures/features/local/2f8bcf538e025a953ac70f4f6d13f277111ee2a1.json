@@ -1,0 +1,44 @@
+{
+ "commit_id": "2f8bcf538e025a953ac70f4f6d13f277111ee2a1",
+ "project": "apache/flink",
+ "repo": "apache/flink",
+ "year": 2015,
+ "csv": {
+  "la": 202.0,
+  "ld": 0.0,
+  "nf": 2.0,
+  "nd": 1.0,
+  "ns": 1.0,
+  "ent": 0.9880162151534648
+ },
+ "parents": [
+  "99105109c681906d3cbc3479fcd7a77ea51fbbc7"
+ ],
+ "author_time": "1441512912",
+ "commit_time": "1441629991",
+ "subject": "[FLINK-2626] [core] Add an average accumulator",
+ "files_no_renames": [
+  {
+   "path": "flink-core/src/main/java/org/apache/flink/api/common/accumulators/AverageAccumulator.java",
+   "added": 88,
+   "deleted": 0
+  },
+  {
+   "path": "flink-core/src/test/java/org/apache/flink/api/common/accumulators/AverageAccumulatorTest.java",
+   "added": 114,
+   "deleted": 0
+  }
+ ],
+ "files_renames": [
+  {
+   "path": "flink-core/src/main/java/org/apache/flink/api/common/accumulators/AverageAccumulator.java",
+   "added": 88,
+   "deleted": 0
+  },
+  {
+   "path": "flink-core/src/test/java/org/apache/flink/api/common/accumulators/AverageAccumulatorTest.java",
+   "added": 114,
+   "deleted": 0
+  }
+ ]
+}

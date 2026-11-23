@@ -1,0 +1,54 @@
+{
+ "commit_id": "ea42012ef16e78c1be30a1516303a2081f8db0cd",
+ "project": "apache/activemq",
+ "repo": "apache/activemq",
+ "year": 2007,
+ "csv": {
+  "la": 42.0,
+  "ld": 1.0,
+  "nf": 3.0,
+  "nd": 2.0,
+  "ns": 1.0,
+  "ent": 0.7372630092079079
+ },
+ "parents": [
+  "0ae6a1d6aa30d3840cbe183f64ec26ed5ce81446"
+ ],
+ "author_time": "1173790039",
+ "commit_time": "1173790039",
+ "subject": "added a file: based handler for the broker factory",
+ "files_no_renames": [
+  {
+   "path": "activemq-core/src/main/java/org/apache/activemq/xbean/FileXBeanBrokerFactory.java",
+   "added": 36,
+   "deleted": 0
+  },
+  {
+   "path": "activemq-core/src/main/java/org/apache/activemq/xbean/XBeanBrokerFactory.java",
+   "added": 5,
+   "deleted": 1
+  },
+  {
+   "path": "activemq-core/src/main/resources/META-INF/services/org/apache/activemq/broker/file",
+   "added": 1,
+   "deleted": 0
+  }
+ ],
+ "files_renames": [
+  {
+   "path": "activemq-core/src/main/java/org/apache/activemq/xbean/FileXBeanBrokerFactory.java",
+   "added": 36,
+   "deleted": 0
+  },
+  {
+   "path": "activemq-core/src/main/java/org/apache/activemq/xbean/XBeanBrokerFactory.java",
+   "added": 5,
+   "deleted": 1
+  },
+  {
+   "path": "activemq-core/src/main/resources/META-INF/services/org/apache/activemq/broker/file",
+   "added": 1,
+   "deleted": 0
+  }
+ ]
+}

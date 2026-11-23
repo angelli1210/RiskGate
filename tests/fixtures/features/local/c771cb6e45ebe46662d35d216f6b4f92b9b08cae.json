@@ -1,0 +1,84 @@
+{
+ "commit_id": "c771cb6e45ebe46662d35d216f6b4f92b9b08cae",
+ "project": "apache/camel",
+ "repo": "apache/camel",
+ "year": 2010,
+ "csv": {
+  "la": 172.0,
+  "ld": 61.0,
+  "nf": 6.0,
+  "nd": 1.0,
+  "ns": 2.0,
+  "ent": 1.8904870491912904
+ },
+ "parents": [
+  "5ed0a01218e4301c463ed5f655e4937925ce6c13"
+ ],
+ "author_time": "1292838513",
+ "commit_time": "1292838513",
+ "subject": "[CAMEL-3253] camel-blueprint: support for errorHandler",
+ "files_no_renames": [
+  {
+   "path": "components/camel-blueprint/src/main/java/org/apache/camel/blueprint/CamelContextFactoryBean.java",
+   "added": 1,
+   "deleted": 1
+  },
+  {
+   "path": "components/camel-blueprint/src/main/java/org/apache/camel/blueprint/CamelErrorHandlerFactoryBean.java",
+   "added": 113,
+   "deleted": 0
+  },
+  {
+   "path": "components/camel-blueprint/src/main/java/org/apache/camel/blueprint/ErrorHandlerDefinition.java",
+   "added": 0,
+   "deleted": 57
+  },
+  {
+   "path": "components/camel-blueprint/src/main/resources/org/apache/camel/blueprint/jaxb.index",
+   "added": 2,
+   "deleted": 1
+  },
+  {
+   "path": "tests/camel-itest-osgi/src/test/java/org/apache/camel/itest/osgi/blueprint/CamelBlueprintTest.java",
+   "added": 25,
+   "deleted": 2
+  },
+  {
+   "path": "tests/camel-itest-osgi/src/test/resources/org/apache/camel/itest/osgi/blueprint/blueprint-14.xml",
+   "added": 31,
+   "deleted": 0
+  }
+ ],
+ "files_renames": [
+  {
+   "path": "components/camel-blueprint/src/main/java/org/apache/camel/blueprint/CamelContextFactoryBean.java",
+   "added": 1,
+   "deleted": 1
+  },
+  {
+   "path": "components/camel-blueprint/src/main/java/org/apache/camel/blueprint/CamelErrorHandlerFactoryBean.java",
+   "added": 113,
+   "deleted": 0
+  },
+  {
+   "path": "components/camel-blueprint/src/main/java/org/apache/camel/blueprint/ErrorHandlerDefinition.java",
+   "added": 0,
+   "deleted": 57
+  },
+  {
+   "path": "components/camel-blueprint/src/main/resources/org/apache/camel/blueprint/jaxb.index",
+   "added": 2,
+   "deleted": 1
+  },
+  {
+   "path": "tests/camel-itest-osgi/src/test/java/org/apache/camel/itest/osgi/blueprint/CamelBlueprintTest.java",
+   "added": 25,
+   "deleted": 2
+  },
+  {
+   "path": "tests/camel-itest-osgi/src/test/resources/org/apache/camel/itest/osgi/blueprint/blueprint-14.xml",
+   "added": 31,
+   "deleted": 0
+  }
+ ]
+}

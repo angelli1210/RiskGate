@@ -1,0 +1,64 @@
+{
+ "commit_id": "c66c3ac6bf9f63177279feec3f2917e4b882e2bc",
+ "project": "apache/hadoop-mapreduce",
+ "repo": "apache/hadoop",
+ "year": 2015,
+ "csv": {
+  "la": 370.0,
+  "ld": 309.0,
+  "nf": 4.0,
+  "nd": 2.0,
+  "ns": 1.0,
+  "ent": 1.04690086780932
+ },
+ "parents": [
+  "ed70fa142cabdbc1065e4dbbc95e99c8850c4751"
+ ],
+ "author_time": "1425508927",
+ "commit_time": "1425508927",
+ "subject": "MAPREDUCE-6267. Refactor JobSubmitter#copyAndConfigureFiles into it's own class. (Chris Trezzo via kasha)",
+ "files_no_renames": [
+  {
+   "path": "hadoop-mapreduce-project/CHANGES.txt",
+   "added": 3,
+   "deleted": 0
+  },
+  {
+   "path": "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-core/src/main/java/org/apache/hadoop/mapreduce/Job.java",
+   "added": 1,
+   "deleted": 0
+  },
+  {
+   "path": "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-core/src/main/java/org/apache/hadoop/mapreduce/JobResourceUploader.java",
+   "added": 363,
+   "deleted": 0
+  },
+  {
+   "path": "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-core/src/main/java/org/apache/hadoop/mapreduce/JobSubmitter.java",
+   "added": 3,
+   "deleted": 309
+  }
+ ],
+ "files_renames": [
+  {
+   "path": "hadoop-mapreduce-project/CHANGES.txt",
+   "added": 3,
+   "deleted": 0
+  },
+  {
+   "path": "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-core/src/main/java/org/apache/hadoop/mapreduce/Job.java",
+   "added": 1,
+   "deleted": 0
+  },
+  {
+   "path": "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-core/src/main/java/org/apache/hadoop/mapreduce/JobResourceUploader.java",
+   "added": 363,
+   "deleted": 0
+  },
+  {
+   "path": "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-core/src/main/java/org/apache/hadoop/mapreduce/JobSubmitter.java",
+   "added": 3,
+   "deleted": 309
+  }
+ ]
+}

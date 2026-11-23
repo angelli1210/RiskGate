@@ -1,0 +1,104 @@
+{
+ "commit_id": "98bc5f32c42b047e6d5f92c044eac7c631abf124",
+ "project": "apache/zeppelin",
+ "repo": "apache/zeppelin",
+ "year": 2013,
+ "csv": {
+  "la": 462.0,
+  "ld": 81.0,
+  "nf": 8.0,
+  "nd": 2.0,
+  "ns": 1.0,
+  "ent": 2.4560836083344904
+ },
+ "parents": [
+  "96c792c295a4bd9ce6cfd0d46f6512b1446b5000"
+ ],
+ "author_time": "1381997506",
+ "commit_time": "1381997506",
+ "subject": "Implement ZQL class",
+ "files_no_renames": [
+  {
+   "path": "zeppelin-core/src/main/java/com/nflabs/zeppelin/util/Util.java",
+   "added": 104,
+   "deleted": 0
+  },
+  {
+   "path": "zeppelin-core/src/main/java/com/nflabs/zeppelin/zql/L.java",
+   "added": 15,
+   "deleted": 9
+  },
+  {
+   "path": "zeppelin-core/src/main/java/com/nflabs/zeppelin/zql/Q.java",
+   "added": 8,
+   "deleted": 1
+  },
+  {
+   "path": "zeppelin-core/src/main/java/com/nflabs/zeppelin/zql/Z.java",
+   "added": 2,
+   "deleted": 71
+  },
+  {
+   "path": "zeppelin-core/src/main/java/com/nflabs/zeppelin/zql/ZQL.java",
+   "added": 196,
+   "deleted": 0
+  },
+  {
+   "path": "zeppelin-core/src/main/java/com/nflabs/zeppelin/zql/ZQLException.java",
+   "added": 12,
+   "deleted": 0
+  },
+  {
+   "path": "zeppelin-core/src/test/java/com/nflabs/zeppelin/util/UtilTest.java",
+   "added": 27,
+   "deleted": 0
+  },
+  {
+   "path": "zeppelin-core/src/test/java/com/nflabs/zeppelin/zql/ZQLTest.java",
+   "added": 98,
+   "deleted": 0
+  }
+ ],
+ "files_renames": [
+  {
+   "path": "zeppelin-core/src/main/java/com/nflabs/zeppelin/util/Util.java",
+   "added": 104,
+   "deleted": 0
+  },
+  {
+   "path": "zeppelin-core/src/main/java/com/nflabs/zeppelin/zql/L.java",
+   "added": 15,
+   "deleted": 9
+  },
+  {
+   "path": "zeppelin-core/src/main/java/com/nflabs/zeppelin/zql/Q.java",
+   "added": 8,
+   "deleted": 1
+  },
+  {
+   "path": "zeppelin-core/src/main/java/com/nflabs/zeppelin/zql/Z.java",
+   "added": 2,
+   "deleted": 71
+  },
+  {
+   "path": "zeppelin-core/src/main/java/com/nflabs/zeppelin/zql/ZQL.java",
+   "added": 196,
+   "deleted": 0
+  },
+  {
+   "path": "zeppelin-core/src/main/java/com/nflabs/zeppelin/zql/ZQLException.java",
+   "added": 12,
+   "deleted": 0
+  },
+  {
+   "path": "zeppelin-core/src/test/java/com/nflabs/zeppelin/util/UtilTest.java",
+   "added": 27,
+   "deleted": 0
+  },
+  {
+   "path": "zeppelin-core/src/test/java/com/nflabs/zeppelin/zql/ZQLTest.java",
+   "added": 98,
+   "deleted": 0
+  }
+ ]
+}

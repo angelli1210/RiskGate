@@ -1,0 +1,104 @@
+{
+ "commit_id": "bd23f0053f759d902c6ab697bdf7be7143e07fae",
+ "project": "apache/hive",
+ "repo": "apache/hive",
+ "year": 2014,
+ "csv": {
+  "la": 890.0,
+  "ld": 2.0,
+  "nf": 8.0,
+  "nd": 4.0,
+  "ns": 2.0,
+  "ent": 2.56390163797339
+ },
+ "parents": [
+  "c4620ba32de92ea933d4e5255dba10607e15f337"
+ ],
+ "author_time": "1412289549",
+ "commit_time": "1412289549",
+ "subject": "HIVE-8240: VectorColumnAssignFactory support for VARCHAR (Matt McCline, via Gopal V)",
+ "files_no_renames": [
+  {
+   "path": "itests/src/test/resources/testconfiguration.properties",
+   "added": 2,
+   "deleted": 0
+  },
+  {
+   "path": "ql/src/java/org/apache/hadoop/hive/ql/exec/vector/VectorColumnAssignFactory.java",
+   "added": 32,
+   "deleted": 2
+  },
+  {
+   "path": "ql/src/test/queries/clientpositive/vector_char_4.q",
+   "added": 51,
+   "deleted": 0
+  },
+  {
+   "path": "ql/src/test/queries/clientpositive/vector_varchar_4.q",
+   "added": 51,
+   "deleted": 0
+  },
+  {
+   "path": "ql/src/test/results/clientpositive/tez/vector_char_4.q.out",
+   "added": 175,
+   "deleted": 0
+  },
+  {
+   "path": "ql/src/test/results/clientpositive/tez/vector_varchar_4.q.out",
+   "added": 175,
+   "deleted": 0
+  },
+  {
+   "path": "ql/src/test/results/clientpositive/vector_char_4.q.out",
+   "added": 202,
+   "deleted": 0
+  },
+  {
+   "path": "ql/src/test/results/clientpositive/vector_varchar_4.q.out",
+   "added": 202,
+   "deleted": 0
+  }
+ ],
+ "files_renames": [
+  {
+   "path": "itests/src/test/resources/testconfiguration.properties",
+   "added": 2,
+   "deleted": 0
+  },
+  {
+   "path": "ql/src/java/org/apache/hadoop/hive/ql/exec/vector/VectorColumnAssignFactory.java",
+   "added": 32,
+   "deleted": 2
+  },
+  {
+   "path": "ql/src/test/queries/clientpositive/vector_char_4.q",
+   "added": 51,
+   "deleted": 0
+  },
+  {
+   "path": "ql/src/test/queries/clientpositive/vector_varchar_4.q",
+   "added": 51,
+   "deleted": 0
+  },
+  {
+   "path": "ql/src/test/results/clientpositive/tez/vector_char_4.q.out",
+   "added": 175,
+   "deleted": 0
+  },
+  {
+   "path": "ql/src/test/results/clientpositive/tez/vector_varchar_4.q.out",
+   "added": 175,
+   "deleted": 0
+  },
+  {
+   "path": "ql/src/test/results/clientpositive/vector_char_4.q.out",
+   "added": 202,
+   "deleted": 0
+  },
+  {
+   "path": "ql/src/test/results/clientpositive/vector_varchar_4.q.out",
+   "added": 202,
+   "deleted": 0
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "commit_id": "52372eba8e06150185661d74d7c903391c542190",
+ "project": "apache/hadoop",
+ "repo": "apache/hadoop",
+ "year": 2014,
+ "csv": {
+  "la": 4.0,
+  "ld": 1.0,
+  "nf": 2.0,
+  "nd": 2.0,
+  "ns": 1.0,
+  "ent": 0.970950594454669
+ },
+ "parents": [
+  "07c004db06b56d38c9212079f3749d9a8cc95f7a"
+ ],
+ "author_time": "1390885067",
+ "commit_time": "1390885067",
+ "subject": "HADOOP-10274 Lower the logging level from ERROR to WARN for UGI.doAs method (Takeshi Miao via stack)",
+ "files_no_renames": [
+  {
+   "path": "hadoop-common-project/hadoop-common/CHANGES.txt",
+   "added": 3,
+   "deleted": 0
+  },
+  {
+   "path": "hadoop-common-project/hadoop-common/src/main/java/org/apache/hadoop/security/UserGroupInformation.java",
+   "added": 1,
+   "deleted": 1
+  }
+ ],
+ "files_renames": [
+  {
+   "path": "hadoop-common-project/hadoop-common/CHANGES.txt",
+   "added": 3,
+   "deleted": 0
+  },
+  {
+   "path": "hadoop-common-project/hadoop-common/src/main/java/org/apache/hadoop/security/UserGroupInformation.java",
+   "added": 1,
+   "deleted": 1
+  }
+ ]
+}

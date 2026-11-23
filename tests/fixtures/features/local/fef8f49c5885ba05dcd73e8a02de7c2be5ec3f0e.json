@@ -1,0 +1,164 @@
+{
+ "commit_id": "fef8f49c5885ba05dcd73e8a02de7c2be5ec3f0e",
+ "project": "apache/hadoop-hdfs",
+ "repo": "apache/hadoop",
+ "year": 2013,
+ "csv": {
+  "la": 252.0,
+  "ld": 438.0,
+  "nf": 14.0,
+  "nd": 7.0,
+  "ns": 2.0,
+  "ent": 2.75539878050237
+ },
+ "parents": [
+  "a2200a64175867a1c66cf8338f536ccaaaa36508"
+ ],
+ "author_time": "1384563642",
+ "commit_time": "1384563642",
+ "subject": "HDFS-5502. Fix HTTPS support in HsftpFileSystem. Contributed by Haohui Mai.",
+ "files_no_renames": [
+  {
+   "path": "hadoop-common-project/hadoop-common/src/main/java/org/apache/hadoop/http/HttpServer.java",
+   "added": 14,
+   "deleted": 0
+  },
+  {
+   "path": "hadoop-hdfs-project/hadoop-hdfs/CHANGES.txt",
+   "added": 2,
+   "deleted": 0
+  },
+  {
+   "path": "hadoop-hdfs-project/hadoop-hdfs/src/main/java/org/apache/hadoop/hdfs/server/namenode/NameNode.java",
+   "added": 4,
+   "deleted": 0
+  },
+  {
+   "path": "hadoop-hdfs-project/hadoop-hdfs/src/main/java/org/apache/hadoop/hdfs/server/namenode/NameNodeHttpServer.java",
+   "added": 6,
+   "deleted": 1
+  },
+  {
+   "path": "hadoop-hdfs-project/hadoop-hdfs/src/main/java/org/apache/hadoop/hdfs/tools/DelegationTokenFetcher.java",
+   "added": 3,
+   "deleted": 1
+  },
+  {
+   "path": "hadoop-hdfs-project/hadoop-hdfs/src/main/java/org/apache/hadoop/hdfs/web/HftpFileSystem.java",
+   "added": 17,
+   "deleted": 6
+  },
+  {
+   "path": "hadoop-hdfs-project/hadoop-hdfs/src/main/java/org/apache/hadoop/hdfs/web/HsftpFileSystem.java",
+   "added": 14,
+   "deleted": 147
+  },
+  {
+   "path": "hadoop-hdfs-project/hadoop-hdfs/src/main/java/org/apache/hadoop/hdfs/web/TokenAspect.java",
+   "added": 4,
+   "deleted": 0
+  },
+  {
+   "path": "hadoop-hdfs-project/hadoop-hdfs/src/main/java/org/apache/hadoop/hdfs/web/URLConnectionFactory.java",
+   "added": 35,
+   "deleted": 0
+  },
+  {
+   "path": "hadoop-hdfs-project/hadoop-hdfs/src/test/java/org/apache/hadoop/hdfs/TestNameNodeHttpServer.java",
+   "added": 0,
+   "deleted": 39
+  },
+  {
+   "path": "hadoop-hdfs-project/hadoop-hdfs/src/test/java/org/apache/hadoop/hdfs/web/TestHftpDelegationToken.java",
+   "added": 46,
+   "deleted": 202
+  },
+  {
+   "path": "hadoop-hdfs-project/hadoop-hdfs/src/test/java/org/apache/hadoop/hdfs/web/TestHftpFileSystem.java",
+   "added": 24,
+   "deleted": 16
+  },
+  {
+   "path": "hadoop-hdfs-project/hadoop-hdfs/src/test/java/org/apache/hadoop/hdfs/web/TestHttpsFileSystem.java",
+   "added": 83,
+   "deleted": 0
+  },
+  {
+   "path": "hadoop-hdfs-project/hadoop-hdfs/src/test/resources/ssl-client.xml",
+   "added": 0,
+   "deleted": 26
+  }
+ ],
+ "files_renames": [
+  {
+   "path": "hadoop-common-project/hadoop-common/src/main/java/org/apache/hadoop/http/HttpServer.java",
+   "added": 14,
+   "deleted": 0
+  },
+  {
+   "path": "hadoop-hdfs-project/hadoop-hdfs/CHANGES.txt",
+   "added": 2,
+   "deleted": 0
+  },
+  {
+   "path": "hadoop-hdfs-project/hadoop-hdfs/src/main/java/org/apache/hadoop/hdfs/server/namenode/NameNode.java",
+   "added": 4,
+   "deleted": 0
+  },
+  {
+   "path": "hadoop-hdfs-project/hadoop-hdfs/src/main/java/org/apache/hadoop/hdfs/server/namenode/NameNodeHttpServer.java",
+   "added": 6,
+   "deleted": 1
+  },
+  {
+   "path": "hadoop-hdfs-project/hadoop-hdfs/src/main/java/org/apache/hadoop/hdfs/tools/DelegationTokenFetcher.java",
+   "added": 3,
+   "deleted": 1
+  },
+  {
+   "path": "hadoop-hdfs-project/hadoop-hdfs/src/main/java/org/apache/hadoop/hdfs/web/HftpFileSystem.java",
+   "added": 17,
+   "deleted": 6
+  },
+  {
+   "path": "hadoop-hdfs-project/hadoop-hdfs/src/main/java/org/apache/hadoop/hdfs/web/HsftpFileSystem.java",
+   "added": 14,
+   "deleted": 147
+  },
+  {
+   "path": "hadoop-hdfs-project/hadoop-hdfs/src/main/java/org/apache/hadoop/hdfs/web/TokenAspect.java",
+   "added": 4,
+   "deleted": 0
+  },
+  {
+   "path": "hadoop-hdfs-project/hadoop-hdfs/src/main/java/org/apache/hadoop/hdfs/web/URLConnectionFactory.java",
+   "added": 35,
+   "deleted": 0
+  },
+  {
+   "path": "hadoop-hdfs-project/hadoop-hdfs/src/test/java/org/apache/hadoop/hdfs/TestNameNodeHttpServer.java",
+   "added": 0,
+   "deleted": 39
+  },
+  {
+   "path": "hadoop-hdfs-project/hadoop-hdfs/src/test/java/org/apache/hadoop/hdfs/web/TestHftpDelegationToken.java",
+   "added": 46,
+   "deleted": 202
+  },
+  {
+   "path": "hadoop-hdfs-project/hadoop-hdfs/src/test/java/org/apache/hadoop/hdfs/web/TestHftpFileSystem.java",
+   "added": 24,
+   "deleted": 16
+  },
+  {
+   "path": "hadoop-hdfs-project/hadoop-hdfs/src/test/java/org/apache/hadoop/hdfs/web/TestHttpsFileSystem.java",
+   "added": 83,
+   "deleted": 0
+  },
+  {
+   "path": "hadoop-hdfs-project/hadoop-hdfs/src/test/resources/ssl-client.xml",
+   "added": 0,
+   "deleted": 26
+  }
+ ]
+}

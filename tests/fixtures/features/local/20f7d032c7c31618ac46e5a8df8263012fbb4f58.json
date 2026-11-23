@@ -1,0 +1,94 @@
+{
+ "commit_id": "20f7d032c7c31618ac46e5a8df8263012fbb4f58",
+ "project": "apache/cassandra",
+ "repo": "apache/cassandra",
+ "year": 2009,
+ "csv": {
+  "la": 1288.0,
+  "ld": 183.0,
+  "nf": 7.0,
+  "nd": 3.0,
+  "ns": 3.0,
+  "ent": 0.4382140427781021
+ },
+ "parents": [
+  "324c3c32a14edbd1e2be1aa539bb49ed47e9fe4c"
+ ],
+ "author_time": "1242418735",
+ "commit_time": "1242418735",
+ "subject": "add get_slice_by_name_range command.  patch by Sandeep Tata; reviewed by jbellis for CASSANDRA-53",
+ "files_no_renames": [
+  {
+   "path": "interface/cassandra.thrift",
+   "added": 8,
+   "deleted": 5
+  },
+  {
+   "path": "interface/gen-java/org/apache/cassandra/service/Cassandra.java",
+   "added": 1211,
+   "deleted": 178
+  },
+  {
+   "path": "src/java/org/apache/cassandra/db/ReadCommand.java",
+   "added": 2,
+   "deleted": 0
+  },
+  {
+   "path": "src/java/org/apache/cassandra/db/Table.java",
+   "added": 19,
+   "deleted": 0
+  },
+  {
+   "path": "src/java/org/apache/cassandra/service/CassandraServer.java",
+   "added": 13,
+   "deleted": 0
+  },
+  {
+   "path": "test/unit/org/apache/cassandra/db/ReadMessageTest.java",
+   "added": 7,
+   "deleted": 0
+  },
+  {
+   "path": "test/unit/org/apache/cassandra/db/TableTest.java",
+   "added": 28,
+   "deleted": 0
+  }
+ ],
+ "files_renames": [
+  {
+   "path": "interface/cassandra.thrift",
+   "added": 8,
+   "deleted": 5
+  },
+  {
+   "path": "interface/gen-java/org/apache/cassandra/service/Cassandra.java",
+   "added": 1211,
+   "deleted": 178
+  },
+  {
+   "path": "src/java/org/apache/cassandra/db/ReadCommand.java",
+   "added": 2,
+   "deleted": 0
+  },
+  {
+   "path": "src/java/org/apache/cassandra/db/Table.java",
+   "added": 19,
+   "deleted": 0
+  },
+  {
+   "path": "src/java/org/apache/cassandra/service/CassandraServer.java",
+   "added": 13,
+   "deleted": 0
+  },
+  {
+   "path": "test/unit/org/apache/cassandra/db/ReadMessageTest.java",
+   "added": 7,
+   "deleted": 0
+  },
+  {
+   "path": "test/unit/org/apache/cassandra/db/TableTest.java",
+   "added": 28,
+   "deleted": 0
+  }
+ ]
+}

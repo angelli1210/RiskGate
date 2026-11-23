@@ -1,0 +1,84 @@
+{
+ "commit_id": "37f5175935a37ce2c005335c2f486efb827b6eba",
+ "project": "apache/cassandra",
+ "repo": "apache/cassandra",
+ "year": 2014,
+ "csv": {
+  "la": 358.0,
+  "ld": 62.0,
+  "nf": 6.0,
+  "nd": 2.0,
+  "ns": 3.0,
+  "ent": 2.1069637025051002
+ },
+ "parents": [
+  "060c7961d0a8374f53312a1cf9ea4b78a0e47b9c"
+ ],
+ "author_time": "1408534072",
+ "commit_time": "1408534072",
+ "subject": "Anticompact sstables as groups",
+ "files_no_renames": [
+  {
+   "path": "CHANGES.txt",
+   "added": 1,
+   "deleted": 0
+  },
+  {
+   "path": "src/java/org/apache/cassandra/db/compaction/AbstractCompactionStrategy.java",
+   "added": 31,
+   "deleted": 0
+  },
+  {
+   "path": "src/java/org/apache/cassandra/db/compaction/CompactionManager.java",
+   "added": 118,
+   "deleted": 56
+  },
+  {
+   "path": "src/java/org/apache/cassandra/db/compaction/LeveledCompactionStrategy.java",
+   "added": 56,
+   "deleted": 1
+  },
+  {
+   "path": "test/unit/org/apache/cassandra/db/compaction/AntiCompactionTest.java",
+   "added": 93,
+   "deleted": 3
+  },
+  {
+   "path": "test/unit/org/apache/cassandra/db/compaction/LeveledCompactionStrategyTest.java",
+   "added": 59,
+   "deleted": 2
+  }
+ ],
+ "files_renames": [
+  {
+   "path": "CHANGES.txt",
+   "added": 1,
+   "deleted": 0
+  },
+  {
+   "path": "src/java/org/apache/cassandra/db/compaction/AbstractCompactionStrategy.java",
+   "added": 31,
+   "deleted": 0
+  },
+  {
+   "path": "src/java/org/apache/cassandra/db/compaction/CompactionManager.java",
+   "added": 118,
+   "deleted": 56
+  },
+  {
+   "path": "src/java/org/apache/cassandra/db/compaction/LeveledCompactionStrategy.java",
+   "added": 56,
+   "deleted": 1
+  },
+  {
+   "path": "test/unit/org/apache/cassandra/db/compaction/AntiCompactionTest.java",
+   "added": 93,
+   "deleted": 3
+  },
+  {
+   "path": "test/unit/org/apache/cassandra/db/compaction/LeveledCompactionStrategyTest.java",
+   "added": 59,
+   "deleted": 2
+  }
+ ]
+}

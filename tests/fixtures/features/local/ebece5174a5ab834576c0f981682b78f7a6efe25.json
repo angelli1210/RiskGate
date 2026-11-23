@@ -1,0 +1,64 @@
+{
+ "commit_id": "ebece5174a5ab834576c0f981682b78f7a6efe25",
+ "project": "apache/camel",
+ "repo": "apache/camel",
+ "year": 2008,
+ "csv": {
+  "la": 198.0,
+  "ld": 29.0,
+  "nf": 4.0,
+  "nd": 1.0,
+  "ns": 2.0,
+  "ent": 1.64746060695899
+ },
+ "parents": [
+  "09151f2a765d0e88ab5ded46661d76b113f4f4da"
+ ],
+ "author_time": "1228390514",
+ "commit_time": "1228390514",
+ "subject": "CAMEL-1099: Added FileIdempotentRepositry",
+ "files_no_renames": [
+  {
+   "path": "camel-core/src/main/java/org/apache/camel/processor/idempotent/FileIdempotentRepository.java",
+   "added": 72,
+   "deleted": 28
+  },
+  {
+   "path": "camel-core/src/main/java/org/apache/camel/processor/idempotent/MemoryIdempotentRepository.java",
+   "added": 5,
+   "deleted": 1
+  },
+  {
+   "path": "components/camel-spring/src/test/java/org/apache/camel/spring/processor/idempotent/FileConsumerIdempotentTest.java",
+   "added": 77,
+   "deleted": 0
+  },
+  {
+   "path": "components/camel-spring/src/test/resources/org/apache/camel/spring/processor/idempotent/fileConsumerIdempotentTest.xml",
+   "added": 44,
+   "deleted": 0
+  }
+ ],
+ "files_renames": [
+  {
+   "path": "camel-core/src/main/java/org/apache/camel/processor/idempotent/FileIdempotentRepository.java",
+   "added": 72,
+   "deleted": 28
+  },
+  {
+   "path": "camel-core/src/main/java/org/apache/camel/processor/idempotent/MemoryIdempotentRepository.java",
+   "added": 5,
+   "deleted": 1
+  },
+  {
+   "path": "components/camel-spring/src/test/java/org/apache/camel/spring/processor/idempotent/FileConsumerIdempotentTest.java",
+   "added": 77,
+   "deleted": 0
+  },
+  {
+   "path": "components/camel-spring/src/test/resources/org/apache/camel/spring/processor/idempotent/fileConsumerIdempotentTest.xml",
+   "added": 44,
+   "deleted": 0
+  }
+ ]
+}

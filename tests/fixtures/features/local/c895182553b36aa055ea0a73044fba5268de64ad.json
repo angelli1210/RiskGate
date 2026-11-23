@@ -1,0 +1,234 @@
+{
+ "commit_id": "c895182553b36aa055ea0a73044fba5268de64ad",
+ "project": "apache/camel",
+ "repo": "apache/camel",
+ "year": 2011,
+ "csv": {
+  "la": 45.0,
+  "ld": 54.0,
+  "nf": 21.0,
+  "nd": 1.0,
+  "ns": 1.0,
+  "ent": 3.9775452563121294
+ },
+ "parents": [
+  "d6b0c7704104ca9f67c287b7fbd3fdbc57ed2c40"
+ ],
+ "author_time": "1295367386",
+ "commit_time": "1295367386",
+ "subject": "Fixed tests on slow servers.",
+ "files_no_renames": [
+  {
+   "path": "components/camel-ftp/src/test/java/org/apache/camel/component/file/remote/FileToFtpsExplicitSSLWithClientAuthTest.java",
+   "added": 4,
+   "deleted": 4
+  },
+  {
+   "path": "components/camel-ftp/src/test/java/org/apache/camel/component/file/remote/FileToFtpsExplicitSSLWithoutClientAuthTest.java",
+   "added": 3,
+   "deleted": 3
+  },
+  {
+   "path": "components/camel-ftp/src/test/java/org/apache/camel/component/file/remote/FileToFtpsExplicitTLSWithClientAuthTest.java",
+   "added": 4,
+   "deleted": 4
+  },
+  {
+   "path": "components/camel-ftp/src/test/java/org/apache/camel/component/file/remote/FileToFtpsExplicitTLSWithoutClientAuthTest.java",
+   "added": 4,
+   "deleted": 4
+  },
+  {
+   "path": "components/camel-ftp/src/test/java/org/apache/camel/component/file/remote/FileToFtpsImplicitSSLWithClientAuthTest.java",
+   "added": 4,
+   "deleted": 4
+  },
+  {
+   "path": "components/camel-ftp/src/test/java/org/apache/camel/component/file/remote/FileToFtpsImplicitSSLWithoutClientAuthTest.java",
+   "added": 4,
+   "deleted": 4
+  },
+  {
+   "path": "components/camel-ftp/src/test/java/org/apache/camel/component/file/remote/FileToFtpsImplicitTLSWithClientAuthTest.java",
+   "added": 4,
+   "deleted": 4
+  },
+  {
+   "path": "components/camel-ftp/src/test/java/org/apache/camel/component/file/remote/FileToFtpsImplicitTLSWithoutClientAuthTest.java",
+   "added": 4,
+   "deleted": 4
+  },
+  {
+   "path": "components/camel-ftp/src/test/java/org/apache/camel/component/file/remote/FileToFtpsWithCustomKeyAndTrustStorePropertiesTest.java",
+   "added": 4,
+   "deleted": 4
+  },
+  {
+   "path": "components/camel-ftp/src/test/java/org/apache/camel/component/file/remote/FileToFtpsWithCustomTrustStorePropertiesTest.java",
+   "added": 4,
+   "deleted": 4
+  },
+  {
+   "path": "components/camel-ftp/src/test/java/org/apache/camel/component/file/remote/FileToFtpsWithDefaultSettingsTest.java",
+   "added": 3,
+   "deleted": 3
+  },
+  {
+   "path": "components/camel-ftp/src/test/java/org/apache/camel/component/file/remote/FileToFtpsWithFtpClientConfigRefTest.java",
+   "added": 3,
+   "deleted": 3
+  },
+  {
+   "path": "components/camel-ftp/src/test/java/org/apache/camel/component/file/remote/FtpsServerExplicitSSLWithClientAuthTestSupport.java",
+   "added": 0,
+   "deleted": 1
+  },
+  {
+   "path": "components/camel-ftp/src/test/java/org/apache/camel/component/file/remote/FtpsServerExplicitSSLWithoutClientAuthTestSupport.java",
+   "added": 0,
+   "deleted": 1
+  },
+  {
+   "path": "components/camel-ftp/src/test/java/org/apache/camel/component/file/remote/FtpsServerExplicitTLSWithClientAuthTestSupport.java",
+   "added": 0,
+   "deleted": 1
+  },
+  {
+   "path": "components/camel-ftp/src/test/java/org/apache/camel/component/file/remote/FtpsServerExplicitTLSWithoutClientAuthTestSupport.java",
+   "added": 0,
+   "deleted": 1
+  },
+  {
+   "path": "components/camel-ftp/src/test/java/org/apache/camel/component/file/remote/FtpsServerImplicitSSLWithClientAuthTestSupport.java",
+   "added": 0,
+   "deleted": 1
+  },
+  {
+   "path": "components/camel-ftp/src/test/java/org/apache/camel/component/file/remote/FtpsServerImplicitSSLWithoutClientAuthTestSupport.java",
+   "added": 0,
+   "deleted": 1
+  },
+  {
+   "path": "components/camel-ftp/src/test/java/org/apache/camel/component/file/remote/FtpsServerImplicitTLSWithClientAuthTestSupport.java",
+   "added": 0,
+   "deleted": 1
+  },
+  {
+   "path": "components/camel-ftp/src/test/java/org/apache/camel/component/file/remote/FtpsServerImplicitTLSWithoutClientAuthTestSupport.java",
+   "added": 0,
+   "deleted": 1
+  },
+  {
+   "path": "components/camel-ftp/src/test/java/org/apache/camel/component/file/remote/FtpsServerTestSupport.java",
+   "added": 0,
+   "deleted": 1
+  }
+ ],
+ "files_renames": [
+  {
+   "path": "components/camel-ftp/src/test/java/org/apache/camel/component/file/remote/FileToFtpsExplicitSSLWithClientAuthTest.java",
+   "added": 4,
+   "deleted": 4
+  },
+  {
+   "path": "components/camel-ftp/src/test/java/org/apache/camel/component/file/remote/FileToFtpsExplicitSSLWithoutClientAuthTest.java",
+   "added": 3,
+   "deleted": 3
+  },
+  {
+   "path": "components/camel-ftp/src/test/java/org/apache/camel/component/file/remote/FileToFtpsExplicitTLSWithClientAuthTest.java",
+   "added": 4,
+   "deleted": 4
+  },
+  {
+   "path": "components/camel-ftp/src/test/java/org/apache/camel/component/file/remote/FileToFtpsExplicitTLSWithoutClientAuthTest.java",
+   "added": 4,
+   "deleted": 4
+  },
+  {
+   "path": "components/camel-ftp/src/test/java/org/apache/camel/component/file/remote/FileToFtpsImplicitSSLWithClientAuthTest.java",
+   "added": 4,
+   "deleted": 4
+  },
+  {
+   "path": "components/camel-ftp/src/test/java/org/apache/camel/component/file/remote/FileToFtpsImplicitSSLWithoutClientAuthTest.java",
+   "added": 4,
+   "deleted": 4
+  },
+  {
+   "path": "components/camel-ftp/src/test/java/org/apache/camel/component/file/remote/FileToFtpsImplicitTLSWithClientAuthTest.java",
+   "added": 4,
+   "deleted": 4
+  },
+  {
+   "path": "components/camel-ftp/src/test/java/org/apache/camel/component/file/remote/FileToFtpsImplicitTLSWithoutClientAuthTest.java",
+   "added": 4,
+   "deleted": 4
+  },
+  {
+   "path": "components/camel-ftp/src/test/java/org/apache/camel/component/file/remote/FileToFtpsWithCustomKeyAndTrustStorePropertiesTest.java",
+   "added": 4,
+   "deleted": 4
+  },
+  {
+   "path": "components/camel-ftp/src/test/java/org/apache/camel/component/file/remote/FileToFtpsWithCustomTrustStorePropertiesTest.java",
+   "added": 4,
+   "deleted": 4
+  },
+  {
+   "path": "components/camel-ftp/src/test/java/org/apache/camel/component/file/remote/FileToFtpsWithDefaultSettingsTest.java",
+   "added": 3,
+   "deleted": 3
+  },
+  {
+   "path": "components/camel-ftp/src/test/java/org/apache/camel/component/file/remote/FileToFtpsWithFtpClientConfigRefTest.java",
+   "added": 3,
+   "deleted": 3
+  },
+  {
+   "path": "components/camel-ftp/src/test/java/org/apache/camel/component/file/remote/FtpsServerExplicitSSLWithClientAuthTestSupport.java",
+   "added": 0,
+   "deleted": 1
+  },
+  {
+   "path": "components/camel-ftp/src/test/java/org/apache/camel/component/file/remote/FtpsServerExplicitSSLWithoutClientAuthTestSupport.java",
+   "added": 0,
+   "deleted": 1
+  },
+  {
+   "path": "components/camel-ftp/src/test/java/org/apache/camel/component/file/remote/FtpsServerExplicitTLSWithClientAuthTestSupport.java",
+   "added": 0,
+   "deleted": 1
+  },
+  {
+   "path": "components/camel-ftp/src/test/java/org/apache/camel/component/file/remote/FtpsServerExplicitTLSWithoutClientAuthTestSupport.java",
+   "added": 0,
+   "deleted": 1
+  },
+  {
+   "path": "components/camel-ftp/src/test/java/org/apache/camel/component/file/remote/FtpsServerImplicitSSLWithClientAuthTestSupport.java",
+   "added": 0,
+   "deleted": 1
+  },
+  {
+   "path": "components/camel-ftp/src/test/java/org/apache/camel/component/file/remote/FtpsServerImplicitSSLWithoutClientAuthTestSupport.java",
+   "added": 0,
+   "deleted": 1
+  },
+  {
+   "path": "components/camel-ftp/src/test/java/org/apache/camel/component/file/remote/FtpsServerImplicitTLSWithClientAuthTestSupport.java",
+   "added": 0,
+   "deleted": 1
+  },
+  {
+   "path": "components/camel-ftp/src/test/java/org/apache/camel/component/file/remote/FtpsServerImplicitTLSWithoutClientAuthTestSupport.java",
+   "added": 0,
+   "deleted": 1
+  },
+  {
+   "path": "components/camel-ftp/src/test/java/org/apache/camel/component/file/remote/FtpsServerTestSupport.java",
+   "added": 0,
+   "deleted": 1
+  }
+ ]
+}

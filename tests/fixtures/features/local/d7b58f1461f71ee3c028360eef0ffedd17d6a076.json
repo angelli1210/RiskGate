@@ -1,0 +1,94 @@
+{
+ "commit_id": "d7b58f1461f71ee3c028360eef0ffedd17d6a076",
+ "project": "apache/spark",
+ "repo": "apache/spark",
+ "year": 2016,
+ "csv": {
+  "la": 299.0,
+  "ld": 220.0,
+  "nf": 7.0,
+  "nd": 3.0,
+  "ns": 2.0,
+  "ent": 1.89371893574371
+ },
+ "parents": [
+  "600c0b69cab4767e8e5a6f4284777d8b9d4bd40e"
+ ],
+ "author_time": "1459195652",
+ "commit_time": "1459195652",
+ "subject": "[SPARK-14052] [SQL] build a BytesToBytesMap directly in HashedRelation",
+ "files_no_renames": [
+  {
+   "path": "core/src/main/java/org/apache/spark/unsafe/map/BytesToBytesMap.java",
+   "added": 73,
+   "deleted": 40
+  },
+  {
+   "path": "core/src/test/java/org/apache/spark/unsafe/map/AbstractBytesToBytesMapSuite.java",
+   "added": 51,
+   "deleted": 13
+  },
+  {
+   "path": "sql/core/src/main/java/org/apache/spark/sql/execution/UnsafeFixedWidthAggregationMap.java",
+   "added": 1,
+   "deleted": 1
+  },
+  {
+   "path": "sql/core/src/main/scala/org/apache/spark/sql/execution/joins/HashedRelation.scala",
+   "added": 126,
+   "deleted": 155
+  },
+  {
+   "path": "sql/core/src/main/scala/org/apache/spark/sql/execution/joins/ShuffledHashJoin.scala",
+   "added": 14,
+   "deleted": 4
+  },
+  {
+   "path": "sql/core/src/test/scala/org/apache/spark/sql/execution/BenchmarkWholeStageCodegen.scala",
+   "added": 22,
+   "deleted": 4
+  },
+  {
+   "path": "sql/core/src/test/scala/org/apache/spark/sql/execution/joins/HashedRelationSuite.scala",
+   "added": 12,
+   "deleted": 3
+  }
+ ],
+ "files_renames": [
+  {
+   "path": "core/src/main/java/org/apache/spark/unsafe/map/BytesToBytesMap.java",
+   "added": 73,
+   "deleted": 40
+  },
+  {
+   "path": "core/src/test/java/org/apache/spark/unsafe/map/AbstractBytesToBytesMapSuite.java",
+   "added": 51,
+   "deleted": 13
+  },
+  {
+   "path": "sql/core/src/main/java/org/apache/spark/sql/execution/UnsafeFixedWidthAggregationMap.java",
+   "added": 1,
+   "deleted": 1
+  },
+  {
+   "path": "sql/core/src/main/scala/org/apache/spark/sql/execution/joins/HashedRelation.scala",
+   "added": 126,
+   "deleted": 155
+  },
+  {
+   "path": "sql/core/src/main/scala/org/apache/spark/sql/execution/joins/ShuffledHashJoin.scala",
+   "added": 14,
+   "deleted": 4
+  },
+  {
+   "path": "sql/core/src/test/scala/org/apache/spark/sql/execution/BenchmarkWholeStageCodegen.scala",
+   "added": 22,
+   "deleted": 4
+  },
+  {
+   "path": "sql/core/src/test/scala/org/apache/spark/sql/execution/joins/HashedRelationSuite.scala",
+   "added": 12,
+   "deleted": 3
+  }
+ ]
+}

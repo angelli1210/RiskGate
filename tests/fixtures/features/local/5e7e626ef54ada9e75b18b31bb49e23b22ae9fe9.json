@@ -1,0 +1,169 @@
+{
+ "commit_id": "5e7e626ef54ada9e75b18b31bb49e23b22ae9fe9",
+ "project": "apache/hbase",
+ "repo": "apache/hbase",
+ "year": 2015,
+ "csv": {
+  "la": 760.0,
+  "ld": 790.0,
+  "nf": 14.0,
+  "nd": 3.0,
+  "ns": 1.0,
+  "ent": 2.4853433453668
+ },
+ "parents": [
+  "901714d75dd6da9c3b7dca3f48046119c6f08905"
+ ],
+ "author_time": "1432011176",
+ "commit_time": "1432011176",
+ "subject": "HBASE-13510 - Purge ByteBloomFilter (Ram)",
+ "files_no_renames": [
+  {
+   "path": "hbase-server/src/main/java/org/apache/hadoop/hbase/io/hfile/HFilePrettyPrinter.java",
+   "added": 3,
+   "deleted": 3
+  },
+  {
+   "path": "hbase-server/src/main/java/org/apache/hadoop/hbase/regionserver/StoreFile.java",
+   "added": 29,
+   "deleted": 27
+  },
+  {
+   "path": "hbase-server/src/main/java/org/apache/hadoop/hbase/util/BloomFilter.java",
+   "added": 51,
+   "deleted": 8
+  },
+  {
+   "path": "hbase-server/src/main/java/org/apache/hadoop/hbase/util/BloomFilterBase.java",
+   "added": 0,
+   "deleted": 7
+  },
+  {
+   "path": "hbase-server/src/main/java/org/apache/hadoop/hbase/util/BloomFilterChunk.java",
+   "added": 322,
+   "deleted": 0
+  },
+  {
+   "path": "hbase-server/src/main/java/org/apache/hadoop/hbase/util/BloomFilterFactory.java",
+   "added": 0,
+   "deleted": 7
+  },
+  {
+   "path": "hbase-server/src/main/java/org/apache/hadoop/hbase/util/BloomFilterUtil.java",
+   "added": 269,
+   "deleted": 0
+  },
+  {
+   "path": "hbase-server/src/main/java/org/apache/hadoop/hbase/util/BloomFilterWriter.java",
+   "added": 0,
+   "deleted": 4
+  },
+  {
+   "path": "hbase-server/src/main/java/org/apache/hadoop/hbase/util/ByteBloomFilter.java",
+   "added": 0,
+   "deleted": 654
+  },
+  {
+   "path": "hbase-server/src/main/java/org/apache/hadoop/hbase/util/CompoundBloomFilter.java",
+   "added": 25,
+   "deleted": 7
+  },
+  {
+   "path": "hbase-server/src/main/java/org/apache/hadoop/hbase/util/CompoundBloomFilterBase.java",
+   "added": 0,
+   "deleted": 22
+  },
+  {
+   "path": "hbase-server/src/main/java/org/apache/hadoop/hbase/util/CompoundBloomFilterWriter.java",
+   "added": 10,
+   "deleted": 15
+  },
+  {
+   "path": "hbase-server/src/test/java/org/apache/hadoop/hbase/regionserver/TestCompoundBloomFilter.java",
+   "added": 9,
+   "deleted": 10
+  },
+  {
+   "path": "hbase-server/src/test/java/org/apache/hadoop/hbase/util/TestBloomFilterChunk.java",
+   "added": 185,
+   "deleted": 0
+  },
+  {
+   "path": "hbase-server/src/test/java/org/apache/hadoop/hbase/util/TestByteBloomFilter.java",
+   "added": 0,
+   "deleted": 169
+  }
+ ],
+ "files_renames": [
+  {
+   "path": "hbase-server/src/main/java/org/apache/hadoop/hbase/io/hfile/HFilePrettyPrinter.java",
+   "added": 3,
+   "deleted": 3
+  },
+  {
+   "path": "hbase-server/src/main/java/org/apache/hadoop/hbase/regionserver/StoreFile.java",
+   "added": 29,
+   "deleted": 27
+  },
+  {
+   "path": "hbase-server/src/main/java/org/apache/hadoop/hbase/util/BloomFilter.java",
+   "added": 51,
+   "deleted": 8
+  },
+  {
+   "path": "hbase-server/src/main/java/org/apache/hadoop/hbase/util/BloomFilterBase.java",
+   "added": 0,
+   "deleted": 7
+  },
+  {
+   "path": "hbase-server/src/main/java/org/apache/hadoop/hbase/util/BloomFilterChunk.java",
+   "added": 322,
+   "deleted": 0
+  },
+  {
+   "path": "hbase-server/src/main/java/org/apache/hadoop/hbase/util/BloomFilterFactory.java",
+   "added": 0,
+   "deleted": 7
+  },
+  {
+   "path": "hbase-server/src/main/java/org/apache/hadoop/hbase/util/BloomFilterUtil.java",
+   "added": 269,
+   "deleted": 0
+  },
+  {
+   "path": "hbase-server/src/main/java/org/apache/hadoop/hbase/util/BloomFilterWriter.java",
+   "added": 0,
+   "deleted": 4
+  },
+  {
+   "path": "hbase-server/src/main/java/org/apache/hadoop/hbase/util/ByteBloomFilter.java",
+   "added": 0,
+   "deleted": 654
+  },
+  {
+   "path": "hbase-server/src/main/java/org/apache/hadoop/hbase/util/CompoundBloomFilter.java",
+   "added": 25,
+   "deleted": 7
+  },
+  {
+   "path": "hbase-server/src/main/java/org/apache/hadoop/hbase/util/CompoundBloomFilterBase.java",
+   "added": 0,
+   "deleted": 22
+  },
+  {
+   "path": "hbase-server/src/main/java/org/apache/hadoop/hbase/util/CompoundBloomFilterWriter.java",
+   "added": 10,
+   "deleted": 15
+  },
+  {
+   "path": "hbase-server/src/test/java/org/apache/hadoop/hbase/regionserver/TestCompoundBloomFilter.java",
+   "added": 9,
+   "deleted": 10
+  },
+  {
+   "path": "hbase-server/src/test/java/org/apache/hadoop/hbase/util/{TestByteBloomFilter.java => TestBloomFilterChunk.java}",
+   "added": 42,
+   "deleted": 26
+  }
+ ]
+}

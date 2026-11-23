@@ -1,0 +1,44 @@
+{
+ "commit_id": "05c1309b3c4ef5eb2634a84339f608fc4e694318",
+ "project": "apache/hbase",
+ "repo": "apache/hbase",
+ "year": 2016,
+ "csv": {
+  "la": 199.0,
+  "ld": 1.0,
+  "nf": 2.0,
+  "nd": 1.0,
+  "ns": 2.0,
+  "ent": 0.5435644431995961
+ },
+ "parents": [
+  "05161fcbfdd78f5684b9cb52c49a02be5ad14499"
+ ],
+ "author_time": "1457394066",
+ "commit_time": "1457394066",
+ "subject": "HBASE-15243 Utilize the lowest seek value when all Filters in MUST_PASS_ONE FilterList return SEEK_NEXT_USING_HINT",
+ "files_no_renames": [
+  {
+   "path": "hbase-client/src/main/java/org/apache/hadoop/hbase/filter/FilterList.java",
+   "added": 24,
+   "deleted": 1
+  },
+  {
+   "path": "hbase-server/src/test/java/org/apache/hadoop/hbase/filter/TestFilterListOrOperatorWithBlkCnt.java",
+   "added": 175,
+   "deleted": 0
+  }
+ ],
+ "files_renames": [
+  {
+   "path": "hbase-client/src/main/java/org/apache/hadoop/hbase/filter/FilterList.java",
+   "added": 24,
+   "deleted": 1
+  },
+  {
+   "path": "hbase-server/src/test/java/org/apache/hadoop/hbase/filter/TestFilterListOrOperatorWithBlkCnt.java",
+   "added": 175,
+   "deleted": 0
+  }
+ ]
+}
