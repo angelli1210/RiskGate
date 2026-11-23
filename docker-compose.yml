@@ -1,0 +1,41 @@
+# Run (pulls images from Docker Hub):   docker compose up
+# Build locally instead:                docker compose up --build
+# Images: angel1028/riskgate-{backend,frontend}. Override with DOCKERHUB_USER and TAG in .env.
+name: riskgate
+services:
+  mongo:
+    image: mongo:8.0
+    volumes:
+      - mongo-data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping')"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    image: ${DOCKERHUB_USER:-angel1028}/riskgate-backend:${TAG:-latest}
+    build: ./backend
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      MONGODB_URI: mongodb://mongo:27017
+    ports:
+      - "8000:8000"
+    depends_on:
+      mongo:
+        condition: service_healthy
+
+  frontend:
+    image: ${DOCKERHUB_USER:-angel1028}/riskgate-frontend:${TAG:-latest}
+    build: ./frontend
+    environment:
+      BACKEND_URL: http://backend:8000
+    ports:
+      - "8501:8501"
+    depends_on:
+      - backend
+
+volumes:
+  mongo-data:
