@@ -1,0 +1,78 @@
+{
+  "features": [
+    "la",
+    "ld",
+    "nf",
+    "nd",
+    "ns"
+  ],
+  "excluded_projects": [
+    "apache/hadoop",
+    "apache/hadoop-hdfs",
+    "apache/hadoop-mapreduce"
+  ],
+  "thresholds_raw": {
+    "upper": 0.8267560165754747,
+    "lower": 0.463290110541807,
+    "top_share": 0.1,
+    "recall_target": 0.8
+  },
+  "thresholds_calibrated": {
+    "upper": 0.7022399857978774,
+    "lower": 0.26023035770078207
+  },
+  "llm_budget": 0.05,
+  "train_years": [
+    2010,
+    2014
+  ],
+  "calibration": {
+    "method": "sigmoid",
+    "years": [
+      2015,
+      2016
+    ]
+  },
+  "data_sha256": "5097cbbbab8c4611a709b3cf95ac5c9fe5f62e619bab081911a2a247ddbed4e0",
+  "sklearn_version": "1.9.1",
+  "python": "3.12.13",
+  "model": "LR",
+  "params": "C=10",
+  "tune_metrics_trained_until_2012": {
+    "AUC": 0.7805748535368952,
+    "PR_AUC": 0.626947613797642,
+    "Brier": 0.19117278734904472,
+    "F1@0.5": 0.597498921949116,
+    "MCC@0.5": 0.38315258917443185,
+    "R@20%E": 0.060978024153632945,
+    "Popt": 0.26274421335524956,
+    "mean_p": 0.46333930673502827,
+    "base_rate": 0.31499844091050827
+  },
+  "val_metrics_saved_model": {
+    "AUC_raw": 0.8111331306169587,
+    "PR_AUC_raw": 0.6721421631358735,
+    "Brier_calibrated_in_sample": 0.15838989548280621
+  },
+  "val_zones": {
+    "high": {
+      "share": 0.1,
+      "buggy_rate": 0.7969,
+      "share_of_bugs": 0.2507,
+      "share_of_effort": 0.5063
+    },
+    "gray": {
+      "share": 0.3852,
+      "buggy_rate": 0.4534,
+      "share_of_bugs": 0.5492,
+      "share_of_effort": 0.4262
+    },
+    "low": {
+      "share": 0.5148,
+      "buggy_rate": 0.1236,
+      "share_of_bugs": 0.2001,
+      "share_of_effort": 0.0675
+    }
+  },
+  "effort_aware_note": "Probability order is costly per changed line; see notebook section 7 for 1/effort, CBS+ and EA-Z."
+}

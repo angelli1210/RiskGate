@@ -1,0 +1,50 @@
+{
+  "seed": 20261226,
+  "allowed_grades": [
+    "correct",
+    "partly",
+    "wrong"
+  ],
+  "mapping": {
+    "h01": {
+      "A": "claude-opus-5-6",
+      "B": "gemini-3.5-flash-lite",
+      "C": "claude-haiku-5-5"
+    },
+    "h02": {
+      "A": "claude-haiku-5-5",
+      "B": "gemini-3.5-flash-lite",
+      "C": "claude-opus-5-6"
+    },
+    "h03": {
+      "A": "claude-haiku-5-5",
+      "B": "claude-opus-5-6",
+      "C": "gemini-3.5-flash-lite"
+    },
+    "h04": {
+      "A": "claude-opus-5-6",
+      "B": "gemini-3.5-flash-lite",
+      "C": "claude-haiku-5-5"
+    },
+    "h05": {
+      "A": "gemini-3.5-flash-lite",
+      "B": "claude-opus-5-6",
+      "C": "claude-haiku-5-5"
+    },
+    "h06": {
+      "A": "claude-opus-5-6",
+      "B": "claude-haiku-5-5",
+      "C": "gemini-3.5-flash-lite"
+    },
+    "h07": {
+      "A": "claude-haiku-5-5",
+      "B": "claude-opus-5-6",
+      "C": "gemini-3.5-flash-lite"
+    },
+    "h08": {
+      "A": "claude-haiku-5-5",
+      "B": "gemini-3.5-flash-lite",
+      "C": "claude-opus-5-6"
+    }
+  }
+}

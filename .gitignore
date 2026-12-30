@@ -12,10 +12,11 @@ __pycache__/
 # Data: ApacheJIT has no stated license, so the CSV is not redistributed here.
 # Download it with the URL and SHA-256 in data/SOURCE.md.
 data/*.csv
+data/jira/
 data/repos/
 
 # Papers: publisher PDFs are not redistributed (see papers/READING_GUIDE.md for citations).
-papers/*.pdf
+papers/**/*.pdf
 
 # Local tool settings
 .claude/
@@ -25,3 +26,16 @@ SWE402_*.md
 
 # Model artifacts are rebuilt by the notebooks
 models/*.joblib
+
+# Moodle course materials (lecturer's copyright, local only)
+course_materials/
+.ego/
+
+# Session handoff notes (local only)
+docs/handoff/
+data/dev_lt2017/
+
+# RAG vector index is rebuilt by backend/rag_index.py
+backend/rag_store/
+# The served model is small (8 KB) and the Docker build needs it
+!models/riskgate_model.joblib

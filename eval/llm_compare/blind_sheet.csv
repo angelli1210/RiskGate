@@ -1,0 +1,280 @@
+﻿question_id,question,reference,label,answer,grade,note
+q01,When should a reviewer approve a pull request that is not completely perfect?,"• Approve once the change definitely improves the overall code health of the system, even if it is not perfect.
+• There is no perfect code, only better code: balance progress against the importance of the requested changes, and do not ask for every tiny detail.
+• Limit: do not approve a change that makes the code health worse (only an emergency can justify that).",A,"Approve when the remaining issues are minor and polishing them would not justify delaying progress. There is no such thing as perfect code, so reviewers should balance forward progress against the importance of the suggested changes rather than require every tiny detail to be polished. [3]",,
+q01,When should a reviewer approve a pull request that is not completely perfect?,"• Approve once the change definitely improves the overall code health of the system, even if it is not perfect.
+• There is no perfect code, only better code: balance progress against the importance of the requested changes, and do not ask for every tiny detail.
+• Limit: do not approve a change that makes the code health worse (only an emergency can justify that).",B,"Reviewers should not hold a change to a standard of perfection. The passages say there is ""no such thing as 'perfect' code—there is only _better_ code"" [3]. Reviewers should not require the author to polish every tiny piece before approving. Instead, they should weigh the need to make forward progress against the importance of the changes they are suggesting [3].
+
+There is one limit: a reviewer can deny approval even when the code is well-designed if the change adds a feature they don't want in their system [3].
+
+The passages also say that improving code health tends to happen in small steps, so a reviewer who believes a suggestion is valuable can keep advocating for it, if the improvement justifies the extra work requested [1]. The passages do not give a precise threshold for when a remaining imperfection is acceptable.",,
+q01,When should a reviewer approve a pull request that is not completely perfect?,"• Approve once the change definitely improves the overall code health of the system, even if it is not perfect.
+• There is no perfect code, only better code: balance progress against the importance of the requested changes, and do not ask for every tiny detail.
+• Limit: do not approve a change that makes the code health worse (only an emergency can justify that).",C,"A reviewer should approve a pull request that is not completely perfect by balancing the need to make forward progress with the importance of the suggested changes, as there is no such thing as ""perfect"" code—only better code [3]. Reviewers should avoid requiring the author to polish every tiny piece of a change list before granting approval [3].",,
+q01,When should a reviewer approve a pull request that is not completely perfect?,"• Approve once the change definitely improves the overall code health of the system, even if it is not perfect.
+• There is no perfect code, only better code: balance progress against the importance of the requested changes, and do not ask for every tiny detail.
+• Limit: do not approve a change that makes the code health worse (only an emergency can justify that).",D,"A reviewer should approve a pull request (called a ""CL"" in the passages) without requiring perfection, because there is no such thing as ""perfect"" code, only better code [3].
+
+- **Don't demand total polish:** Reviewers should not require the author to polish every tiny piece of a CL before granting approval [3].
+- **Weigh progress against importance:** The reviewer should balance the need to make forward progress against the importance of the changes they are suggesting [3].
+- **Drop a point when the developer is right:** If the developer disagrees with a suggestion and their argument makes sense from a code health perspective, the reviewer should say so and let the issue drop [2].
+
+There are limits:
+
+- **Worthwhile improvements:** Reviewers should continue to advocate for a change if they believe it will improve code health and the quality gain justifies the additional work [1].
+- **Unwanted features:** A reviewer can deny approval even for well-designed code if it adds a feature they don't want in their system [3].
+
+Passage [3] also refers to a ""senior principle"" among the review guidelines, but the excerpt does not include the text of that principle, so the exact approval standard it sets isn't shown here.",,
+q02,How quickly am I expected to respond after someone sends me a code review?,"• Shortly after the request comes in, if you are not in the middle of a focused task.
+• One business day is the maximum time to respond.",A,"You should review the code shortly after it comes in if you aren't in the middle of a focused task. [1] One business day is the maximum time it should take to respond, meaning first thing the next morning. [1]
+
+If you're too busy for a full review when it arrives, you can still send a quick response. It can tell the developer when you'll get to it, suggest other reviewers who might respond sooner, or give initial broad comments. Send it at a reasonable break point rather than interrupting your coding. [3]",,
+q02,How quickly am I expected to respond after someone sends me a code review?,"• Shortly after the request comes in, if you are not in the middle of a focused task.
+• One business day is the maximum time to respond.",B,You should respond to a code review shortly after it comes in if you are not in the middle of a focused task [1]. One business day is the maximum time it should take to respond (which means first thing the next morning) [1].,,
+q02,How quickly am I expected to respond after someone sends me a code review?,"• Shortly after the request comes in, if you are not in the middle of a focused task.
+• One business day is the maximum time to respond.",C,"You should respond within one business day at most, i.e., first thing the next morning [1]. If you aren't in the middle of a focused task, you should do the review shortly after it comes in [1].
+
+- **What the limit covers:** The expectation applies to your *response* time, not how long the CL takes to get through the whole review and be submitted [2].
+- **If you're too busy for a full review:** You can send a quick reply saying when you'll get to it, suggest other reviewers who might respond sooner, or give some initial broad comments [3].
+- **If you're focused on coding:** You don't need to interrupt your work, even for a quick reply. Respond at a reasonable break point instead [3].
+- **Don't trade quality for speed:** Spend enough time to be certain that your ""LGTM"" means ""this code meets our standards"" [4].",,
+q02,How quickly am I expected to respond after someone sends me a code review?,"• Shortly after the request comes in, if you are not in the middle of a focused task.
+• One business day is the maximum time to respond.",D,"Respond shortly after the review arrives, with one business day—by first thing the next morning—as the maximum. [1] If you can’t do the full review yet, send a brief update at a reasonable break point. [3]",,
+q03,How should I phrase critical feedback in a code review so it stays constructive and does not feel personal?,"• Be courteous and respectful: comment on the code, never on the developer.
+• Useful extra: explain why, for example the effect on the system.",A,"Keep critical comments focused on the code, explain your reasoning, and balance criticism with recognition of good work.
+
+- **Comment on the code, not the developer.** Be courteous and respectful while also being very clear and helpful [1]. This matters most when you are saying something that might otherwise be upsetting or contentious [1].
+- **Avoid accusatory ""you"" phrasing.** The guide gives this as a bad example: ""Why did **you** use threads here when there's obviously no benefit to be gained from concurrency?"" [1]
+- **Explain why when it helps.** Where appropriate, describe your intent, the best practice you're following, or how your suggestion improves code health [4].
+- **Keep frustration out of your comments.** Reviewers sometimes express frustration in their comments, but this isn't a good practice [2].
+- **Point out what was done well.** Reviews often focus only on mistakes, but they should also offer encouragement and appreciation for good practices [3]. For mentoring, telling a developer what they did right is sometimes even more valuable than telling them what they did wrong [3].
+
+As my own illustration of these principles (not a quote from the passages), the threading comment could be rephrased as: ""The threading here adds complexity, and I don't see a performance benefit from it. Making this single-threaded would keep the code simpler."" This version focuses on the code and gives a reason for the suggestion, in line with the guidance [1][4].",,
+q03,How should I phrase critical feedback in a code review so it stays constructive and does not feel personal?,"• Be courteous and respectful: comment on the code, never on the developer.
+• Useful extra: explain why, for example the effect on the system.",B,"To keep critical feedback constructive and ensure it does not feel personal, you should make comments about the *code* rather than the *developer* [1]. 
+
+For example, avoid framing questions around what the developer did personally (such as asking why *they* chose a certain approach) [1].",,
+q03,How should I phrase critical feedback in a code review so it stays constructive and does not feel personal?,"• Be courteous and respectful: comment on the code, never on the developer.
+• Useful extra: explain why, for example the effect on the system.",C,"Keep the comment courteous and clear, and focus on the code rather than the developer—especially if the feedback could feel contentious. [1] Explain why you’re raising the concern, such as the practice you’re aiming for or how a change could improve code health. [4]
+
+For example: “Could we revisit this approach? I’m concerned it may not provide a benefit here, and I’d like to keep the code simpler.” If there’s something the developer did well, mention that too. [1][3][4]",,
+q03,How should I phrase critical feedback in a code review so it stays constructive and does not feel personal?,"• Be courteous and respectful: comment on the code, never on the developer.
+• Useful extra: explain why, for example the effect on the system.",D,"To keep critical feedback constructive, focus on the code rather than the developer. Passage 1 says to make comments about the *code* and never about the *developer*, and to use this especially when saying something that might be upsetting or contentious. It gives this example of what to avoid: ""Why did **you** use threads here when there's obviously no benefit to be gained from concurrency?"" [1]. Rephrasing the comment to address the code, not the person, removes the accusation.
+
+Explain your reasoning. Good comments help the developer understand *why* you're making them, such as your intent, the best practice you're following, or how the suggestion improves code health. You don't need this in every comment, but it often helps [4].
+
+Balance criticism with recognition. Point out good work, especially when a developer addressed one of your earlier comments well. Passage 3 notes that encouragement and appreciation for good practices are valuable, and that telling someone what they did right can be even more valuable for mentoring than pointing out mistakes [3].",,
+q04,What signs should I watch for when checking whether a change is harder to understand than necessary?,"• Lines, functions or classes cannot be understood quickly by code readers.
+• Developers are likely to introduce bugs when they call or change the code.
+• Over-engineering: the code is more generic than needed, or adds functions that nobody needs now.",A,"The main sign in the available passages is your own difficulty as a reviewer:
+
+- **The code is hard to read and slows down your review.** If this happens, tell the developer and wait for them to clarify the code before you continue reviewing [1].
+- **You can't understand what the code is doing.** You should at least be sure you understand what all the code does [1]. If you can't, other developers very likely won't either, so asking for clarification also helps future developers [1].
+
+The passages don't give a more detailed checklist of complexity signs, such as specific code patterns to look for.",,
+q04,What signs should I watch for when checking whether a change is harder to understand than necessary?,"• Lines, functions or classes cannot be understood quickly by code readers.
+• Developers are likely to introduce bugs when they call or change the code.
+• Over-engineering: the code is more generic than needed, or adds functions that nobody needs now.",B,"The passages don't give a full checklist for spotting hard-to-understand code, but they point to a few signs:
+
+- **You can't follow what the code does.** The reviewer should be sure they understand what all the code is doing. If reading the code is hard enough to slow the review, ask the developer to clarify before continuing [1]. If you can't understand it, other developers likely won't either [1].
+- **The description doesn't explain the change.** A good CL description says what changes are made and why, including decisions that aren't visible in the source code [4]. If you need to read the entire CL to learn what it does, the description is not doing its job [4].
+- **Behavior is hard to infer from the code.** It's hard to tell how some changes affect users just by reading the code, especially UI changes. In those cases, the reviewer may ask for a demo [2].",,
+q04,What signs should I watch for when checking whether a change is harder to understand than necessary?,"• Lines, functions or classes cannot be understood quickly by code readers.
+• Developers are likely to introduce bugs when they call or change the code.
+• Over-engineering: the code is more generic than needed, or adds functions that nobody needs now.",C,"When checking whether a change is harder to understand than necessary, you should watch for the following sign:
+
+* If it is too hard for you to read and understand what all the code is doing, and this is slowing down your review [1].",,
+q04,What signs should I watch for when checking whether a change is harder to understand than necessary?,"• Lines, functions or classes cannot be understood quickly by code readers.
+• Developers are likely to introduce bugs when they call or change the code.
+• Over-engineering: the code is more generic than needed, or adds functions that nobody needs now.",D,"Watch for code you can’t understand, or that is so hard to read it slows down the review. If that happens, ask the developer to clarify it before proceeding; difficulty understanding it may also make it hard for future developers to understand. [1]",,
+q05,Why is it better to break a big feature into several smaller pull requests?,"• Reviewed more quickly and more thoroughly, and less likely to introduce bugs.
+• Less wasted work if rejected, easier to merge, easier to design well, less blocking, simpler to roll back.
+• An answer needs several of these reasons, not all of them.",A,"Breaking a big feature into smaller pull requests (CLs in the source's terminology) has several benefits:
+
+- **Faster review:** Reviewers can fit several five-minute reviews into their day more easily than they can set aside a 30-minute block for one large CL [3].
+- **More thorough review:** Large changes tend to produce high volumes of detailed back-and-forth comments, which can frustrate authors and reviewers, and important points can get missed or dropped [3].
+- **Fewer bugs:** With fewer changes per review, the author and reviewer can more easily reason about the CL's impact and spot introduced bugs [2][3].
+- **Less wasted work:** If a reviewer rejects the overall direction, a small CL wastes much less effort than a huge one [2].
+- **Easier merging:** Large CLs take a long time to work on, so they accumulate many merge conflicts and need frequent merging [2].
+- **Easier design:** It's simpler to polish the design and code health of a small change than to refine every detail of a large one [2].
+- **Less blocking:** Self-contained portions can be sent for review while the author keeps coding the rest of the change [4].
+- **Simpler rollbacks:** A large CL is more likely to touch files that change between submission and a rollback, which complicates reverting it and may force intermediate CLs to be rolled back too [4].
+
+The source also notes exceptions: deleting an entire file counts as only one line of change, and large CLs generated by a trusted automatic refactoring tool can be acceptable, though merging and testing caveats still apply [1].",,
+q05,Why is it better to break a big feature into several smaller pull requests?,"• Reviewed more quickly and more thoroughly, and less likely to introduce bugs.
+• Less wasted work if rejected, easier to merge, easier to design well, less blocking, simpler to roll back.
+• An answer needs several of these reasons, not all of them.",B,"Based on the provided documents, breaking a big feature into several smaller pull requests (CLs) provides the following benefits:
+
+* **Reviewed more quickly:** Reviewers can easily find five minutes multiple times to review small changes rather than needing to set aside a 30-minute block for a large one [3].
+* **Reviewed more thoroughly:** Large changes often lead to frustrating, high-volume commentary where important points can be missed or dropped, which is avoided with smaller changes [3].
+* **Less likely to introduce bugs:** Making fewer changes makes it easier for both the author and the reviewer to reason effectively about the impact and spot potential bugs [3].
+* **Less wasted work if rejected:** If a huge change is rejected because the overall direction is wrong, a lot of work is wasted [2].
+* **Easier to merge:** Large changes take a long time to work on, leading to frequent merge conflicts, whereas smaller changes are easier to merge [2].
+* **Easier to design well:** It is much easier to polish the design and code health of a small change than to refine all the details of a large one [2].
+* **Less blocking on reviews:** Sending self-contained portions allows you to keep coding while waiting for the current change to be reviewed [4].
+* **Simpler to roll back:** Large changes are more likely to touch files updated between submission and a rollback, complicating the process, whereas small changes are simpler to roll back [4].",,
+q05,Why is it better to break a big feature into several smaller pull requests?,"• Reviewed more quickly and more thoroughly, and less likely to introduce bugs.
+• Less wasted work if rejected, easier to merge, easier to design well, less blocking, simpler to roll back.
+• An answer needs several of these reasons, not all of them.",C,"Breaking a big feature into several smaller pull requests (called ""CLs,"" or changelists, in the source documents) has several advantages:
+
+- **Faster reviews:** It's easier for a reviewer to find five minutes several times than to set aside a 30-minute block for one large change [3].
+- **More thorough reviews:** Large changes generate a lot of detailed back-and-forth commentary, which can frustrate reviewers and authors and cause important points to be missed or dropped [3].
+- **Fewer bugs:** With fewer changes, you and your reviewer can reason more effectively about the impact and spot whether a bug has been introduced [3].
+- **Less wasted work:** If a reviewer rejects the overall direction of a huge change, you've wasted a lot of work [2].
+- **Easier merging:** Large changes take a long time to work on, which leads to many conflicts and frequent merging [2].
+- **Better design:** It's much easier to polish the design and code health of a small change than to refine every detail of a large one [2].
+- **Less blocking:** Sending self-contained portions lets you keep coding while the current one is in review [4].
+- **Simpler rollbacks:** A large change is more likely to touch files that are updated between its submission and a rollback, so the intermediate changes will probably need to be rolled back too [4].
+
+**Exceptions:** Large changes aren't as bad in some situations, such as deleting an entire file [1] or using an automatic refactoring tool you trust completely [1]. Even with those generated changes, some caveats, such as merging and testing, still apply [1].",,
+q05,Why is it better to break a big feature into several smaller pull requests?,"• Reviewed more quickly and more thoroughly, and less likely to introduce bugs.
+• Less wasted work if rejected, easier to merge, easier to design well, less blocking, simpler to roll back.
+• An answer needs several of these reasons, not all of them.",D,"Breaking a big feature into smaller, self-contained pull requests makes reviews quicker and more thorough, and helps reviewers reason about changes and catch bugs. [3] It also reduces wasted work if the direction is rejected, makes merging and design refinement easier, and lets you keep coding while one part is under review. [2][4] Smaller changes are also simpler to roll back. [4]",,
+q06,What should the very first line of a commit or changelist description look like?,"• A short summary of what is being done, that can stand alone.
+• A complete sentence written as an order (imperative), followed by an empty line.",A,"The very first line of a commit or changelist (CL) description should look like this:
+
+* It should be a short, focused summary of specifically *what* is being done by the CL [1][3][4].
+* It must be a complete sentence, written as an imperative sentence (as though it were an order) [1][4]. For example, use ""Delete the FizzBuzz RPC..."" instead of ""Deleting the FizzBuzz RPC..."" [4].
+* It must be followed by a blank (empty) line [1].
+* It should stand alone and be informative enough that future code searchers can skim through code history quickly without needing to read the whole CL or its entire description [1][4].",,
+q06,What should the very first line of a commit or changelist description look like?,"• A short summary of what is being done, that can stand alone.
+• A complete sentence written as an order (imperative), followed by an empty line.",B,"Write a short, focused, standalone summary of what the change does, phrased as a complete imperative sentence, then leave a blank line before the rest of the description. [1][4]",,
+q06,What should the very first line of a commit or changelist description look like?,"• A short summary of what is being done, that can stand alone.
+• A complete sentence written as an order (imperative), followed by an empty line.",C,"The first line should be a short, standalone summary of what the change does, written as an order and followed by a blank line.
+
+- **Specific summary:** State specifically what is being done by the CL [1]. Keep it short, focused, and to the point, with clarity and utility to the reader as the top concern [4].
+- **Complete, imperative sentence:** By tradition, it is a complete sentence written as though it were an order [4]. For example, write ""**Delete** the FizzBuzz RPC and **replace** it with the new system."" rather than ""**Deleting** the FizzBuzz RPC and **replacing** it with the new system."" [4] The rest of the description doesn't have to be imperative [4].
+- **Able to stand alone:** It appears in version control history summaries, so it should tell future code searchers what the CL did and how it differs from others without their having to read the CL or its full description [1].
+- **Followed by a blank line:** Leave an empty line after it [1]. The rest of the description then fills in the details and any supplemental information the reader needs [3].",,
+q06,What should the very first line of a commit or changelist description look like?,"• A short summary of what is being done, that can stand alone.
+• A complete sentence written as an order (imperative), followed by an empty line.",D,"The first line should be a short summary of specifically what the change does, followed by a blank line [1]. It should be a complete sentence written as an imperative, as though it were an order [1][4]. For example, ""Delete the FizzBuzz RPC and replace it with the new system."" rather than ""Deleting the FizzBuzz RPC and replacing it with the new system."" [4]
+
+It should also stand alone, so readers skimming version control history can understand what the change did without opening the full description [1][4]. Keep it short, focused, and to the point, with clarity to the reader as the top concern [4]. The rest of the description then fills in the details, such as the problem being solved and why this approach was chosen [3].",,
+q07,"If a reviewer says they do not understand a piece of my code, should I just explain it in a review reply?","• No: first make the code itself clearer.
+• If that is not possible, add a code comment that explains why the code is there.
+• An explanation only in the review tool is the last choice, because it does not help future readers.",A,"Usually not. A reply in the review tool should be your last resort, not your first response.
+
+**What to do, in order:**
+1. Clarify the code itself [1]. A reviewer's request for an explanation should usually result in the code being rewritten more clearly [2].
+2. If the code can't be clarified, add a code comment that explains why the code is there [1]. The comment shouldn't just be explaining overly complex code [2].
+3. Only if a comment seems pointless should you respond with an explanation in the review tool [1].
+
+**Why:** If your reviewer didn't understand the code, other future readers likely won't either [1][4]. A reply in the review tool doesn't help those readers, but clearer code or code comments do [1].
+
+**When a reply is acceptable:** Explanations given only in the review tool are fine in a few circumstances, such as when the reviewer isn't very familiar with the area and you're explaining something normal readers of the code would already know [2].",,
+q07,"If a reviewer says they do not understand a piece of my code, should I just explain it in a review reply?","• No: first make the code itself clearer.
+• If that is not possible, add a code comment that explains why the code is there.
+• An explanation only in the review tool is the last choice, because it does not help future readers.",B,"Usually, no. First clarify the code so future readers can understand it; if the code can’t be clarified, add a code comment explaining why it’s there. [1] A review reply is appropriate only in limited cases—for example, when a code comment would be pointless or the explanation is something normal readers would already know. [1][2]",,
+q07,"If a reviewer says they do not understand a piece of my code, should I just explain it in a review reply?","• No: first make the code itself clearer.
+• If that is not possible, add a code comment that explains why the code is there.
+• An explanation only in the review tool is the last choice, because it does not help future readers.",C,"No, you should not just explain it in a review reply as a first response [1]. 
+
+Your first response should be to clarify the code itself [1]. If the code cannot be clarified, you should add a code comment explaining why the code is there [1]. You should only use an explanation in the code review tool if the code cannot be clarified and a code comment seems pointless [1]. 
+
+Explanations written only in the code review tool do not help future code readers, whereas clarifying the code or adding comments does [1][2].",,
+q07,"If a reviewer says they do not understand a piece of my code, should I just explain it in a review reply?","• No: first make the code itself clearer.
+• If that is not possible, add a code comment that explains why the code is there.
+• An explanation only in the review tool is the last choice, because it does not help future readers.",D,"No, not by default. The guidance is to fix the code first: clarify the code itself, and if that isn't possible, add a code comment explaining why the code is there [1][2]. Only if a comment seems pointless should your response be an explanation in the code review tool [1]. Explanations written only in the review tool don't help future readers [1][2].
+
+A reply-only explanation is acceptable in limited cases, such as when the reviewer is unfamiliar with the area and the explanation covers something normal readers of the code would already know [2].",,
+q08,What should I look for in source code to verify that state-changing endpoints are defended against CSRF?,"• A unique, random identifier is sent with every request or form, and the application checks it against the user's session.
+• A valid session ID or cookie alone is not enough.
+• Another control: ask the user to confirm the transaction, for example by entering the password again.",A,"To verify whether state-changing endpoints are defended against CSRF, you should check the page rendering to see if any unique identifiers are appended to the links rendered by the application in the user's browser [1]. Additionally, you should examine if the application responds to requests to commit transactions by implementing confirmation mechanisms, such as prompting the user to re-enter their password [4].",,
+q08,What should I look for in source code to verify that state-changing endpoints are defended against CSRF?,"• A unique, random identifier is sent with every request or form, and the application checks it against the user's session.
+• A valid session ID or cookie alone is not enough.
+• Another control: ask the user to confirm the transaction, for example by entering the password again.",B,"Look for state-changing request handlers, then check whether the rendered links include unique identifiers and whether transaction flows require confirmation, such as re-entering a password, before committing the action. [1][4]",,
+q08,What should I look for in source code to verify that state-changing endpoints are defended against CSRF?,"• A unique, random identifier is sent with every request or form, and the application checks it against the user's session.
+• A valid session ID or cookie alone is not enough.
+• Another control: ask the user to confirm the transaction, for example by entering the password again.",C,"When reviewing source code for CSRF defenses on state-changing endpoints, look for the following:
+
+**1. Unique identifiers in rendered links**
+- Check the page rendering code to see whether unique identifiers are appended to the links the application renders in the user's browser [1].
+- An application is exposed if it accepts any well-formed HTTP request that adheres to its business logic while the target user is logged in [1].
+
+**2. A confirmation step before a transaction is committed**
+- Find where the code receives an HTTP request to commit a transaction, and check whether the application responds with a request for confirmation, such as re-entering a password [4].
+- In the example pseudo code, the handler reads the `Action` parameter and, if it equals `BuyStuff`, returns a ""Please enter your password"" response [4].
+
+**3. Compensating controls**
+- Look for other controls around the functionality that may alert the user to a CSRF attempt [1].
+
+**Prioritization**
+- Pay particular attention to administrator functionality, since a successful CSRF attack on an administrator account can compromise the entire web application [3].
+
+**Limits of these passages:** They do not detail how to verify that identifiers are implemented correctly, such as how they are generated or validated on the server. For testing, they refer to the OWASP Testing Guide article on CSRF vulnerabilities [2].",,
+q08,What should I look for in source code to verify that state-changing endpoints are defended against CSRF?,"• A unique, random identifier is sent with every request or form, and the application checks it against the user's session.
+• A valid session ID or cookie alone is not enough.
+• Another control: ask the user to confirm the transaction, for example by entering the password again.",D,"The passages give only partial guidance, so this is not a complete checklist.
+
+- **Look for per-request unique identifiers in rendered links.** When reviewing page rendering, check whether unique identifiers are appended to the links the application generates in the user's browser [1].
+
+- **Look for a confirmation step on transactions.** Examine whether a request to commit a transaction is met with a confirmation challenge before the action completes. The example given is a server that responds to a ""BuyStuff"" action by asking the user to re-enter a password [4]. Note that this is a pseudocode example, and the passage does not say that re-authentication is required for every state-changing endpoint.
+
+- **Understand the threat model.** CSRF forces an authenticated end user to perform unwanted actions, often via a link sent by social engineering [3]. Endpoints that change state for logged-in users are therefore the ones to review. Per [1], CSRF works as long as the application accepts a well-formed request that fits its business logic, so a request that is well formed but lacks a valid anti-CSRF check is the thing to flag.
+
+- **Testing.** The OWASP Testing Guide has a separate article on testing for CSRF vulnerabilities [2].
+
+The passages do not cover other common checks, such as how server-side code validates anti-CSRF tokens, the handling of token-free requests, SameSite cookie settings, or Origin/Referer header checks. For guidance on those, consult the full OWASP Cross-Site Request Forgery review guide or the OWASP Testing Guide.",,
+q09,"What makes a secure code review different from a regular review, and what is it trying to verify?","• Different: security considerations, such as company security standards, are at the front of the decisions; high-risk code is reviewed in more depth by reviewers with security skills and context.
+• It verifies that the proper security and logical controls are present, work as intended and are invoked in the right places.",A,"A secure code review enhances a regular code review by putting security considerations—such as company security standards—at the forefront, focusing more deeply on high-risk code, and ensuring reviewers have the context and skills to assess security risks. [2][3]
+
+It aims to verify that the application’s security and logical controls are present, work as intended, and are used in the right places, and that developers are following secure development techniques. [4]",,
+q09,"What makes a secure code review different from a regular review, and what is it trying to verify?","• Different: security considerations, such as company security standards, are at the front of the decisions; high-risk code is reviewed in more depth by reviewers with security skills and context.
+• It verifies that the proper security and logical controls are present, work as intended and are invoked in the right places.",B,"A secure code review is an enhancement of standard code review in which security considerations, such as company security standards, are placed at the forefront of decision-making [2][3]. In practice, this means high-risk code is reviewed in more depth, reviewers have the right security context, and reviewers have the skills and secure coding knowledge needed to evaluate the code effectively [3].
+
+It is the process of auditing an application's source code to verify that proper security and logical controls are present, that they work as intended, and that they are invoked in the right places. The goal is to help ensure the application is ""self-defending"" in its environment [4]. It also lets a company confirm that developers are following secure development techniques [4].
+
+Human judgment is central to this work. Tools can assess large amounts of code and flag possible issues, but they lack context. A person must verify each result to determine whether it is a real issue, whether it is actually exploitable, and what risk it poses to the enterprise. Human reviewers also cover blind spots that automated tools cannot check [1].",,
+q09,"What makes a secure code review different from a regular review, and what is it trying to verify?","• Different: security considerations, such as company security standards, are at the front of the decisions; high-risk code is reviewed in more depth by reviewers with security skills and context.
+• It verifies that the proper security and logical controls are present, work as intended and are invoked in the right places.",C,"A secure code review differs from a regular code review because its review process structure places security considerations—such as company security standards—at the forefront of decision-making [2][3]. This ensures that the review process adequately covers security risks in the codebase by doing things like reviewing high-risk code in greater depth, ensuring reviewers have the proper security context, and ensuring reviewers possess the necessary skills and secure coding knowledge [3]. 
+
+A secure code review is trying to verify:
+* That proper security and logical controls are present in the application's source code [4].
+* That these controls work as intended [4].
+* That the controls have been invoked in the correct places [4].
+* That application developers are following secure development techniques, helping ensure the application is ""self-defending"" in its environment [4].",,
+q09,"What makes a secure code review different from a regular review, and what is it trying to verify?","• Different: security considerations, such as company security standards, are at the front of the decisions; high-risk code is reviewed in more depth by reviewers with security skills and context.
+• It verifies that the proper security and logical controls are present, work as intended and are invoked in the right places.",D,"**How it differs from a regular review**
+
+Secure code review is an enhancement to standard code review, not a separate practice. The review process is structured so that security considerations, such as company security standards, are at the forefront of decision-making [2]. In practice, this means making sure that:
+
+- High-risk code is reviewed in more depth [3].
+- Reviewers have the correct security context for the code they are reviewing [3].
+- Reviewers have the skills and secure coding knowledge needed to evaluate the code effectively [3].
+
+Human judgment is central to this. Tools can assess large amounts of code and point out possible issues, but they do not understand context, which is described as the keystone of security code review [1]. A person needs to verify whether each result is a real issue, whether it is exploitable, and what risk it poses to the enterprise [1]. Human reviewers also cover blind spots that automated tools cannot check [1].
+
+**What it is trying to verify**
+
+Secure code review audits an application's source code to verify that the proper security and logical controls:
+
+1. Are present [4].
+2. Work as intended [4].
+3. Have been invoked in the right places [4].
+
+The broader goal is to help ensure the application has been developed to be ""self-defending"" in its given environment [4]. It also allows a company to assure that its developers are following secure development techniques [4].",,
+q10,Why is catching security bugs during code review more effective than waiting until later in the development lifecycle?,"• Bugs are found earlier: it is quicker than finding them in testing or production, where they must be investigated, re-coded, re-reviewed, re-released and re-tested.
+• Also accepted: a human reviewer sees the context and the real risk, and review together with penetration testing makes security checks more cost effective.",A,"Catching security bugs during code review is more effective because it identifies them earlier in the development lifecycle, and review is described as one of the most effective ways to find security bugs early. [1][3] It is also quicker than finding a bug in testing or production, where fixing it can require investigation, recoding, re-review, re-release, and retesting. [3] Manual review also gives contextual insight into the real risk of insecure code. [1]",,
+q10,Why is catching security bugs during code review more effective than waiting until later in the development lifecycle?,"• Bugs are found earlier: it is quicker than finding them in testing or production, where they must be investigated, re-coded, re-reviewed, re-released and re-tested.
+• Also accepted: a human reviewer sees the context and the real risk, and review together with penetration testing makes security checks more cost effective.",B,"Catching security bugs earlier through code review is more effective because it is quicker to conduct a secure code review and find bugs that way compared to discovering them during testing or in production [3]. Waiting until later in the development lifecycle makes the process much slower and more cumbersome, as finding a bug later requires investigating, re-coding, re-reviewing, re-releasing, and re-testing [3].",,
+q10,Why is catching security bugs during code review more effective than waiting until later in the development lifecycle?,"• Bugs are found earlier: it is quicker than finding them in testing or production, where they must be investigated, re-coded, re-reviewed, re-released and re-tested.
+• Also accepted: a human reviewer sees the context and the real risk, and review together with penetration testing makes security checks more cost effective.",C,"Catching security bugs in code review is more effective mainly because it is faster and cheaper than finding them later. The guide calls secure code review probably the single most effective technique for identifying security bugs early in the system development lifecycle, and says it can significantly increase the cost effectiveness of an application security verification effort [1]. Reviewing code is quicker than finding the same bugs through testing or in production [3].
+
+Late discovery is costly because a bug found in testing must be investigated, re-coded, re-reviewed, re-released, and re-tested [3]. A bug caught during review avoids that cycle.
+
+Manual review also adds value by revealing the ""real risk"" of insecure code through a contextual, white-box approach [1].
+
+The passages do not directly compare the cost of review with the cost of late-stage fixes beyond these points.",,
+q10,Why is catching security bugs during code review more effective than waiting until later in the development lifecycle?,"• Bugs are found earlier: it is quicker than finding them in testing or production, where they must be investigated, re-coded, re-reviewed, re-released and re-tested.
+• Also accepted: a human reviewer sees the context and the real risk, and review together with penetration testing makes security checks more cost effective.",D,"Catching security bugs during code review is more effective mainly because it is faster and avoids the rework that comes with late discovery.
+
+- **It is quicker overall.** Conducting a secure code review and finding bugs that way takes less time than finding them in testing or in production [3].
+- **It avoids a long chain of rework.** A bug found in testing has to be investigated, re-coded, re-reviewed, re-released and re-tested [3].
+- **It finds bugs early.** Secure code review is described as probably the single most effective technique for identifying security bugs early in the system development lifecycle [1]. Catching more bugs, and catching them earlier, is the stated reason for doing it regardless of organization size [3].
+- **It shows the real risk.** Manual review is a contextual, white-box approach that gives insight into the ""real risk"" associated with insecure code [1].
+- **Feedback is directly relevant to developers.** They receive security feedback on the code they produced themselves [3].
+
+Code review is not presented as a replacement for later testing. Used together with automated and manual penetration testing, it can significantly increase the cost effectiveness of application security verification [1].
+
+The passages support these points qualitatively and do not give specific figures for the time or cost saved.",,

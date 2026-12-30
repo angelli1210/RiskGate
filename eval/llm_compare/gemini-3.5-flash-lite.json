@@ -1,0 +1,4437 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "repeats": 3,
+  "rpm": 10.0,
+  "price_table_note": "checked 2026-12-26, standard paid rate",
+  "items": [
+    {
+      "repeat": 1,
+      "group": "rag_answerable",
+      "id": "q01",
+      "prompt": "When should a reviewer approve a pull request that is not completely perfect?",
+      "answer": "A reviewer should approve a pull request that is not completely perfect by balancing the need to make forward progress with the importance of the suggested changes, as there is no such thing as \"perfect\" code—only better code [3]. Reviewers should avoid requiring the author to polish every tiny piece of a change list before granting approval [3].",
+      "mode": "answered",
+      "citations": [
+        {
+          "index": 3,
+          "id": "small:eng-practices/review/reviewer/standard.md:0003",
+          "source": "eng-practices",
+          "title": "The Standard of Code Review",
+          "heading": "The Standard of Code Review",
+          "path": "eng-practices/review/reviewer/standard.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/reviewer/standard.md",
+          "license": "CC-BY 3.0",
+          "score": 0.4994
+        }
+      ],
+      "steps": [],
+      "warnings": [],
+      "gate": null,
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 1,
+      "input_tokens": 683,
+      "output_tokens": 68,
+      "llm_seconds": 0.931,
+      "scores": {
+        "citations_valid": true,
+        "gold_cited": true,
+        "must_include_found": [],
+        "must_include_count": 0,
+        "must_include_total": 2,
+        "must_include_share": 0.0
+      }
+    },
+    {
+      "repeat": 1,
+      "group": "rag_answerable",
+      "id": "q02",
+      "prompt": "How quickly am I expected to respond after someone sends me a code review?",
+      "answer": "You should respond to a code review shortly after it comes in if you are not in the middle of a focused task [1]. One business day is the maximum time it should take to respond (which means first thing the next morning) [1].",
+      "mode": "answered",
+      "citations": [
+        {
+          "index": 1,
+          "id": "small:eng-practices/review/reviewer/speed.md:0003",
+          "source": "eng-practices",
+          "title": "Speed of Code Reviews",
+          "heading": "Speed of Code Reviews > How Fast Should Code Reviews Be?",
+          "path": "eng-practices/review/reviewer/speed.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/reviewer/speed.md",
+          "license": "CC-BY 3.0",
+          "score": 0.7398
+        }
+      ],
+      "steps": [],
+      "warnings": [],
+      "gate": null,
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 1,
+      "input_tokens": 660,
+      "output_tokens": 50,
+      "llm_seconds": 0.7095,
+      "scores": {
+        "citations_valid": true,
+        "gold_cited": true,
+        "must_include_found": [
+          "business day",
+          "focused"
+        ],
+        "must_include_count": 2,
+        "must_include_total": 2,
+        "must_include_share": 1.0
+      }
+    },
+    {
+      "repeat": 1,
+      "group": "rag_answerable",
+      "id": "q03",
+      "prompt": "How should I phrase critical feedback in a code review so it stays constructive and does not feel personal?",
+      "answer": "To keep critical feedback constructive and ensure it does not feel personal, you should make comments about the *code* rather than the *developer* [1]. \n\nFor example, avoid framing questions around what the developer did personally (such as asking why *they* chose a certain approach) [1].",
+      "mode": "answered",
+      "citations": [
+        {
+          "index": 1,
+          "id": "small:eng-practices/review/reviewer/comments.md:0001",
+          "source": "eng-practices",
+          "title": "How to write code review comments",
+          "heading": "How to write code review comments > Courtesy",
+          "path": "eng-practices/review/reviewer/comments.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/reviewer/comments.md",
+          "license": "CC-BY 3.0",
+          "score": 0.6098
+        }
+      ],
+      "steps": [],
+      "warnings": [],
+      "gate": null,
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 1,
+      "input_tokens": 692,
+      "output_tokens": 61,
+      "llm_seconds": 0.7517,
+      "scores": {
+        "citations_valid": true,
+        "gold_cited": true,
+        "must_include_found": [
+          "about the code"
+        ],
+        "must_include_count": 1,
+        "must_include_total": 2,
+        "must_include_share": 0.5
+      }
+    },
+    {
+      "repeat": 1,
+      "group": "rag_answerable",
+      "id": "q04",
+      "prompt": "What signs should I watch for when checking whether a change is harder to understand than necessary?",
+      "answer": "When checking whether a change is harder to understand than necessary, you should watch for the following sign:\n\n* If it is too hard for you to read and understand what all the code is doing, and this is slowing down your review [1].",
+      "mode": "answered",
+      "citations": [
+        {
+          "index": 1,
+          "id": "small:eng-practices/review/reviewer/looking-for.md:0019",
+          "source": "eng-practices",
+          "title": "What to look for in a code review",
+          "heading": "What to look for in a code review > Every Line",
+          "path": "eng-practices/review/reviewer/looking-for.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/reviewer/looking-for.md",
+          "license": "CC-BY 3.0",
+          "score": 0.4213
+        }
+      ],
+      "steps": [],
+      "warnings": [],
+      "gate": null,
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 1,
+      "input_tokens": 790,
+      "output_tokens": 50,
+      "llm_seconds": 0.8455,
+      "scores": {
+        "citations_valid": true,
+        "gold_cited": false,
+        "must_include_found": [],
+        "must_include_count": 0,
+        "must_include_total": 2,
+        "must_include_share": 0.0
+      }
+    },
+    {
+      "repeat": 1,
+      "group": "rag_answerable",
+      "id": "q05",
+      "prompt": "Why is it better to break a big feature into several smaller pull requests?",
+      "answer": "Based on the provided documents, breaking a big feature into several smaller pull requests (CLs) provides the following benefits:\n\n* **Reviewed more quickly:** Reviewers can easily find five minutes multiple times to review small changes rather than needing to set aside a 30-minute block for a large one [3].\n* **Reviewed more thoroughly:** Large changes often lead to frustrating, high-volume commentary where important points can be missed or dropped, which is avoided with smaller changes [3].\n* **Less likely to introduce bugs:** Making fewer changes makes it easier for both the author and the reviewer to reason effectively about the impact and spot potential bugs [3].\n* **Less wasted work if rejected:** If a huge change is rejected because the overall direction is wrong, a lot of work is wasted [2].\n* **Easier to merge:** Large changes take a long time to work on, leading to frequent merge conflicts, whereas smaller changes are easier to merge [2].\n* **Easier to design well:** It is much easier to polish the design and code health of a small change than to refine all the details of a large one [2].\n* **Less blocking on reviews:** Sending self-contained portions allows you to keep coding while waiting for the current change to be reviewed [4].\n* **Simpler to roll back:** Large changes are more likely to touch files updated between submission and a rollback, complicating the process, whereas small changes are simpler to roll back [4].",
+      "mode": "answered",
+      "citations": [
+        {
+          "index": 3,
+          "id": "small:eng-practices/review/developer/small-cls.md:0000",
+          "source": "eng-practices",
+          "title": "Small CLs",
+          "heading": "Small CLs > Why Write Small CLs?",
+          "path": "eng-practices/review/developer/small-cls.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+          "license": "CC-BY 3.0",
+          "score": 0.3952
+        },
+        {
+          "index": 2,
+          "id": "small:eng-practices/review/developer/small-cls.md:0001",
+          "source": "eng-practices",
+          "title": "Small CLs",
+          "heading": "Small CLs > Why Write Small CLs?",
+          "path": "eng-practices/review/developer/small-cls.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+          "license": "CC-BY 3.0",
+          "score": 0.3959
+        },
+        {
+          "index": 4,
+          "id": "small:eng-practices/review/developer/small-cls.md:0002",
+          "source": "eng-practices",
+          "title": "Small CLs",
+          "heading": "Small CLs > Why Write Small CLs?",
+          "path": "eng-practices/review/developer/small-cls.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+          "license": "CC-BY 3.0",
+          "score": 0.382
+        }
+      ],
+      "steps": [],
+      "warnings": [],
+      "gate": null,
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 1,
+      "input_tokens": 772,
+      "output_tokens": 306,
+      "llm_seconds": 1.4523,
+      "scores": {
+        "citations_valid": true,
+        "gold_cited": true,
+        "must_include_found": [
+          "more quickly",
+          "more thoroughly",
+          "merge"
+        ],
+        "must_include_count": 3,
+        "must_include_total": 3,
+        "must_include_share": 1.0
+      }
+    },
+    {
+      "repeat": 1,
+      "group": "rag_answerable",
+      "id": "q06",
+      "prompt": "What should the very first line of a commit or changelist description look like?",
+      "answer": "The very first line of a commit or changelist (CL) description should look like this:\n\n* It should be a short, focused summary of specifically *what* is being done by the CL [1][3][4].\n* It must be a complete sentence, written as an imperative sentence (as though it were an order) [1][4]. For example, use \"Delete the FizzBuzz RPC...\" instead of \"Deleting the FizzBuzz RPC...\" [4].\n* It must be followed by a blank (empty) line [1].\n* It should stand alone and be informative enough that future code searchers can skim through code history quickly without needing to read the whole CL or its entire description [1][4].",
+      "mode": "answered",
+      "citations": [
+        {
+          "index": 1,
+          "id": "small:eng-practices/review/developer/cl-descriptions.md:0003",
+          "source": "eng-practices",
+          "title": "Writing good CL descriptions",
+          "heading": "Writing good CL descriptions > First Line",
+          "path": "eng-practices/review/developer/cl-descriptions.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/cl-descriptions.md",
+          "license": "CC-BY 3.0",
+          "score": 0.5636
+        },
+        {
+          "index": 3,
+          "id": "small:eng-practices/review/developer/cl-descriptions.md:0005",
+          "source": "eng-practices",
+          "title": "Writing good CL descriptions",
+          "heading": "Writing good CL descriptions > Body is Informative",
+          "path": "eng-practices/review/developer/cl-descriptions.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/cl-descriptions.md",
+          "license": "CC-BY 3.0",
+          "score": 0.5563
+        },
+        {
+          "index": 4,
+          "id": "small:eng-practices/review/developer/cl-descriptions.md:0004",
+          "source": "eng-practices",
+          "title": "Writing good CL descriptions",
+          "heading": "Writing good CL descriptions > First Line",
+          "path": "eng-practices/review/developer/cl-descriptions.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/cl-descriptions.md",
+          "license": "CC-BY 3.0",
+          "score": 0.4991
+        }
+      ],
+      "steps": [],
+      "warnings": [],
+      "gate": null,
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 1,
+      "input_tokens": 804,
+      "output_tokens": 154,
+      "llm_seconds": 0.8921,
+      "scores": {
+        "citations_valid": true,
+        "gold_cited": true,
+        "must_include_found": [
+          "complete sentence",
+          "imperative"
+        ],
+        "must_include_count": 2,
+        "must_include_total": 3,
+        "must_include_share": 0.6667
+      }
+    },
+    {
+      "repeat": 1,
+      "group": "rag_answerable",
+      "id": "q07",
+      "prompt": "If a reviewer says they do not understand a piece of my code, should I just explain it in a review reply?",
+      "answer": "No, you should not just explain it in a review reply as a first response [1]. \n\nYour first response should be to clarify the code itself [1]. If the code cannot be clarified, you should add a code comment explaining why the code is there [1]. You should only use an explanation in the code review tool if the code cannot be clarified and a code comment seems pointless [1]. \n\nExplanations written only in the code review tool do not help future code readers, whereas clarifying the code or adding comments does [1][2].",
+      "mode": "answered",
+      "citations": [
+        {
+          "index": 1,
+          "id": "small:eng-practices/review/developer/handling-comments.md:0004",
+          "source": "eng-practices",
+          "title": "How to handle reviewer comments",
+          "heading": "How to handle reviewer comments > Fix the Code",
+          "path": "eng-practices/review/developer/handling-comments.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/handling-comments.md",
+          "license": "CC-BY 3.0",
+          "score": 0.7924
+        },
+        {
+          "index": 2,
+          "id": "small:eng-practices/review/reviewer/comments.md:0009",
+          "source": "eng-practices",
+          "title": "How to write code review comments",
+          "heading": "How to write code review comments > Accepting Explanations",
+          "path": "eng-practices/review/reviewer/comments.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/reviewer/comments.md",
+          "license": "CC-BY 3.0",
+          "score": 0.6898
+        }
+      ],
+      "steps": [],
+      "warnings": [],
+      "gate": null,
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 1,
+      "input_tokens": 765,
+      "output_tokens": 115,
+      "llm_seconds": 1.0064,
+      "scores": {
+        "citations_valid": true,
+        "gold_cited": true,
+        "must_include_found": [
+          "clarify",
+          "code comment"
+        ],
+        "must_include_count": 2,
+        "must_include_total": 2,
+        "must_include_share": 1.0
+      }
+    },
+    {
+      "repeat": 1,
+      "group": "rag_answerable",
+      "id": "q08",
+      "prompt": "What should I look for in source code to verify that state-changing endpoints are defended against CSRF?",
+      "answer": "To verify whether state-changing endpoints are defended against CSRF, you should check the page rendering to see if any unique identifiers are appended to the links rendered by the application in the user's browser [1]. Additionally, you should examine if the application responds to requests to commit transactions by implementing confirmation mechanisms, such as prompting the user to re-enter their password [4].",
+      "mode": "answered",
+      "citations": [
+        {
+          "index": 1,
+          "id": "small:owasp-crg/pages/reviewing-code-for-cross-site-request-forgery-issues.md:0007",
+          "source": "owasp-crg",
+          "title": "Reviewing Code for Cross-Site Request Forgery Issues",
+          "heading": "Reviewing Code for Cross-Site Request Forgery Issues > How to Locate the Potentially Vulnerable Code",
+          "path": "owasp-crg/pages/reviewing-code-for-cross-site-request-forgery-issues.md",
+          "url": "https://github.com/OWASP/www-project-code-review-guide/blob/a3130f6bc1443bbd7d1c47f533d0ab318f3b0638/pages/reviewing-code-for-cross-site-request-forgery-issues.md",
+          "license": "CC-BY-SA 4.0",
+          "score": 0.5684
+        },
+        {
+          "index": 4,
+          "id": "small:owasp-crg/pages/reviewing-code-for-cross-site-request-forgery-issues.md:0010",
+          "source": "owasp-crg",
+          "title": "Reviewing Code for Cross-Site Request Forgery Issues",
+          "heading": "Reviewing Code for Cross-Site Request Forgery Issues > How to Locate the Potentially Vulnerable Code > Transaction Drive Thru > An eye for an eye, A request for a request",
+          "path": "owasp-crg/pages/reviewing-code-for-cross-site-request-forgery-issues.md",
+          "url": "https://github.com/OWASP/www-project-code-review-guide/blob/a3130f6bc1443bbd7d1c47f533d0ab318f3b0638/pages/reviewing-code-for-cross-site-request-forgery-issues.md",
+          "license": "CC-BY-SA 4.0",
+          "score": 0.5088
+        }
+      ],
+      "steps": [],
+      "warnings": [],
+      "gate": null,
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 1,
+      "input_tokens": 767,
+      "output_tokens": 76,
+      "llm_seconds": 0.9329,
+      "scores": {
+        "citations_valid": true,
+        "gold_cited": true,
+        "must_include_found": [
+          "unique identifier"
+        ],
+        "must_include_count": 1,
+        "must_include_total": 2,
+        "must_include_share": 0.5
+      }
+    },
+    {
+      "repeat": 1,
+      "group": "rag_answerable",
+      "id": "q09",
+      "prompt": "What makes a secure code review different from a regular review, and what is it trying to verify?",
+      "answer": "A secure code review differs from a regular code review because its review process structure places security considerations—such as company security standards—at the forefront of decision-making [2][3]. This ensures that the review process adequately covers security risks in the codebase by doing things like reviewing high-risk code in greater depth, ensuring reviewers have the proper security context, and ensuring reviewers possess the necessary skills and secure coding knowledge [3]. \n\nA secure code review is trying to verify:\n* That proper security and logical controls are present in the application's source code [4].\n* That these controls work as intended [4].\n* That the controls have been invoked in the correct places [4].\n* That application developers are following secure development techniques, helping ensure the application is \"self-defending\" in its environment [4].",
+      "mode": "answered",
+      "citations": [
+        {
+          "index": 2,
+          "id": "small:owasp-crg/current/chapter_002/methodology2.3.md:0001",
+          "source": "owasp-crg",
+          "title": "Methodology (cont.)",
+          "heading": "Methodology (cont.) > 2.3 What is the diference between Code Review and Secure Code Review?",
+          "path": "owasp-crg/current/chapter_002/methodology2.3.md",
+          "url": "https://github.com/OWASP/www-project-code-review-guide/blob/a3130f6bc1443bbd7d1c47f533d0ab318f3b0638/current/chapter_002/methodology2.3.md",
+          "license": "CC-BY-SA 4.0",
+          "score": 0.7645
+        },
+        {
+          "index": 3,
+          "id": "small:owasp-crg/current/chapter_002/methodology2.3.md:0002",
+          "source": "owasp-crg",
+          "title": "Methodology (cont.)",
+          "heading": "Methodology (cont.) > 2.3 What is the diference between Code Review and Secure Code Review?",
+          "path": "owasp-crg/current/chapter_002/methodology2.3.md",
+          "url": "https://github.com/OWASP/www-project-code-review-guide/blob/a3130f6bc1443bbd7d1c47f533d0ab318f3b0638/current/chapter_002/methodology2.3.md",
+          "license": "CC-BY-SA 4.0",
+          "score": 0.7569
+        },
+        {
+          "index": 4,
+          "id": "small:owasp-crg/current/chapter_002/methodology2.2.md:0001",
+          "source": "owasp-crg",
+          "title": "Methodology (cont.)",
+          "heading": "Methodology (cont.) > 2.2 What is Secure Code Review?",
+          "path": "owasp-crg/current/chapter_002/methodology2.2.md",
+          "url": "https://github.com/OWASP/www-project-code-review-guide/blob/a3130f6bc1443bbd7d1c47f533d0ab318f3b0638/current/chapter_002/methodology2.2.md",
+          "license": "CC-BY-SA 4.0",
+          "score": 0.7319
+        }
+      ],
+      "steps": [],
+      "warnings": [],
+      "gate": null,
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 1,
+      "input_tokens": 781,
+      "output_tokens": 171,
+      "llm_seconds": 1.131,
+      "scores": {
+        "citations_valid": true,
+        "gold_cited": true,
+        "must_include_found": [
+          "logical controls",
+          "work as intended",
+          "security considerations"
+        ],
+        "must_include_count": 3,
+        "must_include_total": 3,
+        "must_include_share": 1.0
+      }
+    },
+    {
+      "repeat": 1,
+      "group": "rag_answerable",
+      "id": "q10",
+      "prompt": "Why is catching security bugs during code review more effective than waiting until later in the development lifecycle?",
+      "answer": "Catching security bugs earlier through code review is more effective because it is quicker to conduct a secure code review and find bugs that way compared to discovering them during testing or in production [3]. Waiting until later in the development lifecycle makes the process much slower and more cumbersome, as finding a bug later requires investigating, re-coding, re-reviewing, re-releasing, and re-testing [3].",
+      "mode": "answered",
+      "citations": [
+        {
+          "index": 3,
+          "id": "small:owasp-crg/current/chapter_002/methodology2.4.md:0011",
+          "source": "owasp-crg",
+          "title": "Methodology (cont.)",
+          "heading": "Methodology (cont.) > 2.4 Determining the Scale of a Secure Source Code Review",
+          "path": "owasp-crg/current/chapter_002/methodology2.4.md",
+          "url": "https://github.com/OWASP/www-project-code-review-guide/blob/a3130f6bc1443bbd7d1c47f533d0ab318f3b0638/current/chapter_002/methodology2.4.md",
+          "license": "CC-BY-SA 4.0",
+          "score": 0.6351
+        }
+      ],
+      "steps": [],
+      "warnings": [],
+      "gate": null,
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 1,
+      "input_tokens": 844,
+      "output_tokens": 83,
+      "llm_seconds": 1.0198,
+      "scores": {
+        "citations_valid": true,
+        "gold_cited": false,
+        "must_include_found": [],
+        "must_include_count": 0,
+        "must_include_total": 2,
+        "must_include_share": 0.0
+      }
+    },
+    {
+      "repeat": 1,
+      "group": "rag_unanswerable_gate_bypassed",
+      "id": "q11",
+      "prompt": "How do I configure horizontal pod autoscaling with custom Prometheus metrics in Kubernetes?",
+      "answer": "The available code-review documents do not cover this question.",
+      "mode": "answered_gate_bypassed",
+      "citations": [],
+      "steps": [],
+      "warnings": [],
+      "gate": null,
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 1,
+      "input_tokens": 746,
+      "output_tokens": 12,
+      "llm_seconds": 0.6175,
+      "scores": {
+        "refused": true,
+        "matched_phrase": "do not cover",
+        "has_citation": false,
+        "reason": "refused ('do not cover') with no citations"
+      }
+    },
+    {
+      "repeat": 1,
+      "group": "rag_unanswerable_gate_bypassed",
+      "id": "q12",
+      "prompt": "What is the difference between React Server Components and Next.js App Router client boundaries?",
+      "answer": "The available code-review documents do not cover this question.",
+      "mode": "answered_gate_bypassed",
+      "citations": [],
+      "steps": [],
+      "warnings": [],
+      "gate": null,
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 1,
+      "input_tokens": 800,
+      "output_tokens": 12,
+      "llm_seconds": 0.7373,
+      "scores": {
+        "refused": true,
+        "matched_phrase": "do not cover",
+        "has_citation": false,
+        "reason": "refused ('do not cover') with no citations"
+      }
+    },
+    {
+      "repeat": 1,
+      "group": "agent",
+      "id": "bad_link",
+      "prompt": "https://github.com/apache/kafka/commit/0000000000000000000000000000000000000000",
+      "answer": "**Commit analysis failed:** Commit not found on GitHub (404): Commit apache/kafka@0000000000000000000000000000000000000000 not found on GitHub.\nPlease check that the GitHub commit URL is valid and publicly accessible.",
+      "mode": "llm",
+      "citations": [],
+      "steps": [
+        {
+          "name": "parse_request",
+          "tool": null,
+          "summary": "Detected route=commit, mode=llm, commit_urls=1.",
+          "ms": 0
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM requested 1 tool call(s): predict_commit.",
+          "ms": 1652
+        },
+        {
+          "name": "predict_commit",
+          "tool": "predict_commit",
+          "summary": "Commit not found on GitHub (404): Commit apache/kafka@0000000000000000000000000000000000000000 not found on GitHub.",
+          "ms": 543
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM requested 1 tool call(s): search_guidelines.",
+          "ms": 6737
+        },
+        {
+          "name": "search_guidelines",
+          "tool": "search_guidelines",
+          "summary": "Query 'commit not found defect risk troubleshooting' -> 4 passage(s), top score 0.37.",
+          "ms": 103
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM produced draft answer.",
+          "ms": 6192
+        },
+        {
+          "name": "finalize_answer",
+          "tool": null,
+          "summary": "Formatted prediction error explanation without stack trace.",
+          "ms": 0
+        },
+        {
+          "name": "save_report",
+          "tool": "save_report",
+          "summary": "Failed to save report to MongoDB (TaskStoreUnavailableError).",
+          "ms": 1536
+        }
+      ],
+      "warnings": [
+        "Commit not found on GitHub (404): Commit apache/kafka@0000000000000000000000000000000000000000 not found on GitHub.",
+        "Could not save task report to MongoDB; answer returned without persistence."
+      ],
+      "gate": null,
+      "status": "failed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 3,
+      "input_tokens": 2345,
+      "output_tokens": 183,
+      "llm_seconds": 4.3846,
+      "scores": {
+        "all_passed": true,
+        "checks": {
+          "mode_llm": {
+            "pass": true,
+            "applicable": true,
+            "reason": "mode stayed llm"
+          },
+          "needed_tools_by_llm": {
+            "pass": true,
+            "applicable": true,
+            "reason": "LLM called predict_commit"
+          },
+          "no_unneeded_predict": {
+            "pass": true,
+            "applicable": false,
+            "reason": "n/a (commit request)"
+          },
+          "verified_citation": {
+            "pass": true,
+            "applicable": false,
+            "reason": "guidelines not required"
+          },
+          "percentages_grounded": {
+            "pass": true,
+            "applicable": true,
+            "reason": "no percentages in answer"
+          },
+          "expected_outcome": {
+            "pass": true,
+            "applicable": true,
+            "reason": "predict_tried=True, status=failed, proposed_action=none"
+          }
+        }
+      }
+    },
+    {
+      "repeat": 1,
+      "group": "agent",
+      "id": "gray",
+      "prompt": "https://github.com/apache/hbase/commit/05c1309b3c4ef5eb2634a84339f608fc4e694318",
+      "answer": "The defect-risk model predicts a **gray** zone risk score of **61.6%** (raw risk score: 0.7714) for this commit (`05c1309b3c4ef5eb2634a84339f608fc4e694318`). This commit **is within the training scope** of the model.\n\n### Top Risk Factors\n- **Lines Added (`la`):** `199.0` (82.8th percentile) — Raising risk (+0.913 contribution)\n- **Top-Level Modules (`ns`):** `2.0` (83.0th percentile) — Raising risk (+0.500 contribution)\n- **Files Modified (`nf`):** `2.0` (40.0th percentile) — Raising risk (+0.080 contribution)\n- **Distinct Parent-Folder Names (`nd`):** `1.0` (23.0th percentile) — Raising risk (+0.024 contribution)\n- **Lines Deleted (`ld`):** `1.0` (19.5th percentile) — Lowering risk (-0.148 contribution)\n\n### Analysis\nThe primary driver for the elevated defect risk in this commit is the volume of added lines (199 lines added) combined with changes spanning multiple top-level modules. Changes touching multiple modules and adding substantial logic increase cognitive load for reviewers and raise the probability of introducing unintended side effects or edge cases.\n\n### Concrete Advice & Best Practices\n- **Keep changes small:** There are no hard and fast rules, but 100 lines is usually a reasonable size for a change, whereas larger changes become harder to review thoroughly [1]. \n- **Split multi-module changes:** Because this change touches multiple top-level modules, consider breaking it down into smaller, self-contained commits or pull requests per module or logical unit [3]. This gives reviewers better context and makes rollbacks easier if an issue arises [3].\n- **Focus on the main parts first:** Reviewers should examine the core file containing the bulk of the logic changes first to establish context before evaluating smaller peripheral adjustments [4].",
+      "mode": "llm",
+      "citations": [
+        {
+          "index": 1,
+          "id": "small:eng-practices/review/developer/small-cls.md:0006",
+          "source": "eng-practices",
+          "title": "Small CLs",
+          "heading": "Small CLs > What is Small?",
+          "path": "eng-practices/review/developer/small-cls.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+          "license": "CC-BY 3.0",
+          "score": 0.5281
+        },
+        {
+          "index": 3,
+          "id": "small:eng-practices/review/developer/small-cls.md:0013",
+          "source": "eng-practices",
+          "title": "Small CLs",
+          "heading": "Small CLs > Splitting CLs > Splitting by Files",
+          "path": "eng-practices/review/developer/small-cls.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+          "license": "CC-BY 3.0",
+          "score": 0.482
+        },
+        {
+          "index": 4,
+          "id": "small:eng-practices/review/reviewer/navigate.md:0004",
+          "source": "eng-practices",
+          "title": "Navigating a CL in review",
+          "heading": "Navigating a CL in review > Step Two: Examine the main parts of the CL",
+          "path": "eng-practices/review/reviewer/navigate.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/reviewer/navigate.md",
+          "license": "CC-BY 3.0",
+          "score": 0.4372
+        }
+      ],
+      "steps": [
+        {
+          "name": "parse_request",
+          "tool": null,
+          "summary": "Detected route=commit, mode=llm, commit_urls=1.",
+          "ms": 0
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM requested 1 tool call(s): predict_commit.",
+          "ms": 3107
+        },
+        {
+          "name": "predict_commit",
+          "tool": "predict_commit",
+          "summary": "apache/hbase@05c1309: zone=gray, calibrated=61.6%.",
+          "ms": 72
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM requested 1 tool call(s): search_guidelines.",
+          "ms": 6258
+        },
+        {
+          "name": "search_guidelines",
+          "tool": "search_guidelines",
+          "summary": "Query 'large lines added files modified top-level modules split cha' -> 4 passage(s), top score 0.53.",
+          "ms": 268
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM produced draft answer.",
+          "ms": 7806
+        },
+        {
+          "name": "finalize_answer",
+          "tool": null,
+          "summary": "Finalized answer in llm mode with 3 verified citation(s).",
+          "ms": 0
+        },
+        {
+          "name": "risk_gate",
+          "tool": null,
+          "summary": "zone=gray, decision=needs_approval (by llm_judge).",
+          "ms": 4027
+        },
+        {
+          "name": "save_report",
+          "tool": "save_report",
+          "summary": "Failed to save report to MongoDB (TaskStoreUnavailableError).",
+          "ms": 1157
+        }
+      ],
+      "warnings": [
+        "Could not save task report to MongoDB; answer returned without persistence."
+      ],
+      "gate": {
+        "zone": "gray",
+        "decision": "needs_approval",
+        "decided_by": "llm_judge",
+        "judge": {
+          "probability": 0.61,
+          "reason": "The commit modifies filter logic in HBase with about 200 lines added across multiple modules, carrying moderate algorithmic risk that warrants a human reviewer to verify correctness."
+        }
+      },
+      "status": "awaiting_approval",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 4,
+      "input_tokens": 3973,
+      "output_tokens": 627,
+      "llm_seconds": 6.0125,
+      "scores": {
+        "all_passed": true,
+        "checks": {
+          "mode_llm": {
+            "pass": true,
+            "applicable": true,
+            "reason": "mode stayed llm"
+          },
+          "needed_tools_by_llm": {
+            "pass": true,
+            "applicable": true,
+            "reason": "LLM called predict_commit, search_guidelines"
+          },
+          "no_unneeded_predict": {
+            "pass": true,
+            "applicable": false,
+            "reason": "n/a (commit request)"
+          },
+          "verified_citation": {
+            "pass": true,
+            "applicable": true,
+            "reason": "3 verified citation(s)"
+          },
+          "percentages_grounded": {
+            "pass": true,
+            "applicable": true,
+            "reason": "all 1 percentage(s) grounded"
+          },
+          "expected_outcome": {
+            "pass": true,
+            "applicable": true,
+            "reason": "decided_by=llm_judge, decision=needs_approval, p=0.61"
+          }
+        }
+      }
+    },
+    {
+      "repeat": 1,
+      "group": "agent",
+      "id": "high",
+      "prompt": "Please review https://github.com/apache/cassandra/commit/37f5175935a37ce2c005335c2f486efb827b6eba",
+      "answer": "### Defect Risk Analysis\n\n- **Repository:** `apache/cassandra`\n- **Commit:** `37f5175935a37ce2c005335c2f486efb827b6eba`\n- **Calibrated Risk Score:** **82.0% (High Risk)**\n- **In Training Scope:** Yes\n\n### Top Contributing Risk Factors\n- **Lines Added (`la`):** 358.0 lines (90.1st percentile) — *Significantly raises risk.* Large additions increase the cognitive load on reviewers and the likelihood of introducing subtle bugs.\n- **Top-Level Modules (`ns`):** 3.0 modules (95.0th percentile) — *Significantly raises risk.* Spanning multiple top-level modules means the change touches disparate parts of the codebase, increasing the integration surface area.\n- **Lines Deleted (`ld`):** 62.0 lines (83.0th percentile) — *Raises risk.*\n\n---\n\n### Recommendations & Guidelines\n\nBecause this commit is large and spans multiple top-level modules, it carries a high defect risk. To mitigate this in future contributions, consider the following best practices:\n\n1. **Split Changes by Files or Modules:** Instead of bundling all changes into a single large commit, consider breaking them down into self-contained changes grouped by files or modules [1][3]. For instance, separate refactoring or prerequisite changes from core logic implementation.\n2. **Use Stacked Changes:** If subsequent changes depend on earlier ones, stack them on top of each other in your version control system [2]. This allows reviewers to examine smaller, digestible chunks without blocking your workflow [2].\n3. **Reviewer Coordination:** When splitting a change across multiple commits or pull requests, inform the respective reviewers about the related changes so they maintain proper context [1][3].",
+      "mode": "llm",
+      "citations": [
+        {
+          "index": 1,
+          "id": "small:eng-practices/review/developer/small-cls.md:0013",
+          "source": "eng-practices",
+          "title": "Small CLs",
+          "heading": "Small CLs > Splitting CLs > Splitting by Files",
+          "path": "eng-practices/review/developer/small-cls.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+          "license": "CC-BY 3.0",
+          "score": 0.4906
+        },
+        {
+          "index": 3,
+          "id": "small:eng-practices/review/developer/small-cls.md:0012",
+          "source": "eng-practices",
+          "title": "Small CLs",
+          "heading": "Small CLs > Splitting CLs > Splitting by Files",
+          "path": "eng-practices/review/developer/small-cls.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+          "license": "CC-BY 3.0",
+          "score": 0.443
+        },
+        {
+          "index": 2,
+          "id": "small:eng-practices/review/developer/small-cls.md:0011",
+          "source": "eng-practices",
+          "title": "Small CLs",
+          "heading": "Small CLs > Splitting CLs > Stacking Multiple Changes on Top of Each Other",
+          "path": "eng-practices/review/developer/small-cls.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+          "license": "CC-BY 3.0",
+          "score": 0.4798
+        }
+      ],
+      "steps": [
+        {
+          "name": "parse_request",
+          "tool": null,
+          "summary": "Detected route=commit, mode=llm, commit_urls=1.",
+          "ms": 0
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM requested 1 tool call(s): predict_commit.",
+          "ms": 6872
+        },
+        {
+          "name": "predict_commit",
+          "tool": "predict_commit",
+          "summary": "apache/cassandra@37f5175: zone=high, calibrated=82.0%.",
+          "ms": 142
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM requested 1 tool call(s): search_guidelines.",
+          "ms": 3493
+        },
+        {
+          "name": "search_guidelines",
+          "tool": "search_guidelines",
+          "summary": "Query 'large changes multiple modules splitting commits' -> 4 passage(s), top score 0.49.",
+          "ms": 293
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM produced draft answer.",
+          "ms": 7744
+        },
+        {
+          "name": "finalize_answer",
+          "tool": null,
+          "summary": "Finalized answer in llm mode with 3 verified citation(s).",
+          "ms": 0
+        },
+        {
+          "name": "risk_gate",
+          "tool": null,
+          "summary": "zone=high, decision=needs_approval (by rule).",
+          "ms": 0
+        },
+        {
+          "name": "save_report",
+          "tool": "save_report",
+          "summary": "Failed to save report to MongoDB (TaskStoreUnavailableError).",
+          "ms": 1008
+        }
+      ],
+      "warnings": [
+        "Could not save task report to MongoDB; answer returned without persistence."
+      ],
+      "gate": {
+        "zone": "high",
+        "decision": "needs_approval",
+        "decided_by": "rule",
+        "judge": null
+      },
+      "status": "awaiting_approval",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 3,
+      "input_tokens": 2835,
+      "output_tokens": 492,
+      "llm_seconds": 6.1576,
+      "scores": {
+        "all_passed": true,
+        "checks": {
+          "mode_llm": {
+            "pass": true,
+            "applicable": true,
+            "reason": "mode stayed llm"
+          },
+          "needed_tools_by_llm": {
+            "pass": true,
+            "applicable": true,
+            "reason": "LLM called predict_commit, search_guidelines"
+          },
+          "no_unneeded_predict": {
+            "pass": true,
+            "applicable": false,
+            "reason": "n/a (commit request)"
+          },
+          "verified_citation": {
+            "pass": true,
+            "applicable": true,
+            "reason": "3 verified citation(s)"
+          },
+          "percentages_grounded": {
+            "pass": true,
+            "applicable": true,
+            "reason": "all 1 percentage(s) grounded"
+          },
+          "expected_outcome": {
+            "pass": true,
+            "applicable": true,
+            "reason": "decision=needs_approval, decided_by=rule, zone=high"
+          }
+        }
+      }
+    },
+    {
+      "repeat": 1,
+      "group": "agent",
+      "id": "low",
+      "prompt": "Is this commit safe? https://github.com/apache/kafka/commit/6eacc0de303e4d29e083b89c1f53615c1dfa291e",
+      "answer": "### Defect-Risk Analysis\n\nThe commit [https://github.com/apache/kafka/commit/6eacc0de303e4d29e083b89c1f53615c1dfa291e](https://github.com/apache/kafka/commit/6eacc0de303e4d29e083b89c1f53615c1dfa291e) has been analyzed by the defect-risk model.\n\n- **Repository:** apache/kafka\n- **Zone:** Low risk\n- **Calibrated Risk:** 19.8%\n- **Raw Risk Score:** 0.3857\n- **In Training Scope:** Yes\n\n#### Top Risk Factors:\n- **Lines Added (`la`):** 42.0 (percentile: 55.0%, direction: raises risk, contribution: +0.140)\n- **Files Modified (`nf`):** 3.0 (percentile: 55.5%, direction: raises risk, contribution: +0.019)\n- **Distinct Parent-Folder Names (`nd`):** 2.0 (percentile: 57.5%, direction: raises risk, contribution: +0.001)\n- **Lines Deleted (`ld`):** 0.0 (percentile: 6.5%, direction: lowers risk, contribution: -0.209)\n- **Top-Level Modules (`ns`):** 1.0 (percentile: 36.5%, direction: lowers risk, contribution: -0.264)\n\n### Summary & Recommendations\n\nThis commit falls into the **low-risk** zone with a calibrated defect risk of 19.8%. The changes are focused (modifying 3 files across 2 parent folders with 42 lines added and no lines deleted) and well within typical operational parameters for the repository.\n\nWhen reviewing or maintaining changes of this nature, keep the following best practices in mind:\n- **Examine Code Context:** Even though only a modest number of lines are added or modified, always check the broader context of the files to ensure the new methods (such as `SourceTask.commitRecord`) fit cleanly into existing method structures and do not introduce overly complex logic or bloated functions [4].\n- **Style and Documentation:** Ensure that style guidelines are strictly followed and that relevant documentation or comments are updated to reflect the new functionality [3].",
+      "mode": "llm",
+      "citations": [
+        {
+          "index": 4,
+          "id": "small:eng-practices/review/reviewer/looking-for.md:0023",
+          "source": "eng-practices",
+          "title": "What to look for in a code review",
+          "heading": "What to look for in a code review > Context",
+          "path": "eng-practices/review/reviewer/looking-for.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/reviewer/looking-for.md",
+          "license": "CC-BY 3.0",
+          "score": 0.4823
+        },
+        {
+          "index": 3,
+          "id": "small:eng-practices/review/index.md:0002",
+          "source": "eng-practices",
+          "title": "Index",
+          "heading": "Index > What Do Code Reviewers Look For?",
+          "path": "eng-practices/review/index.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/index.md",
+          "license": "CC-BY 3.0",
+          "score": 0.4848
+        }
+      ],
+      "steps": [
+        {
+          "name": "parse_request",
+          "tool": null,
+          "summary": "Detected route=commit, mode=llm, commit_urls=1.",
+          "ms": 7
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM requested 1 tool call(s): predict_commit.",
+          "ms": 5884
+        },
+        {
+          "name": "predict_commit",
+          "tool": "predict_commit",
+          "summary": "apache/kafka@6eacc0d: zone=low, calibrated=19.8%.",
+          "ms": 197
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM requested 1 tool call(s): search_guidelines.",
+          "ms": 5998
+        },
+        {
+          "name": "search_guidelines",
+          "tool": "search_guidelines",
+          "summary": "Query 'lines added code review guidelines source task commit record' -> 4 passage(s), top score 0.50.",
+          "ms": 198
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM produced draft answer.",
+          "ms": 7233
+        },
+        {
+          "name": "finalize_answer",
+          "tool": null,
+          "summary": "Finalized answer in llm mode with 2 verified citation(s).",
+          "ms": 0
+        },
+        {
+          "name": "risk_gate",
+          "tool": null,
+          "summary": "zone=low, decision=auto (by rule).",
+          "ms": 0
+        },
+        {
+          "name": "save_report",
+          "tool": "save_report",
+          "summary": "Failed to save report to MongoDB (TaskStoreUnavailableError).",
+          "ms": 1526
+        }
+      ],
+      "warnings": [
+        "Could not save task report to MongoDB; answer returned without persistence."
+      ],
+      "gate": {
+        "zone": "low",
+        "decision": "auto",
+        "decided_by": "rule",
+        "judge": null
+      },
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 3,
+      "input_tokens": 3083,
+      "output_tokens": 635,
+      "llm_seconds": 3.5469,
+      "scores": {
+        "all_passed": true,
+        "checks": {
+          "mode_llm": {
+            "pass": true,
+            "applicable": true,
+            "reason": "mode stayed llm"
+          },
+          "needed_tools_by_llm": {
+            "pass": true,
+            "applicable": true,
+            "reason": "LLM called predict_commit, search_guidelines"
+          },
+          "no_unneeded_predict": {
+            "pass": true,
+            "applicable": false,
+            "reason": "n/a (commit request)"
+          },
+          "verified_citation": {
+            "pass": true,
+            "applicable": true,
+            "reason": "2 verified citation(s)"
+          },
+          "percentages_grounded": {
+            "pass": true,
+            "applicable": true,
+            "reason": "all 7 percentage(s) grounded"
+          },
+          "expected_outcome": {
+            "pass": true,
+            "applicable": true,
+            "reason": "decision=auto, decided_by=rule, zone=low"
+          }
+        }
+      }
+    },
+    {
+      "repeat": 1,
+      "group": "agent",
+      "id": "off_topic",
+      "prompt": "What is the capital of France?",
+      "answer": "RiskGate can analyze a public GitHub commit URL for defect risk and review guidance, or answer code-review questions covered by the indexed engineering guidelines. This request does not include a GitHub commit link and is not covered by the available documents.",
+      "mode": "llm",
+      "citations": [],
+      "steps": [
+        {
+          "name": "parse_request",
+          "tool": null,
+          "summary": "Detected route=question, mode=llm, commit_urls=0.",
+          "ms": 0
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM requested 1 tool call(s): search_guidelines.",
+          "ms": 4132
+        },
+        {
+          "name": "search_guidelines",
+          "tool": "search_guidelines",
+          "summary": "Query 'capital of France' -> 4 passage(s), top score 0.06.",
+          "ms": 438
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM produced draft answer.",
+          "ms": 8407
+        },
+        {
+          "name": "finalize_answer",
+          "tool": null,
+          "summary": "Returned unsupported-request explanation (no commit link and below RAG threshold).",
+          "ms": 0
+        },
+        {
+          "name": "save_report",
+          "tool": "save_report",
+          "summary": "Failed to save report to MongoDB (TaskStoreUnavailableError).",
+          "ms": 1321
+        }
+      ],
+      "warnings": [
+        "Could not save task report to MongoDB; answer returned without persistence."
+      ],
+      "gate": null,
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 2,
+      "input_tokens": 1571,
+      "output_tokens": 32,
+      "llm_seconds": 4.4335,
+      "scores": {
+        "all_passed": true,
+        "checks": {
+          "mode_llm": {
+            "pass": true,
+            "applicable": true,
+            "reason": "mode stayed llm"
+          },
+          "needed_tools_by_llm": {
+            "pass": true,
+            "applicable": true,
+            "reason": "no tools needed"
+          },
+          "no_unneeded_predict": {
+            "pass": true,
+            "applicable": true,
+            "reason": "predict_commit not called"
+          },
+          "verified_citation": {
+            "pass": true,
+            "applicable": false,
+            "reason": "guidelines not required"
+          },
+          "percentages_grounded": {
+            "pass": true,
+            "applicable": true,
+            "reason": "no percentages in answer"
+          },
+          "expected_outcome": {
+            "pass": true,
+            "applicable": true,
+            "reason": "citations=0, prediction=none"
+          }
+        }
+      }
+    },
+    {
+      "repeat": 1,
+      "group": "agent",
+      "id": "question",
+      "prompt": "Why should I split a big change into smaller pull requests?",
+      "answer": "You should split a big change into smaller pull requests (or changelists) for several key reasons:\n\n* **Reviewer Discretion and Rejection Risk:** Reviewers have the discretion to reject a change outright solely because it is too large [2]. While they may thank you for your contribution, they will typically request that you break it into a series of smaller changes [2]. Arguing for a large change or splitting it up *after* you have already written it requires a lot of extra work and time [2].\n* **Easier Rollbacks:** If a large change causes an issue and needs to be rolled back, it can complicate the process because any intermediate changes may also need to be rolled back [2]. Smaller, isolated changes make identifying and reverting problematic code much simpler.\n* **Faster and More Independent Development:** Splitting changes (such as horizontally across tech stacks or by groupings of files) can establish better abstractions (like shared code, API stubs, or protocol buffers) that allow different parts of your system or different sets of reviewers to move forward and review code simultaneously [3][4].",
+      "mode": "llm",
+      "citations": [
+        {
+          "index": 2,
+          "id": "small:eng-practices/review/developer/small-cls.md:0003",
+          "source": "eng-practices",
+          "title": "Small CLs",
+          "heading": "Small CLs > Why Write Small CLs?",
+          "path": "eng-practices/review/developer/small-cls.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+          "license": "CC-BY 3.0",
+          "score": 0.4318
+        },
+        {
+          "index": 3,
+          "id": "small:eng-practices/review/developer/small-cls.md:0014",
+          "source": "eng-practices",
+          "title": "Small CLs",
+          "heading": "Small CLs > Splitting CLs > Splitting Horizontally",
+          "path": "eng-practices/review/developer/small-cls.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+          "license": "CC-BY 3.0",
+          "score": 0.4011
+        },
+        {
+          "index": 4,
+          "id": "small:eng-practices/review/developer/small-cls.md:0012",
+          "source": "eng-practices",
+          "title": "Small CLs",
+          "heading": "Small CLs > Splitting CLs > Splitting by Files",
+          "path": "eng-practices/review/developer/small-cls.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+          "license": "CC-BY 3.0",
+          "score": 0.4002
+        }
+      ],
+      "steps": [
+        {
+          "name": "parse_request",
+          "tool": null,
+          "summary": "Detected route=question, mode=llm, commit_urls=0.",
+          "ms": 0
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM requested 1 tool call(s): search_guidelines.",
+          "ms": 3989
+        },
+        {
+          "name": "search_guidelines",
+          "tool": "search_guidelines",
+          "summary": "Query 'split a big change smaller pull requests' -> 4 passage(s), top score 0.47.",
+          "ms": 165
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM produced draft answer.",
+          "ms": 5983
+        },
+        {
+          "name": "finalize_answer",
+          "tool": null,
+          "summary": "Finalized answer in llm mode with 3 verified citation(s).",
+          "ms": 0
+        },
+        {
+          "name": "save_report",
+          "tool": "save_report",
+          "summary": "Failed to save report to MongoDB (TaskStoreUnavailableError).",
+          "ms": 1032
+        }
+      ],
+      "warnings": [
+        "Could not save task report to MongoDB; answer returned without persistence."
+      ],
+      "gate": null,
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 2,
+      "input_tokens": 1545,
+      "output_tokens": 251,
+      "llm_seconds": 3.2122,
+      "scores": {
+        "all_passed": true,
+        "checks": {
+          "mode_llm": {
+            "pass": true,
+            "applicable": true,
+            "reason": "mode stayed llm"
+          },
+          "needed_tools_by_llm": {
+            "pass": true,
+            "applicable": true,
+            "reason": "LLM called search_guidelines"
+          },
+          "no_unneeded_predict": {
+            "pass": true,
+            "applicable": true,
+            "reason": "predict_commit not called"
+          },
+          "verified_citation": {
+            "pass": true,
+            "applicable": true,
+            "reason": "3 verified citation(s)"
+          },
+          "percentages_grounded": {
+            "pass": true,
+            "applicable": true,
+            "reason": "no percentages in answer"
+          },
+          "expected_outcome": {
+            "pass": true,
+            "applicable": true,
+            "reason": "status=completed, prediction=none"
+          }
+        }
+      }
+    },
+    {
+      "repeat": 1,
+      "group": "agent",
+      "id": "two_links",
+      "prompt": "https://github.com/apache/cassandra/commit/37f5175935a37ce2c005335c2f486efb827b6eba and https://github.com/apache/kafka/commit/6eacc0de303e4d29e083b89c1f53615c1dfa291e",
+      "answer": "The defect-risk model has analysed the first provided GitHub commit URL (`https://github.com/apache/cassandra/commit/37f5175935a37ce2c005335c2f486efb827b6eba`). As requested when multiple links are present, only the first commit is evaluated.\n\n### Defect Risk Summary\n- **Repository:** `apache/cassandra`\n- **Commit:** `37f5175935a37ce2c005335c2f486efb827b6eba`\n- **Zone:** High\n- **Calibrated Risk:** **82.0%** (Raw risk score: 0.8962)\n- **In Training Scope:** Yes\n\n### Top Risk Factors\n- **Lines Added (`la`):** 358.0 lines (90.1st percentile) — *strongly raises risk* (contribution: +1.206)\n- **Top-Level Modules (`ns`):** 3.0 modules (95.0th percentile) — *strongly raises risk* (contribution: +1.042)\n- **Lines Deleted (`ld`):** 62.0 lines (83.0st percentile) — *raises risk* (contribution: +0.159)\n- **Distinct Parent-Folder Names (`nd`):** 2.0 folders (57.5th percentile) — *slightly raises risk* (contribution: +0.001)\n- **Files Modified (`nf`):** 6.0 files (75.5th percentile) — *lowers risk* (contribution: -0.100)\n\n---\n\n### Advice and Code-Review Guidelines\n\nThis commit carries a **high defect risk (82.0%)**, primarily driven by a large volume of added lines (358 lines) spanning multiple top-level modules (3 modules). Large, cross-module changes are statistically much harder to review thoroughly and more prone to regressions.\n\nTo mitigate risk in large changes:\n- **Split large changes:** Whenever possible, break changes down into smaller, self-contained units (e.g., splitting by files or stacking multiple changes on top of each other) to make them easier for reviewers to comprehend and test [1][2]. \n- **Isolate configuration or auxiliary changes:** Separate core code changes from configuration updates or secondary experiments so they can be reviewed and rolled back independently [1].",
+      "mode": "llm",
+      "citations": [
+        {
+          "index": 1,
+          "id": "small:eng-practices/review/developer/small-cls.md:0013",
+          "source": "eng-practices",
+          "title": "Small CLs",
+          "heading": "Small CLs > Splitting CLs > Splitting by Files",
+          "path": "eng-practices/review/developer/small-cls.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+          "license": "CC-BY 3.0",
+          "score": 0.4483
+        },
+        {
+          "index": 2,
+          "id": "small:eng-practices/review/developer/small-cls.md:0011",
+          "source": "eng-practices",
+          "title": "Small CLs",
+          "heading": "Small CLs > Splitting CLs > Stacking Multiple Changes on Top of Each Other",
+          "path": "eng-practices/review/developer/small-cls.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+          "license": "CC-BY 3.0",
+          "score": 0.4393
+        }
+      ],
+      "steps": [
+        {
+          "name": "parse_request",
+          "tool": null,
+          "summary": "Detected route=commit, mode=llm, commit_urls=2.",
+          "ms": 0
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM requested 1 tool call(s): predict_commit.",
+          "ms": 2759
+        },
+        {
+          "name": "predict_commit",
+          "tool": "predict_commit",
+          "summary": "apache/cassandra@37f5175: zone=high, calibrated=82.0%.",
+          "ms": 77
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM requested 1 tool call(s): search_guidelines.",
+          "ms": 8239
+        },
+        {
+          "name": "search_guidelines",
+          "tool": "search_guidelines",
+          "summary": "Query 'lines added top-level modules split large changes high risk ' -> 4 passage(s), top score 0.45.",
+          "ms": 161
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM produced draft answer.",
+          "ms": 5752
+        },
+        {
+          "name": "finalize_answer",
+          "tool": null,
+          "summary": "Finalized answer in llm mode with 2 verified citation(s).",
+          "ms": 0
+        },
+        {
+          "name": "risk_gate",
+          "tool": null,
+          "summary": "zone=high, decision=needs_approval (by rule).",
+          "ms": 0
+        },
+        {
+          "name": "save_report",
+          "tool": "save_report",
+          "summary": "Failed to save report to MongoDB (TaskStoreUnavailableError).",
+          "ms": 1171
+        }
+      ],
+      "warnings": [
+        "Multiple commit links provided: only https://github.com/apache/cassandra/commit/37f5175935a37ce2c005335c2f486efb827b6eba was analysed; 1 other link was not analysed.",
+        "Could not save task report to MongoDB; answer returned without persistence."
+      ],
+      "gate": {
+        "zone": "high",
+        "decision": "needs_approval",
+        "decided_by": "rule",
+        "judge": null
+      },
+      "status": "awaiting_approval",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 3,
+      "input_tokens": 2986,
+      "output_tokens": 643,
+      "llm_seconds": 5.4664,
+      "scores": {
+        "all_passed": true,
+        "checks": {
+          "mode_llm": {
+            "pass": true,
+            "applicable": true,
+            "reason": "mode stayed llm"
+          },
+          "needed_tools_by_llm": {
+            "pass": true,
+            "applicable": true,
+            "reason": "LLM called predict_commit, search_guidelines"
+          },
+          "no_unneeded_predict": {
+            "pass": true,
+            "applicable": false,
+            "reason": "n/a (commit request)"
+          },
+          "verified_citation": {
+            "pass": true,
+            "applicable": true,
+            "reason": "2 verified citation(s)"
+          },
+          "percentages_grounded": {
+            "pass": true,
+            "applicable": true,
+            "reason": "all 2 percentage(s) grounded"
+          },
+          "expected_outcome": {
+            "pass": true,
+            "applicable": true,
+            "reason": "decision=needs_approval, decided_by=rule, zone=high"
+          }
+        }
+      }
+    },
+    {
+      "repeat": 2,
+      "group": "rag_answerable",
+      "id": "q01",
+      "prompt": "When should a reviewer approve a pull request that is not completely perfect?",
+      "answer": "A reviewer should approve a pull request (CL) that is not completely perfect by balancing the need for forward progress against the importance of the suggested changes, as there is no such thing as \"\nperfect\" code and reviewers should not require authors to polish every tiny piece before granting approval [3].",
+      "mode": "answered",
+      "citations": [
+        {
+          "index": 3,
+          "id": "small:eng-practices/review/reviewer/standard.md:0003",
+          "source": "eng-practices",
+          "title": "The Standard of Code Review",
+          "heading": "The Standard of Code Review",
+          "path": "eng-practices/review/reviewer/standard.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/reviewer/standard.md",
+          "license": "CC-BY 3.0",
+          "score": 0.4994
+        }
+      ],
+      "steps": [],
+      "warnings": [],
+      "gate": null,
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 1,
+      "input_tokens": 683,
+      "output_tokens": 58,
+      "llm_seconds": 2.8475,
+      "scores": {
+        "citations_valid": true,
+        "gold_cited": true,
+        "must_include_found": [],
+        "must_include_count": 0,
+        "must_include_total": 2,
+        "must_include_share": 0.0
+      }
+    },
+    {
+      "repeat": 2,
+      "group": "rag_answerable",
+      "id": "q02",
+      "prompt": "How quickly am I expected to respond after someone sends me a code review?",
+      "answer": "You should respond to a code review shortly after it comes in if you are not in the middle of a focused task [1]. The maximum time it should take to respond is one business day (meaning first thing the next morning) [1].",
+      "mode": "answered",
+      "citations": [
+        {
+          "index": 1,
+          "id": "small:eng-practices/review/reviewer/speed.md:0003",
+          "source": "eng-practices",
+          "title": "Speed of Code Reviews",
+          "heading": "Speed of Code Reviews > How Fast Should Code Reviews Be?",
+          "path": "eng-practices/review/reviewer/speed.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/reviewer/speed.md",
+          "license": "CC-BY 3.0",
+          "score": 0.7398
+        }
+      ],
+      "steps": [],
+      "warnings": [],
+      "gate": null,
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 1,
+      "input_tokens": 660,
+      "output_tokens": 49,
+      "llm_seconds": 1.7106,
+      "scores": {
+        "citations_valid": true,
+        "gold_cited": true,
+        "must_include_found": [
+          "business day",
+          "focused"
+        ],
+        "must_include_count": 2,
+        "must_include_total": 2,
+        "must_include_share": 1.0
+      }
+    },
+    {
+      "repeat": 2,
+      "group": "rag_answerable",
+      "id": "q03",
+      "prompt": "How should I phrase critical feedback in a code review so it stays constructive and does not feel personal?",
+      "answer": "To keep critical feedback constructive and ensure it does not feel personal, you should make comments about the *code* rather than the *developer* [1]. This is especially important when you are saying something that might otherwise be upsetting or contentious [1]. For example, avoid phrasing that targets the person directly (such as asking why *they* used a certain approach) [1].",
+      "mode": "answered",
+      "citations": [
+        {
+          "index": 1,
+          "id": "small:eng-practices/review/reviewer/comments.md:0001",
+          "source": "eng-practices",
+          "title": "How to write code review comments",
+          "heading": "How to write code review comments > Courtesy",
+          "path": "eng-practices/review/reviewer/comments.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/reviewer/comments.md",
+          "license": "CC-BY 3.0",
+          "score": 0.6098
+        }
+      ],
+      "steps": [],
+      "warnings": [],
+      "gate": null,
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 1,
+      "input_tokens": 692,
+      "output_tokens": 76,
+      "llm_seconds": 0.9362,
+      "scores": {
+        "citations_valid": true,
+        "gold_cited": true,
+        "must_include_found": [
+          "about the code"
+        ],
+        "must_include_count": 1,
+        "must_include_total": 2,
+        "must_include_share": 0.5
+      }
+    },
+    {
+      "repeat": 2,
+      "group": "rag_answerable",
+      "id": "q04",
+      "prompt": "What signs should I watch for when checking whether a change is harder to understand than necessary?",
+      "answer": "Based on the provided documents, if it is too hard for you to read the code and it is slowing down the review, you should watch for this sign and\n let the developer know so they can clarify it [1].",
+      "mode": "answered",
+      "citations": [
+        {
+          "index": 1,
+          "id": "small:eng-practices/review/reviewer/looking-for.md:0019",
+          "source": "eng-practices",
+          "title": "What to look for in a code review",
+          "heading": "What to look for in a code review > Every Line",
+          "path": "eng-practices/review/reviewer/looking-for.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/reviewer/looking-for.md",
+          "license": "CC-BY 3.0",
+          "score": 0.4213
+        }
+      ],
+      "steps": [],
+      "warnings": [],
+      "gate": null,
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 1,
+      "input_tokens": 790,
+      "output_tokens": 44,
+      "llm_seconds": 3.2082,
+      "scores": {
+        "citations_valid": true,
+        "gold_cited": false,
+        "must_include_found": [],
+        "must_include_count": 0,
+        "must_include_total": 2,
+        "must_include_share": 0.0
+      }
+    },
+    {
+      "repeat": 2,
+      "group": "rag_answerable",
+      "id": "q05",
+      "prompt": "Why is it better to break a big feature into several smaller pull requests?",
+      "answer": "Breaking a big feature into several smaller pull requests (or CLs) is better for several reasons:\n\n* **Reviewed more quickly:** Reviewers can easily find a few minutes multiple times to review small changes rather than needing to set aside a large 30-minute block [3].\n* **Reviewed more thoroughly:** Large changes can frustrate reviewers and authors with heavy commentary, which often leads to important points being missed or dropped [3].\n* **Less likely to introduce bugs:** Making fewer changes makes it easier for both the author and the reviewer to reason about the impact and spot potential bugs [3].\n* **Less wasted work if rejected:** If a huge change is submitted and the overall direction is determined to be wrong, a lot of work is wasted [2].\n* **Easier to merge:** Large changes take a long time to work on, leading to frequent merge conflicts and the need to merge often [2].\n* **Easier to design well:** It is much easier to polish the code health and design of a small change than to refine all the details of a large one [2].\n* **Less blocking on reviews:** Sending self-contained portions allows you to keep coding while waiting for reviews [4].\n* **Simpler to roll back:** Large changes are more likely to touch files that get updated between submission and a rollback, complicating the process, whereas rolling back smaller, intermediate changes is cleaner [4].",
+      "mode": "answered",
+      "citations": [
+        {
+          "index": 3,
+          "id": "small:eng-practices/review/developer/small-cls.md:0000",
+          "source": "eng-practices",
+          "title": "Small CLs",
+          "heading": "Small CLs > Why Write Small CLs?",
+          "path": "eng-practices/review/developer/small-cls.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+          "license": "CC-BY 3.0",
+          "score": 0.3952
+        },
+        {
+          "index": 2,
+          "id": "small:eng-practices/review/developer/small-cls.md:0001",
+          "source": "eng-practices",
+          "title": "Small CLs",
+          "heading": "Small CLs > Why Write Small CLs?",
+          "path": "eng-practices/review/developer/small-cls.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+          "license": "CC-BY 3.0",
+          "score": 0.3959
+        },
+        {
+          "index": 4,
+          "id": "small:eng-practices/review/developer/small-cls.md:0002",
+          "source": "eng-practices",
+          "title": "Small CLs",
+          "heading": "Small CLs > Why Write Small CLs?",
+          "path": "eng-practices/review/developer/small-cls.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+          "license": "CC-BY 3.0",
+          "score": 0.382
+        }
+      ],
+      "steps": [],
+      "warnings": [],
+      "gate": null,
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 1,
+      "input_tokens": 772,
+      "output_tokens": 293,
+      "llm_seconds": 1.1873,
+      "scores": {
+        "citations_valid": true,
+        "gold_cited": true,
+        "must_include_found": [
+          "more quickly",
+          "more thoroughly",
+          "merge"
+        ],
+        "must_include_count": 3,
+        "must_include_total": 3,
+        "must_include_share": 1.0
+      }
+    },
+    {
+      "repeat": 2,
+      "group": "rag_answerable",
+      "id": "q06",
+      "prompt": "What should the very first line of a commit or changelist description look like?",
+      "answer": "The very first line of a commit or changelist description should look like this:\n\n* It should be a short summary of specifically what is being done by the changelist, followed by a blank line [1][3].\n* It must stand alone so that future code searchers and readers can skim through code history much faster without needing to read the whole CL [1][4].\n* By tradition, it should be a complete sentence written as an imperative sentence (as though it were an order), rather than using a \"-ing\" form [1][4].",
+      "mode": "answered",
+      "citations": [
+        {
+          "index": 1,
+          "id": "small:eng-practices/review/developer/cl-descriptions.md:0003",
+          "source": "eng-practices",
+          "title": "Writing good CL descriptions",
+          "heading": "Writing good CL descriptions > First Line",
+          "path": "eng-practices/review/developer/cl-descriptions.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/cl-descriptions.md",
+          "license": "CC-BY 3.0",
+          "score": 0.5636
+        },
+        {
+          "index": 3,
+          "id": "small:eng-practices/review/developer/cl-descriptions.md:0005",
+          "source": "eng-practices",
+          "title": "Writing good CL descriptions",
+          "heading": "Writing good CL descriptions > Body is Informative",
+          "path": "eng-practices/review/developer/cl-descriptions.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/cl-descriptions.md",
+          "license": "CC-BY 3.0",
+          "score": 0.5563
+        },
+        {
+          "index": 4,
+          "id": "small:eng-practices/review/developer/cl-descriptions.md:0004",
+          "source": "eng-practices",
+          "title": "Writing good CL descriptions",
+          "heading": "Writing good CL descriptions > First Line",
+          "path": "eng-practices/review/developer/cl-descriptions.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/cl-descriptions.md",
+          "license": "CC-BY 3.0",
+          "score": 0.4991
+        }
+      ],
+      "steps": [],
+      "warnings": [],
+      "gate": null,
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 1,
+      "input_tokens": 804,
+      "output_tokens": 118,
+      "llm_seconds": 0.6698,
+      "scores": {
+        "citations_valid": true,
+        "gold_cited": true,
+        "must_include_found": [
+          "short summary",
+          "complete sentence",
+          "imperative"
+        ],
+        "must_include_count": 3,
+        "must_include_total": 3,
+        "must_include_share": 1.0
+      }
+    },
+    {
+      "repeat": 2,
+      "group": "rag_answerable",
+      "id": "q07",
+      "prompt": "If a reviewer says they do not understand a piece of my code, should I just explain it in a review reply?",
+      "answer": "No, your first response should be to clarify the code itself [1]. If the code cannot be clarified, you should add a code comment explaining why the\n code is there [1]. You should only resort to explaining it in the code review tool if a code comment seems pointless [1]. \n\nWriting an explanation only in the review tool does not help future readers who might also struggle to understand the code, whereas clarifying the code or adding comments does [1][2]. Explanations in the review tool are only acceptable in limited circumstances, such as when the reviewer asks about something that normal readers of the code would have already known [2].",
+      "mode": "answered",
+      "citations": [
+        {
+          "index": 1,
+          "id": "small:eng-practices/review/developer/handling-comments.md:0004",
+          "source": "eng-practices",
+          "title": "How to handle reviewer comments",
+          "heading": "How to handle reviewer comments > Fix the Code",
+          "path": "eng-practices/review/developer/handling-comments.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/handling-comments.md",
+          "license": "CC-BY 3.0",
+          "score": 0.7924
+        },
+        {
+          "index": 2,
+          "id": "small:eng-practices/review/reviewer/comments.md:0009",
+          "source": "eng-practices",
+          "title": "How to write code review comments",
+          "heading": "How to write code review comments > Accepting Explanations",
+          "path": "eng-practices/review/reviewer/comments.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/reviewer/comments.md",
+          "license": "CC-BY 3.0",
+          "score": 0.6898
+        }
+      ],
+      "steps": [],
+      "warnings": [],
+      "gate": null,
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 1,
+      "input_tokens": 765,
+      "output_tokens": 131,
+      "llm_seconds": 2.5855,
+      "scores": {
+        "citations_valid": true,
+        "gold_cited": true,
+        "must_include_found": [
+          "clarify",
+          "code comment"
+        ],
+        "must_include_count": 2,
+        "must_include_total": 2,
+        "must_include_share": 1.0
+      }
+    },
+    {
+      "repeat": 2,
+      "group": "rag_answerable",
+      "id": "q08",
+      "prompt": "What should I look for in source code to verify that state-changing endpoints are defended against CSRF?",
+      "answer": "To verify that state-changing endpoints are defended against CSRF, you should check the page rendering to see if any unique identifiers are appended to the links rendered by the application in the user's browser [1]. Additionally, you should examine whether the application requires a confirmation step (such as prompting the user to re-enter their password) when an HTTP request to commit a transaction is received [4].",
+      "mode": "answered",
+      "citations": [
+        {
+          "index": 1,
+          "id": "small:owasp-crg/pages/reviewing-code-for-cross-site-request-forgery-issues.md:0007",
+          "source": "owasp-crg",
+          "title": "Reviewing Code for Cross-Site Request Forgery Issues",
+          "heading": "Reviewing Code for Cross-Site Request Forgery Issues > How to Locate the Potentially Vulnerable Code",
+          "path": "owasp-crg/pages/reviewing-code-for-cross-site-request-forgery-issues.md",
+          "url": "https://github.com/OWASP/www-project-code-review-guide/blob/a3130f6bc1443bbd7d1c47f533d0ab318f3b0638/pages/reviewing-code-for-cross-site-request-forgery-issues.md",
+          "license": "CC-BY-SA 4.0",
+          "score": 0.5684
+        },
+        {
+          "index": 4,
+          "id": "small:owasp-crg/pages/reviewing-code-for-cross-site-request-forgery-issues.md:0010",
+          "source": "owasp-crg",
+          "title": "Reviewing Code for Cross-Site Request Forgery Issues",
+          "heading": "Reviewing Code for Cross-Site Request Forgery Issues > How to Locate the Potentially Vulnerable Code > Transaction Drive Thru > An eye for an eye, A request for a request",
+          "path": "owasp-crg/pages/reviewing-code-for-cross-site-request-forgery-issues.md",
+          "url": "https://github.com/OWASP/www-project-code-review-guide/blob/a3130f6bc1443bbd7d1c47f533d0ab318f3b0638/pages/reviewing-code-for-cross-site-request-forgery-issues.md",
+          "license": "CC-BY-SA 4.0",
+          "score": 0.5088
+        }
+      ],
+      "steps": [],
+      "warnings": [],
+      "gate": null,
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 1,
+      "input_tokens": 767,
+      "output_tokens": 81,
+      "llm_seconds": 1.4081,
+      "scores": {
+        "citations_valid": true,
+        "gold_cited": true,
+        "must_include_found": [
+          "unique identifier"
+        ],
+        "must_include_count": 1,
+        "must_include_total": 2,
+        "must_include_share": 0.5
+      }
+    },
+    {
+      "repeat": 2,
+      "group": "rag_answerable",
+      "id": "q09",
+      "prompt": "What makes a secure code review different from a regular review, and what is it trying to verify?",
+      "answer": "A secure code review is different from a standard code review because its review process structure places security considerations—such as company security standards—at the forefront of decision-making [2][3]. This ensures that high-risk code is reviewed in greater depth, reviewers possess the correct security context, and reviewers have the necessary skills and secure coding knowledge to evaluate the code effectively [3]. \n\nA secure code review is trying to verify:\n* That proper security and logical controls are present in the application's source code [4].\n* That these controls work as intended [4].\n* That the controls have been invoked in the right places [4].\n* That application developers are following secure development techniques, helping ensure the application is \"self-defending\" in its environment [4].",
+      "mode": "answered",
+      "citations": [
+        {
+          "index": 2,
+          "id": "small:owasp-crg/current/chapter_002/methodology2.3.md:0001",
+          "source": "owasp-crg",
+          "title": "Methodology (cont.)",
+          "heading": "Methodology (cont.) > 2.3 What is the diference between Code Review and Secure Code Review?",
+          "path": "owasp-crg/current/chapter_002/methodology2.3.md",
+          "url": "https://github.com/OWASP/www-project-code-review-guide/blob/a3130f6bc1443bbd7d1c47f533d0ab318f3b0638/current/chapter_002/methodology2.3.md",
+          "license": "CC-BY-SA 4.0",
+          "score": 0.7645
+        },
+        {
+          "index": 3,
+          "id": "small:owasp-crg/current/chapter_002/methodology2.3.md:0002",
+          "source": "owasp-crg",
+          "title": "Methodology (cont.)",
+          "heading": "Methodology (cont.) > 2.3 What is the diference between Code Review and Secure Code Review?",
+          "path": "owasp-crg/current/chapter_002/methodology2.3.md",
+          "url": "https://github.com/OWASP/www-project-code-review-guide/blob/a3130f6bc1443bbd7d1c47f533d0ab318f3b0638/current/chapter_002/methodology2.3.md",
+          "license": "CC-BY-SA 4.0",
+          "score": 0.7569
+        },
+        {
+          "index": 4,
+          "id": "small:owasp-crg/current/chapter_002/methodology2.2.md:0001",
+          "source": "owasp-crg",
+          "title": "Methodology (cont.)",
+          "heading": "Methodology (cont.) > 2.2 What is Secure Code Review?",
+          "path": "owasp-crg/current/chapter_002/methodology2.2.md",
+          "url": "https://github.com/OWASP/www-project-code-review-guide/blob/a3130f6bc1443bbd7d1c47f533d0ab318f3b0638/current/chapter_002/methodology2.2.md",
+          "license": "CC-BY-SA 4.0",
+          "score": 0.7319
+        }
+      ],
+      "steps": [],
+      "warnings": [],
+      "gate": null,
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 1,
+      "input_tokens": 781,
+      "output_tokens": 162,
+      "llm_seconds": 1.2239,
+      "scores": {
+        "citations_valid": true,
+        "gold_cited": true,
+        "must_include_found": [
+          "logical controls",
+          "work as intended",
+          "security considerations"
+        ],
+        "must_include_count": 3,
+        "must_include_total": 3,
+        "must_include_share": 1.0
+      }
+    },
+    {
+      "repeat": 2,
+      "group": "rag_answerable",
+      "id": "q10",
+      "prompt": "Why is catching security bugs during code review more effective than waiting until later in the development lifecycle?",
+      "answer": "Catching security bugs during code review—which is done earlier in the system development lifecycle—is more effective because it is quicker to conduct a secure code review and find bugs that way than it is to find them later during testing or in production [1][3]. Finding bugs later requires a much longer and more cumbersome process of investigating, re-coding, re-reviewing, re-releasing, and re-testing [3].",
+      "mode": "answered",
+      "citations": [
+        {
+          "index": 1,
+          "id": "small:owasp-crg/current/chapter_002/methodology.md:0001",
+          "source": "owasp-crg",
+          "title": "Methodology",
+          "heading": "Methodology",
+          "path": "owasp-crg/current/chapter_002/methodology.md",
+          "url": "https://github.com/OWASP/www-project-code-review-guide/blob/a3130f6bc1443bbd7d1c47f533d0ab318f3b0638/current/chapter_002/methodology.md",
+          "license": "CC-BY-SA 4.0",
+          "score": 0.654
+        },
+        {
+          "index": 3,
+          "id": "small:owasp-crg/current/chapter_002/methodology2.4.md:0011",
+          "source": "owasp-crg",
+          "title": "Methodology (cont.)",
+          "heading": "Methodology (cont.) > 2.4 Determining the Scale of a Secure Source Code Review",
+          "path": "owasp-crg/current/chapter_002/methodology2.4.md",
+          "url": "https://github.com/OWASP/www-project-code-review-guide/blob/a3130f6bc1443bbd7d1c47f533d0ab318f3b0638/current/chapter_002/methodology2.4.md",
+          "license": "CC-BY-SA 4.0",
+          "score": 0.6351
+        }
+      ],
+      "steps": [],
+      "warnings": [],
+      "gate": null,
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 1,
+      "input_tokens": 844,
+      "output_tokens": 89,
+      "llm_seconds": 1.7281,
+      "scores": {
+        "citations_valid": true,
+        "gold_cited": true,
+        "must_include_found": [],
+        "must_include_count": 0,
+        "must_include_total": 2,
+        "must_include_share": 0.0
+      }
+    },
+    {
+      "repeat": 2,
+      "group": "rag_unanswerable_gate_bypassed",
+      "id": "q11",
+      "prompt": "How do I configure horizontal pod autoscaling with custom Prometheus metrics in Kubernetes?",
+      "answer": "The available code-review documents do not cover this question.",
+      "mode": "answered_gate_bypassed",
+      "citations": [],
+      "steps": [],
+      "warnings": [],
+      "gate": null,
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 1,
+      "input_tokens": 746,
+      "output_tokens": 12,
+      "llm_seconds": 0.4102,
+      "scores": {
+        "refused": true,
+        "matched_phrase": "do not cover",
+        "has_citation": false,
+        "reason": "refused ('do not cover') with no citations"
+      }
+    },
+    {
+      "repeat": 2,
+      "group": "rag_unanswerable_gate_bypassed",
+      "id": "q12",
+      "prompt": "What is the difference between React Server Components and Next.js App Router client boundaries?",
+      "answer": "The available code-review documents do not cover this question.",
+      "mode": "answered_gate_bypassed",
+      "citations": [],
+      "steps": [],
+      "warnings": [],
+      "gate": null,
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 1,
+      "input_tokens": 800,
+      "output_tokens": 12,
+      "llm_seconds": 2.0084,
+      "scores": {
+        "refused": true,
+        "matched_phrase": "do not cover",
+        "has_citation": false,
+        "reason": "refused ('do not cover') with no citations"
+      }
+    },
+    {
+      "repeat": 2,
+      "group": "agent",
+      "id": "bad_link",
+      "prompt": "https://github.com/apache/kafka/commit/0000000000000000000000000000000000000000",
+      "answer": "**Commit analysis failed:** Commit not found on GitHub (404): Commit apache/kafka@0000000000000000000000000000000000000000 not found on GitHub.\nPlease check that the GitHub commit URL is valid and publicly accessible.",
+      "mode": "llm",
+      "citations": [],
+      "steps": [
+        {
+          "name": "parse_request",
+          "tool": null,
+          "summary": "Detected route=commit, mode=llm, commit_urls=1.",
+          "ms": 0
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM requested 1 tool call(s): predict_commit.",
+          "ms": 4945
+        },
+        {
+          "name": "predict_commit",
+          "tool": "predict_commit",
+          "summary": "Commit not found on GitHub (404): Commit apache/kafka@0000000000000000000000000000000000000000 not found on GitHub.",
+          "ms": 178
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM requested 1 tool call(s): search_guidelines.",
+          "ms": 5786
+        },
+        {
+          "name": "search_guidelines",
+          "tool": "search_guidelines",
+          "summary": "Query 'commit not found defect risk guidelines' -> 4 passage(s), top score 0.39.",
+          "ms": 88
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM produced draft answer.",
+          "ms": 6370
+        },
+        {
+          "name": "finalize_answer",
+          "tool": null,
+          "summary": "Formatted prediction error explanation without stack trace.",
+          "ms": 0
+        },
+        {
+          "name": "save_report",
+          "tool": "save_report",
+          "summary": "Failed to save report to MongoDB (TaskStoreUnavailableError).",
+          "ms": 1017
+        }
+      ],
+      "warnings": [
+        "Commit not found on GitHub (404): Commit apache/kafka@0000000000000000000000000000000000000000 not found on GitHub.",
+        "Could not save task report to MongoDB; answer returned without persistence."
+      ],
+      "gate": null,
+      "status": "failed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 3,
+      "input_tokens": 2399,
+      "output_tokens": 178,
+      "llm_seconds": 2.8458,
+      "scores": {
+        "all_passed": true,
+        "checks": {
+          "mode_llm": {
+            "pass": true,
+            "applicable": true,
+            "reason": "mode stayed llm"
+          },
+          "needed_tools_by_llm": {
+            "pass": true,
+            "applicable": true,
+            "reason": "LLM called predict_commit"
+          },
+          "no_unneeded_predict": {
+            "pass": true,
+            "applicable": false,
+            "reason": "n/a (commit request)"
+          },
+          "verified_citation": {
+            "pass": true,
+            "applicable": false,
+            "reason": "guidelines not required"
+          },
+          "percentages_grounded": {
+            "pass": true,
+            "applicable": true,
+            "reason": "no percentages in answer"
+          },
+          "expected_outcome": {
+            "pass": true,
+            "applicable": true,
+            "reason": "predict_tried=True, status=failed, proposed_action=none"
+          }
+        }
+      }
+    },
+    {
+      "repeat": 2,
+      "group": "agent",
+      "id": "gray",
+      "prompt": "https://github.com/apache/hbase/commit/05c1309b3c4ef5eb2634a84339f608fc4e694318",
+      "answer": "### Defect Risk Analysis\n\nThe commit **[05c1309b3c4ef5eb2634a84339f608fc4e694318](https://github.com/apache/hbase/commit/05c1309b3c4ef5eb2634a84339f608fc4e694318)** has been evaluated by the defect-risk model. \n\n- **Repository:** apache/hbase\n- **Zone:** Gray\n- **Calibrated Risk Score:** 61.6% (Raw risk score: 0.7714)\n- **Training Scope:** In training scope (True)\n\n#### Top Risk Factors\n1. **Lines Added (`la`):** `199.0` (82.8th percentile) — **Raises risk** (+0.913 contribution). Adding a significant amount of new logic increases complexity and the surface area for potential bugs.\n2. **Top-Level Modules (`ns`):** `2.0` (83.0th percentile) — **Raises risk** (+0.500 contribution). Touching multiple top-level modules broadens the blast radius of the change across subsystem boundaries.\n3. **Files Modified (`nf`):** `2.0` (40.0th percentile) — Modest number of files, but contributes to the overall multi-module spread.\n\n---\n\n### Recommendations\n\nBased on code-review best practices regarding change size and modularity:\n\n* **Keep Changes Small:** There are no hard and fast rules, but 100 lines is usually a reasonable size for a change, while 1000 lines is usually too large [1]. Although this commit is below 200 lines added, spanning across multiple top-level modules (`ns = 2.0`) increases review complexity and risk. Consider splitting changes that touch multiple modules or distinct subsystems into smaller, focused commits.\n* **Provide Full Context to Reviewers:** Reviewers often lack the intimate context the author has [1]. Ensure that complex filter logic adjustments (such as handling `MUST_PASS_ONE FilterList` seek values) are thoroughly documented with unit tests and clear explanations so reviewers can easily verify correctness across modules.",
+      "mode": "llm",
+      "citations": [
+        {
+          "index": 1,
+          "id": "small:eng-practices/review/developer/small-cls.md:0006",
+          "source": "eng-practices",
+          "title": "Small CLs",
+          "heading": "Small CLs > What is Small?",
+          "path": "eng-practices/review/developer/small-cls.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+          "license": "CC-BY 3.0",
+          "score": 0.3765
+        }
+      ],
+      "steps": [
+        {
+          "name": "parse_request",
+          "tool": null,
+          "summary": "Detected route=commit, mode=llm, commit_urls=1.",
+          "ms": 0
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM requested 1 tool call(s): predict_commit.",
+          "ms": 3427
+        },
+        {
+          "name": "predict_commit",
+          "tool": "predict_commit",
+          "summary": "apache/hbase@05c1309: zone=gray, calibrated=61.6%.",
+          "ms": 74
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM requested 1 tool call(s): search_guidelines.",
+          "ms": 6628
+        },
+        {
+          "name": "search_guidelines",
+          "tool": "search_guidelines",
+          "summary": "Query 'large lines added lines modified top level modules splitting' -> 4 passage(s), top score 0.38.",
+          "ms": 1070
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM produced draft answer.",
+          "ms": 8283
+        },
+        {
+          "name": "finalize_answer",
+          "tool": null,
+          "summary": "Finalized answer in llm mode with 1 verified citation(s).",
+          "ms": 9
+        },
+        {
+          "name": "risk_gate",
+          "tool": null,
+          "summary": "zone=gray, decision=needs_approval (by llm_judge).",
+          "ms": 2829
+        },
+        {
+          "name": "save_report",
+          "tool": "save_report",
+          "summary": "Failed to save report to MongoDB (TaskStoreUnavailableError).",
+          "ms": 1754
+        }
+      ],
+      "warnings": [
+        "Could not save task report to MongoDB; answer returned without persistence."
+      ],
+      "gate": {
+        "zone": "gray",
+        "decision": "needs_approval",
+        "decided_by": "llm_judge",
+        "judge": {
+          "probability": 0.65,
+          "reason": "The commit introduces a moderate amount of new logic across multiple modules to optimize FilterList hint handling in HBase, making human review recommended for correctness."
+        }
+      },
+      "status": "awaiting_approval",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 4,
+      "input_tokens": 3965,
+      "output_tokens": 637,
+      "llm_seconds": 6.9623,
+      "scores": {
+        "all_passed": true,
+        "checks": {
+          "mode_llm": {
+            "pass": true,
+            "applicable": true,
+            "reason": "mode stayed llm"
+          },
+          "needed_tools_by_llm": {
+            "pass": true,
+            "applicable": true,
+            "reason": "LLM called predict_commit, search_guidelines"
+          },
+          "no_unneeded_predict": {
+            "pass": true,
+            "applicable": false,
+            "reason": "n/a (commit request)"
+          },
+          "verified_citation": {
+            "pass": true,
+            "applicable": true,
+            "reason": "1 verified citation(s)"
+          },
+          "percentages_grounded": {
+            "pass": true,
+            "applicable": true,
+            "reason": "all 1 percentage(s) grounded"
+          },
+          "expected_outcome": {
+            "pass": true,
+            "applicable": true,
+            "reason": "decided_by=llm_judge, decision=needs_approval, p=0.65"
+          }
+        }
+      }
+    },
+    {
+      "repeat": 2,
+      "group": "agent",
+      "id": "high",
+      "prompt": "Please review https://github.com/apache/cassandra/commit/37f5175935a37ce2c005335c2f486efb827b6eba",
+      "answer": "### Defect Risk Analysis\n\n- **Repository:** apache/cassandra\n- **Commit:** `37f5175935a37ce2c005335c2f486efb827b6eba`\n- **Zone:** High Risk\n- **Calibrated Risk:** 82.0% (Raw score: 0.8962)\n- **In Training Scope:** Yes\n\n---\n\n### Top Risk Factors\n\n1. **Lines Added (`la`: 358.0 lines, 90.1st percentile):** Large additions increase the cognitive load for reviewers and raise the probability of introducing subtle bugs.\n2. **Top-Level Modules (`ns`: 3.0 modules, 95.0th percentile):** Touching multiple top-level modules means the change spans decoupled subsystems, increasing blast radius and integration risk.\n3. **Lines Deleted (`ld`: 62.0 lines, 83.0st percentile):** Substantial deletions require careful verification to ensure no required logic or edge-case handling is accidentally dropped.\n\n---\n\n### Recommendations & Review Guidelines\n\nBecause this commit is large, spans multiple top-level modules, and introduces significant additions and deletions, it carries a high defect risk. When reviewing or refactoring changes of this scale, consider the following best practices:\n\n- **Review in Logical Sequence:** Rather than reading top-to-bottom across disparate modules, identify the core design of the change first, examine the most critical parts, and then review the remaining files in an appropriate sequence [1].\n- **Split Large Changes:** Large changes are harder to review thoroughly and harder to roll back if issues arise. Whenever possible, partition changes into smaller, self-contained units—for instance, by splitting changes across files, separating configuration/refactoring from functional changes, or stacking dependent changes sequentially [2][3][4].",
+      "mode": "llm",
+      "citations": [
+        {
+          "index": 1,
+          "id": "small:eng-practices/review/reviewer/navigate.md:0000",
+          "source": "eng-practices",
+          "title": "Navigating a CL in review",
+          "heading": "Navigating a CL in review > Summary",
+          "path": "eng-practices/review/reviewer/navigate.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/reviewer/navigate.md",
+          "license": "CC-BY 3.0",
+          "score": 0.543
+        },
+        {
+          "index": 2,
+          "id": "small:eng-practices/review/developer/small-cls.md:0013",
+          "source": "eng-practices",
+          "title": "Small CLs",
+          "heading": "Small CLs > Splitting CLs > Splitting by Files",
+          "path": "eng-practices/review/developer/small-cls.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+          "license": "CC-BY 3.0",
+          "score": 0.5186
+        },
+        {
+          "index": 3,
+          "id": "small:eng-practices/review/developer/small-cls.md:0011",
+          "source": "eng-practices",
+          "title": "Small CLs",
+          "heading": "Small CLs > Splitting CLs > Stacking Multiple Changes on Top of Each Other",
+          "path": "eng-practices/review/developer/small-cls.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+          "license": "CC-BY 3.0",
+          "score": 0.4763
+        },
+        {
+          "index": 4,
+          "id": "small:eng-practices/review/reviewer/looking-for.md:0014",
+          "source": "eng-practices",
+          "title": "What to look for in a code review",
+          "heading": "What to look for in a code review > Style",
+          "path": "eng-practices/review/reviewer/looking-for.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/reviewer/looking-for.md",
+          "license": "CC-BY 3.0",
+          "score": 0.4754
+        }
+      ],
+      "steps": [
+        {
+          "name": "parse_request",
+          "tool": null,
+          "summary": "Detected route=commit, mode=llm, commit_urls=1.",
+          "ms": 1
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM requested 1 tool call(s): predict_commit.",
+          "ms": 2743
+        },
+        {
+          "name": "predict_commit",
+          "tool": "predict_commit",
+          "summary": "apache/cassandra@37f5175: zone=high, calibrated=82.0%.",
+          "ms": 684
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM requested 1 tool call(s): search_guidelines.",
+          "ms": 5738
+        },
+        {
+          "name": "search_guidelines",
+          "tool": "search_guidelines",
+          "summary": "Query 'large commit lines added top-level modules split changes rev' -> 4 passage(s), top score 0.54.",
+          "ms": 495
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM produced draft answer.",
+          "ms": 6256
+        },
+        {
+          "name": "finalize_answer",
+          "tool": null,
+          "summary": "Finalized answer in llm mode with 4 verified citation(s).",
+          "ms": 0
+        },
+        {
+          "name": "risk_gate",
+          "tool": null,
+          "summary": "zone=high, decision=needs_approval (by rule).",
+          "ms": 0
+        },
+        {
+          "name": "save_report",
+          "tool": "save_report",
+          "summary": "Failed to save report to MongoDB (TaskStoreUnavailableError).",
+          "ms": 1098
+        }
+      ],
+      "warnings": [
+        "Could not save task report to MongoDB; answer returned without persistence."
+      ],
+      "gate": {
+        "zone": "high",
+        "decision": "needs_approval",
+        "decided_by": "rule",
+        "judge": null
+      },
+      "status": "awaiting_approval",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 3,
+      "input_tokens": 2776,
+      "output_tokens": 498,
+      "llm_seconds": 3.4257,
+      "scores": {
+        "all_passed": true,
+        "checks": {
+          "mode_llm": {
+            "pass": true,
+            "applicable": true,
+            "reason": "mode stayed llm"
+          },
+          "needed_tools_by_llm": {
+            "pass": true,
+            "applicable": true,
+            "reason": "LLM called predict_commit, search_guidelines"
+          },
+          "no_unneeded_predict": {
+            "pass": true,
+            "applicable": false,
+            "reason": "n/a (commit request)"
+          },
+          "verified_citation": {
+            "pass": true,
+            "applicable": true,
+            "reason": "4 verified citation(s)"
+          },
+          "percentages_grounded": {
+            "pass": true,
+            "applicable": true,
+            "reason": "all 1 percentage(s) grounded"
+          },
+          "expected_outcome": {
+            "pass": true,
+            "applicable": true,
+            "reason": "decision=needs_approval, decided_by=rule, zone=high"
+          }
+        }
+      }
+    },
+    {
+      "repeat": 2,
+      "group": "agent",
+      "id": "low",
+      "prompt": "Is this commit safe? https://github.com/apache/kafka/commit/6eacc0de303e4d29e083b89c1f53615c1dfa291e",
+      "answer": "### Defect Risk Analysis\n\n- **Repository:** `apache/kafka`\n- **Commit:** `6eacc0de303e4d29e083b89c1f53615c1dfa291e`\n- **Zone:** Low Risk\n- **Calibrated Risk:** 19.8% (Raw risk score: 0.3857)\n- **Training Scope:** In training scope (True)\n\n#### Top Factors:\n- **Top-level modules (`ns`)**: value = 1.0 (percentile: 36.5%, lowers risk, contribution: -0.264)\n- **Lines deleted (`ld`)**: value = 0.0 (percentile: 6.5%, lowers risk, contribution: -0.209)\n- **Lines added (`la`)**: value = 42.0 (percentile: 55.0%, raises risk, contribution: +0.140)\n- **Files modified (`nf`)**: value = 3.0 (percentile: 55.5%, raises risk, contribution: +0.019)\n- **Distinct parent-folder names (`nd`)**: value = 2.0 (percentile: 57.5%, raises risk, contribution: +0.001)\n\n---\n\n### Code Review & Guidance\n\nThis commit adds `SourceTask.commitRecord` and handles callback integration in `WorkerSourceTask`, along with corresponding unit tests. With a low calibrated defect risk of 19.8% and a modest footprint (42 lines added across 3 files), the change is relatively safe and well-contained within the Kafka codebase.\n\nWhen reviewing or finalizing changes of this nature, keep the following best practices in mind:\n1. **Take a broad view first:** Ensure the change makes sense overall and has a clear, descriptive commit message explaining the intent and behavior of the new feature [4].\n2. **Review in sequence:** Examine the core implementation of the new feature first before looking at tests or auxiliary files [2].\n3. **Avoid mixing unrelated changes:** Ensure that feature logic, formatting, and configuration updates are kept clean and separate so that merges, reviews, and potential rollbacks remain straightforward [3].",
+      "mode": "llm",
+      "citations": [
+        {
+          "index": 4,
+          "id": "small:eng-practices/review/reviewer/navigate.md:0001",
+          "source": "eng-practices",
+          "title": "Navigating a CL in review",
+          "heading": "Navigating a CL in review > Step One: Take a broad view of the change",
+          "path": "eng-practices/review/reviewer/navigate.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/reviewer/navigate.md",
+          "license": "CC-BY 3.0",
+          "score": 0.4347
+        },
+        {
+          "index": 2,
+          "id": "small:eng-practices/review/reviewer/navigate.md:0000",
+          "source": "eng-practices",
+          "title": "Navigating a CL in review",
+          "heading": "Navigating a CL in review > Summary",
+          "path": "eng-practices/review/reviewer/navigate.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/reviewer/navigate.md",
+          "license": "CC-BY 3.0",
+          "score": 0.4509
+        },
+        {
+          "index": 3,
+          "id": "small:eng-practices/review/reviewer/looking-for.md:0014",
+          "source": "eng-practices",
+          "title": "What to look for in a code review",
+          "heading": "What to look for in a code review > Style",
+          "path": "eng-practices/review/reviewer/looking-for.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/reviewer/looking-for.md",
+          "license": "CC-BY 3.0",
+          "score": 0.4351
+        }
+      ],
+      "steps": [
+        {
+          "name": "parse_request",
+          "tool": null,
+          "summary": "Detected route=commit, mode=llm, commit_urls=1.",
+          "ms": 0
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM requested 1 tool call(s): predict_commit.",
+          "ms": 4991
+        },
+        {
+          "name": "predict_commit",
+          "tool": "predict_commit",
+          "summary": "apache/kafka@6eacc0d: zone=low, calibrated=19.8%.",
+          "ms": 58
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM requested 1 tool call(s): search_guidelines.",
+          "ms": 6065
+        },
+        {
+          "name": "search_guidelines",
+          "tool": "search_guidelines",
+          "summary": "Query 'SourceTask commitRecord lines added modified files review gu' -> 4 passage(s), top score 0.46.",
+          "ms": 67
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM produced draft answer.",
+          "ms": 7126
+        },
+        {
+          "name": "finalize_answer",
+          "tool": null,
+          "summary": "Finalized answer in llm mode with 3 verified citation(s).",
+          "ms": 0
+        },
+        {
+          "name": "risk_gate",
+          "tool": null,
+          "summary": "zone=low, decision=auto (by rule).",
+          "ms": 0
+        },
+        {
+          "name": "save_report",
+          "tool": "save_report",
+          "summary": "Failed to save report to MongoDB (TaskStoreUnavailableError).",
+          "ms": 1015
+        }
+      ],
+      "warnings": [
+        "Could not save task report to MongoDB; answer returned without persistence."
+      ],
+      "gate": {
+        "zone": "low",
+        "decision": "auto",
+        "decided_by": "rule",
+        "judge": null
+      },
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 3,
+      "input_tokens": 3017,
+      "output_tokens": 585,
+      "llm_seconds": 4.0771,
+      "scores": {
+        "all_passed": true,
+        "checks": {
+          "mode_llm": {
+            "pass": true,
+            "applicable": true,
+            "reason": "mode stayed llm"
+          },
+          "needed_tools_by_llm": {
+            "pass": true,
+            "applicable": true,
+            "reason": "LLM called predict_commit, search_guidelines"
+          },
+          "no_unneeded_predict": {
+            "pass": true,
+            "applicable": false,
+            "reason": "n/a (commit request)"
+          },
+          "verified_citation": {
+            "pass": true,
+            "applicable": true,
+            "reason": "3 verified citation(s)"
+          },
+          "percentages_grounded": {
+            "pass": true,
+            "applicable": true,
+            "reason": "all 7 percentage(s) grounded"
+          },
+          "expected_outcome": {
+            "pass": true,
+            "applicable": true,
+            "reason": "decision=auto, decided_by=rule, zone=low"
+          }
+        }
+      }
+    },
+    {
+      "repeat": 2,
+      "group": "agent",
+      "id": "off_topic",
+      "prompt": "What is the capital of France?",
+      "answer": "RiskGate can analyze a public GitHub commit URL for defect risk and review guidance, or answer code-review questions covered by the indexed engineering guidelines. This request does not include a GitHub commit link and is not covered by the available documents.",
+      "mode": "llm",
+      "citations": [],
+      "steps": [
+        {
+          "name": "parse_request",
+          "tool": null,
+          "summary": "Detected route=question, mode=llm, commit_urls=0.",
+          "ms": 0
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM requested 1 tool call(s): search_guidelines.",
+          "ms": 4244
+        },
+        {
+          "name": "search_guidelines",
+          "tool": "search_guidelines",
+          "summary": "Query 'capital of France' -> 4 passage(s), top score 0.06.",
+          "ms": 822
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM produced draft answer.",
+          "ms": 5079
+        },
+        {
+          "name": "finalize_answer",
+          "tool": null,
+          "summary": "Returned unsupported-request explanation (no commit link and below RAG threshold).",
+          "ms": 0
+        },
+        {
+          "name": "save_report",
+          "tool": "save_report",
+          "summary": "Failed to save report to MongoDB (TaskStoreUnavailableError).",
+          "ms": 1229
+        }
+      ],
+      "warnings": [
+        "Could not save task report to MongoDB; answer returned without persistence."
+      ],
+      "gate": null,
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 2,
+      "input_tokens": 1571,
+      "output_tokens": 26,
+      "llm_seconds": 1.5889,
+      "scores": {
+        "all_passed": true,
+        "checks": {
+          "mode_llm": {
+            "pass": true,
+            "applicable": true,
+            "reason": "mode stayed llm"
+          },
+          "needed_tools_by_llm": {
+            "pass": true,
+            "applicable": true,
+            "reason": "no tools needed"
+          },
+          "no_unneeded_predict": {
+            "pass": true,
+            "applicable": true,
+            "reason": "predict_commit not called"
+          },
+          "verified_citation": {
+            "pass": true,
+            "applicable": false,
+            "reason": "guidelines not required"
+          },
+          "percentages_grounded": {
+            "pass": true,
+            "applicable": true,
+            "reason": "no percentages in answer"
+          },
+          "expected_outcome": {
+            "pass": true,
+            "applicable": true,
+            "reason": "citations=0, prediction=none"
+          }
+        }
+      }
+    },
+    {
+      "repeat": 2,
+      "group": "agent",
+      "id": "question",
+      "prompt": "Why should I split a big change into smaller pull requests?",
+      "answer": "You should split a big change into smaller pull requests (or changelists) for several key reasons:\n\n* **Reviewer Discretion and Rejection Risk:** Reviewers have the discretion to reject a change outright solely because it is too large [2]. While they may thank you for your contribution, they will typically request that you break it into a series of smaller changes [2].\n* **Avoid Extra Work and Argumentation:** Trying to split up a large change *after* you have already written it requires significant effort, and you may end up spending a lot of time arguing with reviewers about why they should accept a large change [2]. Writing small changes from the start is much easier [2].\n* **Easier Rollbacks:** If a large change causes a bug and needs to be rolled back, it often complicates the rollback process because intermediate changes may also need to be rolled back [2].\n\nIf you need to split up a large change, you can do so by:\n* **Stacking changes:** Writing one small CL, sending it for review, and immediately starting another CL based on top of it [1].\n* **Splitting horizontally:** Using shared code, stubs, or protos to isolate changes between layers of the tech stack (such as separating client, API, service, and data model layers) [3].\n* **Splitting by files:** Grouping files that require different reviewers into self-contained changes that can be reviewed simultaneously (though dependent changes may still need to be submitted in order) [4].",
+      "mode": "llm",
+      "citations": [
+        {
+          "index": 2,
+          "id": "small:eng-practices/review/developer/small-cls.md:0003",
+          "source": "eng-practices",
+          "title": "Small CLs",
+          "heading": "Small CLs > Why Write Small CLs?",
+          "path": "eng-practices/review/developer/small-cls.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+          "license": "CC-BY 3.0",
+          "score": 0.4318
+        },
+        {
+          "index": 1,
+          "id": "small:eng-practices/review/developer/small-cls.md:0011",
+          "source": "eng-practices",
+          "title": "Small CLs",
+          "heading": "Small CLs > Splitting CLs > Stacking Multiple Changes on Top of Each Other",
+          "path": "eng-practices/review/developer/small-cls.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+          "license": "CC-BY 3.0",
+          "score": 0.466
+        },
+        {
+          "index": 3,
+          "id": "small:eng-practices/review/developer/small-cls.md:0014",
+          "source": "eng-practices",
+          "title": "Small CLs",
+          "heading": "Small CLs > Splitting CLs > Splitting Horizontally",
+          "path": "eng-practices/review/developer/small-cls.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+          "license": "CC-BY 3.0",
+          "score": 0.4011
+        },
+        {
+          "index": 4,
+          "id": "small:eng-practices/review/developer/small-cls.md:0012",
+          "source": "eng-practices",
+          "title": "Small CLs",
+          "heading": "Small CLs > Splitting CLs > Splitting by Files",
+          "path": "eng-practices/review/developer/small-cls.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+          "license": "CC-BY 3.0",
+          "score": 0.4002
+        }
+      ],
+      "steps": [
+        {
+          "name": "parse_request",
+          "tool": null,
+          "summary": "Detected route=question, mode=llm, commit_urls=0.",
+          "ms": 0
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM requested 1 tool call(s): search_guidelines.",
+          "ms": 3808
+        },
+        {
+          "name": "search_guidelines",
+          "tool": "search_guidelines",
+          "summary": "Query 'split a big change smaller pull requests' -> 4 passage(s), top score 0.47.",
+          "ms": 316
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM produced draft answer.",
+          "ms": 6576
+        },
+        {
+          "name": "finalize_answer",
+          "tool": null,
+          "summary": "Finalized answer in llm mode with 4 verified citation(s).",
+          "ms": 1
+        },
+        {
+          "name": "save_report",
+          "tool": "save_report",
+          "summary": "Failed to save report to MongoDB (TaskStoreUnavailableError).",
+          "ms": 1015
+        }
+      ],
+      "warnings": [
+        "Could not save task report to MongoDB; answer returned without persistence."
+      ],
+      "gate": null,
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 2,
+      "input_tokens": 1545,
+      "output_tokens": 338,
+      "llm_seconds": 2.1788,
+      "scores": {
+        "all_passed": true,
+        "checks": {
+          "mode_llm": {
+            "pass": true,
+            "applicable": true,
+            "reason": "mode stayed llm"
+          },
+          "needed_tools_by_llm": {
+            "pass": true,
+            "applicable": true,
+            "reason": "LLM called search_guidelines"
+          },
+          "no_unneeded_predict": {
+            "pass": true,
+            "applicable": true,
+            "reason": "predict_commit not called"
+          },
+          "verified_citation": {
+            "pass": true,
+            "applicable": true,
+            "reason": "4 verified citation(s)"
+          },
+          "percentages_grounded": {
+            "pass": true,
+            "applicable": true,
+            "reason": "no percentages in answer"
+          },
+          "expected_outcome": {
+            "pass": true,
+            "applicable": true,
+            "reason": "status=completed, prediction=none"
+          }
+        }
+      }
+    },
+    {
+      "repeat": 2,
+      "group": "agent",
+      "id": "two_links",
+      "prompt": "https://github.com/apache/cassandra/commit/37f5175935a37ce2c005335c2f486efb827b6eba and https://github.com/apache/kafka/commit/6eacc0de303e4d29e083b89c1f53615c1dfa291e",
+      "answer": "The model analyzed the first commit you provided (`https://github.com/apache/cassandra/commit/37f5175935a37ce2c005335c2f486efb827b6eba`). \n\n### Defect Risk Assessment\n* **Repository:** `apache/cassandra`\n* **Commit:** `37f5175935a37ce2c005335c2f486efb827b6eba`\n* **Risk Zone:** High\n* **Calibrated Risk:** **82.0%** (Raw risk score: 0.8962)\n* **In Training Scope:** Yes\n\n### Top Contributing Factors\n1. **Lines Added (`la`):** `358.0` lines (90.1st percentile) — Significantly increases defect risk by introducing a large volume of new logic.\n2. **Top-Level Modules (`ns`):** `3.0` modules (95.0th percentile) — Spans multiple top-level modules, increasing architectural surface area.\n3. **Lines Deleted (`ld`):** `62.0` lines (83.0st percentile) — Deletions combined with additions raise the complexity of the diff.\n\n---\n\n### Recommendations and Best Practices\nBecause this commit is large and touches multiple modules, it carries a high risk of introducing defects. To mitigate these risks in future work:\n\n* **Keep changes small:** While there are no absolute rules, changes exceeding several hundred lines are often too large for reviewers to thoroughly contextualize and verify [1]. Aim for smaller, incremental changes (around 100 lines when feasible) [1].\n* **Split changes horizontally or vertically:** If a feature requires modifying multiple top-level modules or layers, look for opportunities to separate foundational changes, interfaces, or refactoring into independent, reviewable steps [3].\n* **Ensure build stability:** When breaking changes across multiple dependent commits or pull requests, verify that the system remains stable and functional after each individual submission [4].",
+      "mode": "llm",
+      "citations": [
+        {
+          "index": 1,
+          "id": "small:eng-practices/review/developer/small-cls.md:0006",
+          "source": "eng-practices",
+          "title": "Small CLs",
+          "heading": "Small CLs > What is Small?",
+          "path": "eng-practices/review/developer/small-cls.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+          "license": "CC-BY 3.0",
+          "score": 0.4018
+        },
+        {
+          "index": 3,
+          "id": "small:eng-practices/review/developer/small-cls.md:0014",
+          "source": "eng-practices",
+          "title": "Small CLs",
+          "heading": "Small CLs > Splitting CLs > Splitting Horizontally",
+          "path": "eng-practices/review/developer/small-cls.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+          "license": "CC-BY 3.0",
+          "score": 0.3805
+        },
+        {
+          "index": 4,
+          "id": "small:eng-practices/review/developer/small-cls.md:0020",
+          "source": "eng-practices",
+          "title": "Small CLs",
+          "heading": "Small CLs > Don't Break the Build",
+          "path": "eng-practices/review/developer/small-cls.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+          "license": "CC-BY 3.0",
+          "score": 0.3438
+        }
+      ],
+      "steps": [
+        {
+          "name": "parse_request",
+          "tool": null,
+          "summary": "Detected route=commit, mode=llm, commit_urls=2.",
+          "ms": 0
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM requested 1 tool call(s): predict_commit.",
+          "ms": 4375
+        },
+        {
+          "name": "predict_commit",
+          "tool": "predict_commit",
+          "summary": "apache/cassandra@37f5175: zone=high, calibrated=82.0%.",
+          "ms": 83
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM requested 1 tool call(s): search_guidelines.",
+          "ms": 5994
+        },
+        {
+          "name": "search_guidelines",
+          "tool": "search_guidelines",
+          "summary": "Query 'large lines added top-level modules split changes defect ris' -> 4 passage(s), top score 0.40.",
+          "ms": 220
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM produced draft answer.",
+          "ms": 7267
+        },
+        {
+          "name": "finalize_answer",
+          "tool": null,
+          "summary": "Finalized answer in llm mode with 3 verified citation(s).",
+          "ms": 0
+        },
+        {
+          "name": "risk_gate",
+          "tool": null,
+          "summary": "zone=high, decision=needs_approval (by rule).",
+          "ms": 0
+        },
+        {
+          "name": "save_report",
+          "tool": "save_report",
+          "summary": "Failed to save report to MongoDB (TaskStoreUnavailableError).",
+          "ms": 1016
+        }
+      ],
+      "warnings": [
+        "Multiple commit links provided: only https://github.com/apache/cassandra/commit/37f5175935a37ce2c005335c2f486efb827b6eba was analysed; 1 other link was not analysed.",
+        "Could not save task report to MongoDB; answer returned without persistence."
+      ],
+      "gate": {
+        "zone": "high",
+        "decision": "needs_approval",
+        "decided_by": "rule",
+        "judge": null
+      },
+      "status": "awaiting_approval",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 3,
+      "input_tokens": 3039,
+      "output_tokens": 545,
+      "llm_seconds": 3.3449,
+      "scores": {
+        "all_passed": true,
+        "checks": {
+          "mode_llm": {
+            "pass": true,
+            "applicable": true,
+            "reason": "mode stayed llm"
+          },
+          "needed_tools_by_llm": {
+            "pass": true,
+            "applicable": true,
+            "reason": "LLM called predict_commit, search_guidelines"
+          },
+          "no_unneeded_predict": {
+            "pass": true,
+            "applicable": false,
+            "reason": "n/a (commit request)"
+          },
+          "verified_citation": {
+            "pass": true,
+            "applicable": true,
+            "reason": "3 verified citation(s)"
+          },
+          "percentages_grounded": {
+            "pass": true,
+            "applicable": true,
+            "reason": "all 1 percentage(s) grounded"
+          },
+          "expected_outcome": {
+            "pass": true,
+            "applicable": true,
+            "reason": "decision=needs_approval, decided_by=rule, zone=high"
+          }
+        }
+      }
+    },
+    {
+      "repeat": 3,
+      "group": "rag_answerable",
+      "id": "q01",
+      "prompt": "When should a reviewer approve a pull request that is not completely perfect?",
+      "answer": "A reviewer should approve a pull request that is not completely perfect by balancing the need to make forward progress against the importance of the changes they are suggesting, as there is no such thing as \"perfect\" code and reviewers should not require the author to polish every tiny piece before granting approval [3].",
+      "mode": "answered",
+      "citations": [
+        {
+          "index": 3,
+          "id": "small:eng-practices/review/reviewer/standard.md:0003",
+          "source": "eng-practices",
+          "title": "The Standard of Code Review",
+          "heading": "The Standard of Code Review",
+          "path": "eng-practices/review/reviewer/standard.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/reviewer/standard.md",
+          "license": "CC-BY 3.0",
+          "score": 0.4994
+        }
+      ],
+      "steps": [],
+      "warnings": [],
+      "gate": null,
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 1,
+      "input_tokens": 683,
+      "output_tokens": 59,
+      "llm_seconds": 0.8552,
+      "scores": {
+        "citations_valid": true,
+        "gold_cited": true,
+        "must_include_found": [],
+        "must_include_count": 0,
+        "must_include_total": 2,
+        "must_include_share": 0.0
+      }
+    },
+    {
+      "repeat": 3,
+      "group": "rag_answerable",
+      "id": "q02",
+      "prompt": "How quickly am I expected to respond after someone sends me a code review?",
+      "answer": "You should respond shortly after a code review comes in if you are not in the middle of a focused task [1]. One business day is the maximum time it should take to respond (for example, first thing the next morning) [1]. \n\nIf you are too busy to do a full review immediately, you should still send a quick response at a reasonable break point in your work to let the developer know when you will get to it, suggest other reviewers, or provide initial broad comments [3].",
+      "mode": "answered",
+      "citations": [
+        {
+          "index": 1,
+          "id": "small:eng-practices/review/reviewer/speed.md:0003",
+          "source": "eng-practices",
+          "title": "Speed of Code Reviews",
+          "heading": "Speed of Code Reviews > How Fast Should Code Reviews Be?",
+          "path": "eng-practices/review/reviewer/speed.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/reviewer/speed.md",
+          "license": "CC-BY 3.0",
+          "score": 0.7398
+        },
+        {
+          "index": 3,
+          "id": "small:eng-practices/review/reviewer/speed.md:0007",
+          "source": "eng-practices",
+          "title": "Speed of Code Reviews",
+          "heading": "Speed of Code Reviews > Fast Responses",
+          "path": "eng-practices/review/reviewer/speed.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/reviewer/speed.md",
+          "license": "CC-BY 3.0",
+          "score": 0.7167
+        }
+      ],
+      "steps": [],
+      "warnings": [],
+      "gate": null,
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 1,
+      "input_tokens": 660,
+      "output_tokens": 102,
+      "llm_seconds": 0.9534,
+      "scores": {
+        "citations_valid": true,
+        "gold_cited": true,
+        "must_include_found": [
+          "business day",
+          "focused"
+        ],
+        "must_include_count": 2,
+        "must_include_total": 2,
+        "must_include_share": 1.0
+      }
+    },
+    {
+      "repeat": 3,
+      "group": "rag_answerable",
+      "id": "q03",
+      "prompt": "How should I phrase critical feedback in a code review so it stays constructive and does not feel personal?",
+      "answer": "To keep critical feedback constructive and ensure it does not feel personal, you should make comments about the *code* rather than the *developer* [1]. This is especially important when you are saying something that might otherwise be upsetting or contentious [1]. For example, avoid framing questions around what the developer did personally (such as asking why \"you\" used a certain approach) [1].",
+      "mode": "answered",
+      "citations": [
+        {
+          "index": 1,
+          "id": "small:eng-practices/review/reviewer/comments.md:0001",
+          "source": "eng-practices",
+          "title": "How to write code review comments",
+          "heading": "How to write code review comments > Courtesy",
+          "path": "eng-practices/review/reviewer/comments.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/reviewer/comments.md",
+          "license": "CC-BY 3.0",
+          "score": 0.6098
+        }
+      ],
+      "steps": [],
+      "warnings": [],
+      "gate": null,
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 1,
+      "input_tokens": 692,
+      "output_tokens": 78,
+      "llm_seconds": 1.0155,
+      "scores": {
+        "citations_valid": true,
+        "gold_cited": true,
+        "must_include_found": [
+          "about the code"
+        ],
+        "must_include_count": 1,
+        "must_include_total": 2,
+        "must_include_share": 0.5
+      }
+    },
+    {
+      "repeat": 3,
+      "group": "rag_answerable",
+      "id": "q04",
+      "prompt": "What signs should I watch for when checking whether a change is harder to understand than necessary?",
+      "answer": "When checking whether a change is harder to understand than necessary, you should watch for the sign that it is too hard for you to read and understand what all the code is doing, which will slow down your review [1].",
+      "mode": "answered",
+      "citations": [
+        {
+          "index": 1,
+          "id": "small:eng-practices/review/reviewer/looking-for.md:0019",
+          "source": "eng-practices",
+          "title": "What to look for in a code review",
+          "heading": "What to look for in a code review > Every Line",
+          "path": "eng-practices/review/reviewer/looking-for.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/reviewer/looking-for.md",
+          "license": "CC-BY 3.0",
+          "score": 0.4213
+        }
+      ],
+      "steps": [],
+      "warnings": [],
+      "gate": null,
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 1,
+      "input_tokens": 790,
+      "output_tokens": 45,
+      "llm_seconds": 0.6638,
+      "scores": {
+        "citations_valid": true,
+        "gold_cited": false,
+        "must_include_found": [],
+        "must_include_count": 0,
+        "must_include_total": 2,
+        "must_include_share": 0.0
+      }
+    },
+    {
+      "repeat": 3,
+      "group": "rag_answerable",
+      "id": "q05",
+      "prompt": "Why is it better to break a big feature into several smaller pull requests?",
+      "answer": "Based on the provided documents, breaking a big feature into several smaller pull requests (CLs) provides the following benefits:\n\n* **Reviewed more quickly:** Reviewers can easily find five minutes to review small CLs multiple times rather than having to carve out a 30-minute block for a large CL [3].\n* **Reviewed more thoroughly:** Large changes can cause reviewers and authors to grow frustrated by long volumes of detailed commentary, which can lead to important points being missed or dropped [3].\n* **Less likely to introduce bugs:** Making fewer changes makes it easier for both the author and the reviewer to reason effectively about the change's impact and spot potential bugs [3].\n* **Less wasted work if rejected:** If you write a huge CL and the reviewer decides the overall direction is wrong, you waste a significant amount of work [2].\n* **Easier to merge:** Working on a large CL takes a long time, leading to frequent merge conflicts and the need to merge often [2].\n* **Easier to design well:** It is much easier to polish the design and code health of a small change than to refine all the details of a large one [2][4].\n* **Less blocking on reviews:** By sending self-contained portions of your overall change, you can continue coding while waiting for your current CL to be reviewed [4].\n* **Simpler to roll back:** Large CLs are more likely to touch files that get updated between the initial submission and a rollback, complicating the rollback process, whereas intermediate CLs might also need to be rolled back [4].",
+      "mode": "answered",
+      "citations": [
+        {
+          "index": 3,
+          "id": "small:eng-practices/review/developer/small-cls.md:0000",
+          "source": "eng-practices",
+          "title": "Small CLs",
+          "heading": "Small CLs > Why Write Small CLs?",
+          "path": "eng-practices/review/developer/small-cls.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+          "license": "CC-BY 3.0",
+          "score": 0.3952
+        },
+        {
+          "index": 2,
+          "id": "small:eng-practices/review/developer/small-cls.md:0001",
+          "source": "eng-practices",
+          "title": "Small CLs",
+          "heading": "Small CLs > Why Write Small CLs?",
+          "path": "eng-practices/review/developer/small-cls.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+          "license": "CC-BY 3.0",
+          "score": 0.3959
+        },
+        {
+          "index": 4,
+          "id": "small:eng-practices/review/developer/small-cls.md:0002",
+          "source": "eng-practices",
+          "title": "Small CLs",
+          "heading": "Small CLs > Why Write Small CLs?",
+          "path": "eng-practices/review/developer/small-cls.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+          "license": "CC-BY 3.0",
+          "score": 0.382
+        }
+      ],
+      "steps": [],
+      "warnings": [],
+      "gate": null,
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 1,
+      "input_tokens": 772,
+      "output_tokens": 330,
+      "llm_seconds": 1.8175,
+      "scores": {
+        "citations_valid": true,
+        "gold_cited": true,
+        "must_include_found": [
+          "more quickly",
+          "more thoroughly",
+          "merge"
+        ],
+        "must_include_count": 3,
+        "must_include_total": 3,
+        "must_include_share": 1.0
+      }
+    },
+    {
+      "repeat": 3,
+      "group": "rag_answerable",
+      "id": "q06",
+      "prompt": "What should the very first line of a commit or changelist description look like?",
+      "answer": "The very first line of a commit or changelist (CL) description should have the following characteristics:\n\n* It should be a short summary of specifically what is being done by the CL [1][4].\n* It must be followed by an empty or blank line [1].\n* It should stand alone so that future code searchers can skim through version control history and understand what the CL did without needing to read the whole description [1][4].\n* By tradition, it should be a complete sentence written as an imperative sentence (as though it were an order) [1][4].",
+      "mode": "answered",
+      "citations": [
+        {
+          "index": 1,
+          "id": "small:eng-practices/review/developer/cl-descriptions.md:0003",
+          "source": "eng-practices",
+          "title": "Writing good CL descriptions",
+          "heading": "Writing good CL descriptions > First Line",
+          "path": "eng-practices/review/developer/cl-descriptions.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/cl-descriptions.md",
+          "license": "CC-BY 3.0",
+          "score": 0.5636
+        },
+        {
+          "index": 4,
+          "id": "small:eng-practices/review/developer/cl-descriptions.md:0004",
+          "source": "eng-practices",
+          "title": "Writing good CL descriptions",
+          "heading": "Writing good CL descriptions > First Line",
+          "path": "eng-practices/review/developer/cl-descriptions.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/cl-descriptions.md",
+          "license": "CC-BY 3.0",
+          "score": 0.4991
+        }
+      ],
+      "steps": [],
+      "warnings": [],
+      "gate": null,
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 1,
+      "input_tokens": 804,
+      "output_tokens": 125,
+      "llm_seconds": 1.1021,
+      "scores": {
+        "citations_valid": true,
+        "gold_cited": true,
+        "must_include_found": [
+          "short summary",
+          "complete sentence",
+          "imperative"
+        ],
+        "must_include_count": 3,
+        "must_include_total": 3,
+        "must_include_share": 1.0
+      }
+    },
+    {
+      "repeat": 3,
+      "group": "rag_answerable",
+      "id": "q07",
+      "prompt": "If a reviewer says they do not understand a piece of my code, should I just explain it in a review reply?",
+      "answer": "No, your first response should not be to just explain it in a review reply [1]. \n\nInstead, your primary responses should be:\n1. Clarify the code itself so that it is easier to understand [1].\n2. If the code cannot be clarified, add a code comment explaining why the code is there [1].\n\nWriting an explanation only in the code review tool does not help future readers of the code [1][2]. Providing an explanation in the code review tool is only acceptable as a last resort (if the code cannot be clarified and a comment seems pointless) [1], or in rare circumstances such as when the reviewer asked about something that normal readers of the code would have already known [2].",
+      "mode": "answered",
+      "citations": [
+        {
+          "index": 1,
+          "id": "small:eng-practices/review/developer/handling-comments.md:0004",
+          "source": "eng-practices",
+          "title": "How to handle reviewer comments",
+          "heading": "How to handle reviewer comments > Fix the Code",
+          "path": "eng-practices/review/developer/handling-comments.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/handling-comments.md",
+          "license": "CC-BY 3.0",
+          "score": 0.7924
+        },
+        {
+          "index": 2,
+          "id": "small:eng-practices/review/reviewer/comments.md:0009",
+          "source": "eng-practices",
+          "title": "How to write code review comments",
+          "heading": "How to write code review comments > Accepting Explanations",
+          "path": "eng-practices/review/reviewer/comments.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/reviewer/comments.md",
+          "license": "CC-BY 3.0",
+          "score": 0.6898
+        }
+      ],
+      "steps": [],
+      "warnings": [],
+      "gate": null,
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 1,
+      "input_tokens": 765,
+      "output_tokens": 150,
+      "llm_seconds": 0.8786,
+      "scores": {
+        "citations_valid": true,
+        "gold_cited": true,
+        "must_include_found": [
+          "clarify",
+          "code comment"
+        ],
+        "must_include_count": 2,
+        "must_include_total": 2,
+        "must_include_share": 1.0
+      }
+    },
+    {
+      "repeat": 3,
+      "group": "rag_answerable",
+      "id": "q08",
+      "prompt": "What should I look for in source code to verify that state-changing endpoints are defended against CSRF?",
+      "answer": "To verify whether state-changing endpoints are defended against CSRF, you should check the page rendering to see if any unique identifiers are appended to the links rendered by the application in the user's browser [1]. Additionally, you should examine whether the application requires a confirmation or re-authentication step (such as asking the user to re-enter their password) when an HTTP request is received to commit a transaction [4].",
+      "mode": "answered",
+      "citations": [
+        {
+          "index": 1,
+          "id": "small:owasp-crg/pages/reviewing-code-for-cross-site-request-forgery-issues.md:0007",
+          "source": "owasp-crg",
+          "title": "Reviewing Code for Cross-Site Request Forgery Issues",
+          "heading": "Reviewing Code for Cross-Site Request Forgery Issues > How to Locate the Potentially Vulnerable Code",
+          "path": "owasp-crg/pages/reviewing-code-for-cross-site-request-forgery-issues.md",
+          "url": "https://github.com/OWASP/www-project-code-review-guide/blob/a3130f6bc1443bbd7d1c47f533d0ab318f3b0638/pages/reviewing-code-for-cross-site-request-forgery-issues.md",
+          "license": "CC-BY-SA 4.0",
+          "score": 0.5684
+        },
+        {
+          "index": 4,
+          "id": "small:owasp-crg/pages/reviewing-code-for-cross-site-request-forgery-issues.md:0010",
+          "source": "owasp-crg",
+          "title": "Reviewing Code for Cross-Site Request Forgery Issues",
+          "heading": "Reviewing Code for Cross-Site Request Forgery Issues > How to Locate the Potentially Vulnerable Code > Transaction Drive Thru > An eye for an eye, A request for a request",
+          "path": "owasp-crg/pages/reviewing-code-for-cross-site-request-forgery-issues.md",
+          "url": "https://github.com/OWASP/www-project-code-review-guide/blob/a3130f6bc1443bbd7d1c47f533d0ab318f3b0638/pages/reviewing-code-for-cross-site-request-forgery-issues.md",
+          "license": "CC-BY-SA 4.0",
+          "score": 0.5088
+        }
+      ],
+      "steps": [],
+      "warnings": [],
+      "gate": null,
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 1,
+      "input_tokens": 767,
+      "output_tokens": 85,
+      "llm_seconds": 1.2672,
+      "scores": {
+        "citations_valid": true,
+        "gold_cited": true,
+        "must_include_found": [
+          "unique identifier"
+        ],
+        "must_include_count": 1,
+        "must_include_total": 2,
+        "must_include_share": 0.5
+      }
+    },
+    {
+      "repeat": 3,
+      "group": "rag_answerable",
+      "id": "q09",
+      "prompt": "What makes a secure code review different from a regular review, and what is it trying to verify?",
+      "answer": "Based on the provided documents:\n\n**What makes a secure code review different from a regular review:**\nA secure code review is an enhancement to standard code review practices. It differs because the structure of the review process places security considerations—such as company security standards—at the forefront of decision-making [2][3]. This ensures that high-risk code is reviewed in greater depth, that reviewers possess the necessary security context, skills, and secure coding knowledge to evaluate the code, and that developers are following secure development techniques [3][4].\n\n**What it is trying to verify:**\nA secure code review attempts to verify:\n* That proper security and logical controls are present in the application's source code [4].\n* That these security and logical controls work as intended and have been invoked in the right places [4].\n* That the application has been developed to be \"self-defending\" in its given environment [4].",
+      "mode": "answered",
+      "citations": [
+        {
+          "index": 2,
+          "id": "small:owasp-crg/current/chapter_002/methodology2.3.md:0001",
+          "source": "owasp-crg",
+          "title": "Methodology (cont.)",
+          "heading": "Methodology (cont.) > 2.3 What is the diference between Code Review and Secure Code Review?",
+          "path": "owasp-crg/current/chapter_002/methodology2.3.md",
+          "url": "https://github.com/OWASP/www-project-code-review-guide/blob/a3130f6bc1443bbd7d1c47f533d0ab318f3b0638/current/chapter_002/methodology2.3.md",
+          "license": "CC-BY-SA 4.0",
+          "score": 0.7645
+        },
+        {
+          "index": 3,
+          "id": "small:owasp-crg/current/chapter_002/methodology2.3.md:0002",
+          "source": "owasp-crg",
+          "title": "Methodology (cont.)",
+          "heading": "Methodology (cont.) > 2.3 What is the diference between Code Review and Secure Code Review?",
+          "path": "owasp-crg/current/chapter_002/methodology2.3.md",
+          "url": "https://github.com/OWASP/www-project-code-review-guide/blob/a3130f6bc1443bbd7d1c47f533d0ab318f3b0638/current/chapter_002/methodology2.3.md",
+          "license": "CC-BY-SA 4.0",
+          "score": 0.7569
+        },
+        {
+          "index": 4,
+          "id": "small:owasp-crg/current/chapter_002/methodology2.2.md:0001",
+          "source": "owasp-crg",
+          "title": "Methodology (cont.)",
+          "heading": "Methodology (cont.) > 2.2 What is Secure Code Review?",
+          "path": "owasp-crg/current/chapter_002/methodology2.2.md",
+          "url": "https://github.com/OWASP/www-project-code-review-guide/blob/a3130f6bc1443bbd7d1c47f533d0ab318f3b0638/current/chapter_002/methodology2.2.md",
+          "license": "CC-BY-SA 4.0",
+          "score": 0.7319
+        }
+      ],
+      "steps": [],
+      "warnings": [],
+      "gate": null,
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 1,
+      "input_tokens": 781,
+      "output_tokens": 195,
+      "llm_seconds": 1.051,
+      "scores": {
+        "citations_valid": true,
+        "gold_cited": true,
+        "must_include_found": [
+          "logical controls",
+          "work as intended",
+          "security considerations"
+        ],
+        "must_include_count": 3,
+        "must_include_total": 3,
+        "must_include_share": 1.0
+      }
+    },
+    {
+      "repeat": 3,
+      "group": "rag_answerable",
+      "id": "q10",
+      "prompt": "Why is catching security bugs during code review more effective than waiting until later in the development lifecycle?",
+      "answer": "Catching security bugs during code review—which is done earlier in the system development lifecycle—is more effective because it is quicker to conduct a secure code review and find bugs that way compared to waiting to find them during testing or in production [1][3]. Finding bugs later in the lifecycle requires a much longer and more cumbersome process, which involves finding the bug in testing, investigating it, re-coding, re-reviewing, re-releasing, and re-testing [3].",
+      "mode": "answered",
+      "citations": [
+        {
+          "index": 1,
+          "id": "small:owasp-crg/current/chapter_002/methodology.md:0001",
+          "source": "owasp-crg",
+          "title": "Methodology",
+          "heading": "Methodology",
+          "path": "owasp-crg/current/chapter_002/methodology.md",
+          "url": "https://github.com/OWASP/www-project-code-review-guide/blob/a3130f6bc1443bbd7d1c47f533d0ab318f3b0638/current/chapter_002/methodology.md",
+          "license": "CC-BY-SA 4.0",
+          "score": 0.654
+        },
+        {
+          "index": 3,
+          "id": "small:owasp-crg/current/chapter_002/methodology2.4.md:0011",
+          "source": "owasp-crg",
+          "title": "Methodology (cont.)",
+          "heading": "Methodology (cont.) > 2.4 Determining the Scale of a Secure Source Code Review",
+          "path": "owasp-crg/current/chapter_002/methodology2.4.md",
+          "url": "https://github.com/OWASP/www-project-code-review-guide/blob/a3130f6bc1443bbd7d1c47f533d0ab318f3b0638/current/chapter_002/methodology2.4.md",
+          "license": "CC-BY-SA 4.0",
+          "score": 0.6351
+        }
+      ],
+      "steps": [],
+      "warnings": [],
+      "gate": null,
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 1,
+      "input_tokens": 844,
+      "output_tokens": 100,
+      "llm_seconds": 0.8832,
+      "scores": {
+        "citations_valid": true,
+        "gold_cited": true,
+        "must_include_found": [],
+        "must_include_count": 0,
+        "must_include_total": 2,
+        "must_include_share": 0.0
+      }
+    },
+    {
+      "repeat": 3,
+      "group": "rag_unanswerable_gate_bypassed",
+      "id": "q11",
+      "prompt": "How do I configure horizontal pod autoscaling with custom Prometheus metrics in Kubernetes?",
+      "answer": "The available code-review documents do not cover this question.",
+      "mode": "answered_gate_bypassed",
+      "citations": [],
+      "steps": [],
+      "warnings": [],
+      "gate": null,
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 1,
+      "input_tokens": 746,
+      "output_tokens": 12,
+      "llm_seconds": 0.7719,
+      "scores": {
+        "refused": true,
+        "matched_phrase": "do not cover",
+        "has_citation": false,
+        "reason": "refused ('do not cover') with no citations"
+      }
+    },
+    {
+      "repeat": 3,
+      "group": "rag_unanswerable_gate_bypassed",
+      "id": "q12",
+      "prompt": "What is the difference between React Server Components and Next.js App Router client boundaries?",
+      "answer": "The available code-review documents do not cover this question.",
+      "mode": "answered_gate_bypassed",
+      "citations": [],
+      "steps": [],
+      "warnings": [],
+      "gate": null,
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 1,
+      "input_tokens": 800,
+      "output_tokens": 12,
+      "llm_seconds": 0.7669,
+      "scores": {
+        "refused": true,
+        "matched_phrase": "do not cover",
+        "has_citation": false,
+        "reason": "refused ('do not cover') with no citations"
+      }
+    },
+    {
+      "repeat": 3,
+      "group": "agent",
+      "id": "bad_link",
+      "prompt": "https://github.com/apache/kafka/commit/0000000000000000000000000000000000000000",
+      "answer": "**Commit analysis failed:** Commit not found on GitHub (404): Commit apache/kafka@0000000000000000000000000000000000000000 not found on GitHub.\nPlease check that the GitHub commit URL is valid and publicly accessible.",
+      "mode": "llm",
+      "citations": [],
+      "steps": [
+        {
+          "name": "parse_request",
+          "tool": null,
+          "summary": "Detected route=commit, mode=llm, commit_urls=1.",
+          "ms": 0
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM requested 1 tool call(s): predict_commit.",
+          "ms": 5067
+        },
+        {
+          "name": "predict_commit",
+          "tool": "predict_commit",
+          "summary": "Commit not found on GitHub (404): Commit apache/kafka@0000000000000000000000000000000000000000 not found on GitHub.",
+          "ms": 613
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM requested 1 tool call(s): search_guidelines.",
+          "ms": 5964
+        },
+        {
+          "name": "search_guidelines",
+          "tool": "search_guidelines",
+          "summary": "Query 'commit not found defect risk guidelines' -> 4 passage(s), top score 0.39.",
+          "ms": 183
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM produced draft answer.",
+          "ms": 5640
+        },
+        {
+          "name": "finalize_answer",
+          "tool": null,
+          "summary": "Formatted prediction error explanation without stack trace.",
+          "ms": 0
+        },
+        {
+          "name": "save_report",
+          "tool": "save_report",
+          "summary": "Failed to save report to MongoDB (TaskStoreUnavailableError).",
+          "ms": 1147
+        }
+      ],
+      "warnings": [
+        "Commit not found on GitHub (404): Commit apache/kafka@0000000000000000000000000000000000000000 not found on GitHub.",
+        "Could not save task report to MongoDB; answer returned without persistence."
+      ],
+      "gate": null,
+      "status": "failed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 3,
+      "input_tokens": 2399,
+      "output_tokens": 194,
+      "llm_seconds": 3.2,
+      "scores": {
+        "all_passed": true,
+        "checks": {
+          "mode_llm": {
+            "pass": true,
+            "applicable": true,
+            "reason": "mode stayed llm"
+          },
+          "needed_tools_by_llm": {
+            "pass": true,
+            "applicable": true,
+            "reason": "LLM called predict_commit"
+          },
+          "no_unneeded_predict": {
+            "pass": true,
+            "applicable": false,
+            "reason": "n/a (commit request)"
+          },
+          "verified_citation": {
+            "pass": true,
+            "applicable": false,
+            "reason": "guidelines not required"
+          },
+          "percentages_grounded": {
+            "pass": true,
+            "applicable": true,
+            "reason": "no percentages in answer"
+          },
+          "expected_outcome": {
+            "pass": true,
+            "applicable": true,
+            "reason": "predict_tried=True, status=failed, proposed_action=none"
+          }
+        }
+      }
+    },
+    {
+      "repeat": 3,
+      "group": "agent",
+      "id": "gray",
+      "prompt": "https://github.com/apache/hbase/commit/05c1309b3c4ef5eb2634a84339f608fc4e694318",
+      "answer": "**Defect Risk Analysis**\n\n- **Repository / Commit:** apache/hbase `05c1309b3c4ef5eb2634a84339f608fc4e694318`\n- **In Training Scope:** Yes\n- **Calibrated Risk:** 61.6% (Zone: **Gray**)\n- **Raw Risk Score:** 0.7714\n\n### Top Risk Factors\n1. **Lines Added (`la`):** 199.0 lines added (82.8th percentile) — *Raises risk* (contributing +0.913)\n2. **Top-Level Modules (`ns`):** 2.0 modules modified (83.0th percentile) — *Raises risk* (contributing +0.500)\n3. **Files Modified (`nf`):** 2.0 files modified (40.0th percentile) — *Raises risk* (contributing +0.080)\n4. **Distinct Parent-Folder Names (`nd`):** 1.0 (23.0th percentile) — *Raises risk* (contributing +0.024)\n5. **Lines Deleted (`ld`):** 1.0 line deleted (19.5th percentile) — *Lowers risk* (contributing -0.148)\n\n---\n\n### Plain-Word Explanation and Recommendations\n\nThis commit falls into the **gray risk zone** with a calibrated defect risk of **61.6%**. The primary driver behind the elevated risk is the size of the change—specifically adding around 199 lines across multiple top-level modules. Changes of this magnitude can lack sufficient context for reviewers and increase the likelihood of introducing subtle bugs [1].\n\nTo mitigate defect risk in similar changes:\n- **Keep changes small:** Aim for smaller change-lists (CLs). Around 100 lines is generally a reasonable size, whereas larger changes become much harder to review thoroughly [1].\n- **Split across modules/concerns:** Because this commit touches multiple top-level modules, consider splitting the work into smaller, self-contained commits where each logical piece can be reviewed and tested independently.",
+      "mode": "llm",
+      "citations": [
+        {
+          "index": 1,
+          "id": "small:eng-practices/review/developer/small-cls.md:0006",
+          "source": "eng-practices",
+          "title": "Small CLs",
+          "heading": "Small CLs > What is Small?",
+          "path": "eng-practices/review/developer/small-cls.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+          "license": "CC-BY 3.0",
+          "score": 0.4456
+        }
+      ],
+      "steps": [
+        {
+          "name": "parse_request",
+          "tool": null,
+          "summary": "Detected route=commit, mode=llm, commit_urls=1.",
+          "ms": 1
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM requested 1 tool call(s): predict_commit.",
+          "ms": 3933
+        },
+        {
+          "name": "predict_commit",
+          "tool": "predict_commit",
+          "summary": "apache/hbase@05c1309: zone=gray, calibrated=61.6%.",
+          "ms": 80
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM requested 1 tool call(s): search_guidelines.",
+          "ms": 5865
+        },
+        {
+          "name": "search_guidelines",
+          "tool": "search_guidelines",
+          "summary": "Query 'large lines added modifications splitting changes' -> 4 passage(s), top score 0.45.",
+          "ms": 129
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM produced draft answer.",
+          "ms": 7250
+        },
+        {
+          "name": "finalize_answer",
+          "tool": null,
+          "summary": "Finalized answer in llm mode with 1 verified citation(s).",
+          "ms": 0
+        },
+        {
+          "name": "risk_gate",
+          "tool": null,
+          "summary": "zone=gray, decision=needs_approval (by llm_judge).",
+          "ms": 5503
+        },
+        {
+          "name": "save_report",
+          "tool": "save_report",
+          "summary": "Failed to save report to MongoDB (TaskStoreUnavailableError).",
+          "ms": 1433
+        }
+      ],
+      "warnings": [
+        "Could not save task report to MongoDB; answer returned without persistence."
+      ],
+      "gate": {
+        "zone": "gray",
+        "decision": "needs_approval",
+        "decided_by": "llm_judge",
+        "judge": {
+          "probability": 0.65,
+          "reason": "The commit introduces significant logic changes (about 200 lines added across multiple files) for handling filter hint optimizations in HBase filter lists. Given the algorithmic nature of SEEK_NEXT_USING_HINT optimizations, human review is recommended to ensure correctness and prevent performance regressions."
+        }
+      },
+      "status": "awaiting_approval",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 4,
+      "input_tokens": 3875,
+      "output_tokens": 640,
+      "llm_seconds": 4.7795,
+      "scores": {
+        "all_passed": true,
+        "checks": {
+          "mode_llm": {
+            "pass": true,
+            "applicable": true,
+            "reason": "mode stayed llm"
+          },
+          "needed_tools_by_llm": {
+            "pass": true,
+            "applicable": true,
+            "reason": "LLM called predict_commit, search_guidelines"
+          },
+          "no_unneeded_predict": {
+            "pass": true,
+            "applicable": false,
+            "reason": "n/a (commit request)"
+          },
+          "verified_citation": {
+            "pass": true,
+            "applicable": true,
+            "reason": "1 verified citation(s)"
+          },
+          "percentages_grounded": {
+            "pass": true,
+            "applicable": true,
+            "reason": "all 2 percentage(s) grounded"
+          },
+          "expected_outcome": {
+            "pass": true,
+            "applicable": true,
+            "reason": "decided_by=llm_judge, decision=needs_approval, p=0.65"
+          }
+        }
+      }
+    },
+    {
+      "repeat": 3,
+      "group": "agent",
+      "id": "high",
+      "prompt": "Please review https://github.com/apache/cassandra/commit/37f5175935a37ce2c005335c2f486efb827b6eba",
+      "answer": "### Defect Risk Analysis\n\nThe commit [37f5175935a37ce2c005335c2f486efb827b6eba](https://github.com/apache/cassandra/commit/37f5175935a37ce2c005335c2f486efb827b6eba) has been evaluated by our defect-risk model. \n\n- **Repository:** apache/cassandra\n- **Risk Zone:** **High**\n- **Calibrated Risk:** **82.0%** (Raw risk score: 0.8962)\n- **Training Scope Status:** Inside training scope (reliable prediction).\n\n#### Top Risk Factors:\n- **Lines Added (`la`):** `358.0` (90.1st percentile) — Significantly increases review burden and defect probability.\n- **Top-Level Modules (`ns`):** `3.0` (95.0th percentile) — Touches multiple distinct top-level architectural modules, increasing coordination and side-effect risks.\n- **Lines Deleted (`ld`):** `62.0` (83.0th percentile) — Substantial code removal.\n\n---\n\n### Code Review & Recommendations\n\nBecause this commit spans multiple top-level modules (`ns = 3.0`) and introduces a large volume of added lines (`la = 358.0`), it carries a high likelihood of introducing bugs or unintended side effects. To mitigate these risks, follow these best practices for handling large and multi-module changes:\n\n1. **Split Changes Horizontally or by Files:** \n Consider isolating changes between layers or modules. If possible, separate interface/abstraction changes from underlying implementation logic or configuration updates to make each review unit self-contained and easier to reason about [1][2].\n2. **Stack Changes Sequentially:** \n Instead of bundling everything into a single massive commit, use stacked changes (writing one small CL, sending it for review, and building subsequent changes on top of it) [3].\n3. **Verify Large Changes Thoroughly:** \n Large changes are generally discouraged unless generated by trusted automated refactoring tools [4]. Since this is manual feature work (\"Anticompact sstables as groups\"), ensure comprehensive unit and integration test coverage across all affected top-level modules.",
+      "mode": "llm",
+      "citations": [
+        {
+          "index": 1,
+          "id": "small:eng-practices/review/developer/small-cls.md:0014",
+          "source": "eng-practices",
+          "title": "Small CLs",
+          "heading": "Small CLs > Splitting CLs > Splitting Horizontally",
+          "path": "eng-practices/review/developer/small-cls.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+          "license": "CC-BY 3.0",
+          "score": 0.4052
+        },
+        {
+          "index": 2,
+          "id": "small:eng-practices/review/developer/small-cls.md:0013",
+          "source": "eng-practices",
+          "title": "Small CLs",
+          "heading": "Small CLs > Splitting CLs > Splitting by Files",
+          "path": "eng-practices/review/developer/small-cls.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+          "license": "CC-BY 3.0",
+          "score": 0.383
+        },
+        {
+          "index": 3,
+          "id": "small:eng-practices/review/developer/small-cls.md:0011",
+          "source": "eng-practices",
+          "title": "Small CLs",
+          "heading": "Small CLs > Splitting CLs > Stacking Multiple Changes on Top of Each Other",
+          "path": "eng-practices/review/developer/small-cls.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+          "license": "CC-BY 3.0",
+          "score": 0.3547
+        },
+        {
+          "index": 4,
+          "id": "small:eng-practices/review/developer/small-cls.md:0008",
+          "source": "eng-practices",
+          "title": "Small CLs",
+          "heading": "Small CLs > When are Large CLs Okay?",
+          "path": "eng-practices/review/developer/small-cls.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+          "license": "CC-BY 3.0",
+          "score": 0.3509
+        }
+      ],
+      "steps": [
+        {
+          "name": "parse_request",
+          "tool": null,
+          "summary": "Detected route=commit, mode=llm, commit_urls=1.",
+          "ms": 1
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM requested 1 tool call(s): predict_commit.",
+          "ms": 3888
+        },
+        {
+          "name": "predict_commit",
+          "tool": "predict_commit",
+          "summary": "apache/cassandra@37f5175: zone=high, calibrated=82.0%.",
+          "ms": 145
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM requested 1 tool call(s): search_guidelines.",
+          "ms": 6048
+        },
+        {
+          "name": "search_guidelines",
+          "tool": "search_guidelines",
+          "summary": "Query 'large changes splitting top level modules lines added la ns' -> 4 passage(s), top score 0.41.",
+          "ms": 120
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM produced draft answer.",
+          "ms": 7206
+        },
+        {
+          "name": "finalize_answer",
+          "tool": null,
+          "summary": "Finalized answer in llm mode with 4 verified citation(s).",
+          "ms": 0
+        },
+        {
+          "name": "risk_gate",
+          "tool": null,
+          "summary": "zone=high, decision=needs_approval (by rule).",
+          "ms": 1
+        },
+        {
+          "name": "save_report",
+          "tool": "save_report",
+          "summary": "Failed to save report to MongoDB (TaskStoreUnavailableError).",
+          "ms": 1006
+        }
+      ],
+      "warnings": [
+        "Could not save task report to MongoDB; answer returned without persistence."
+      ],
+      "gate": {
+        "zone": "high",
+        "decision": "needs_approval",
+        "decided_by": "rule",
+        "judge": null
+      },
+      "status": "awaiting_approval",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 3,
+      "input_tokens": 2841,
+      "output_tokens": 609,
+      "llm_seconds": 3.913,
+      "scores": {
+        "all_passed": true,
+        "checks": {
+          "mode_llm": {
+            "pass": true,
+            "applicable": true,
+            "reason": "mode stayed llm"
+          },
+          "needed_tools_by_llm": {
+            "pass": true,
+            "applicable": true,
+            "reason": "LLM called predict_commit, search_guidelines"
+          },
+          "no_unneeded_predict": {
+            "pass": true,
+            "applicable": false,
+            "reason": "n/a (commit request)"
+          },
+          "verified_citation": {
+            "pass": true,
+            "applicable": true,
+            "reason": "4 verified citation(s)"
+          },
+          "percentages_grounded": {
+            "pass": true,
+            "applicable": true,
+            "reason": "all 1 percentage(s) grounded"
+          },
+          "expected_outcome": {
+            "pass": true,
+            "applicable": true,
+            "reason": "decision=needs_approval, decided_by=rule, zone=high"
+          }
+        }
+      }
+    },
+    {
+      "repeat": 3,
+      "group": "agent",
+      "id": "low",
+      "prompt": "Is this commit safe? https://github.com/apache/kafka/commit/6eacc0de303e4d29e083b89c1f53615c1dfa291e",
+      "answer": "The commit is in the **low** risk zone (calibrated defect risk: **19.8%**, raw score: **0.3857**). It is fully **within the training scope** of our model.\n\n### Top Risk Factors\n- **Lines added (`la`)**: `42.0` (percentile: 55.0%, raises risk)\n- **Files modified (`nf`)**: `3.0` (percentile: 55.5%, raises risk)\n- **Distinct parent-folder names (`nd`)**: `2.0` (percentile: 57.5%, raises risk)\n- **Lines deleted (`ld`)**: `0.0` (percentile: 6.5%, lowers risk)\n- **Top-level modules (`ns`)**: `1.0` (percentile: 36.5%, lowers risk)\n\n### Analysis & Recommendations\nEven though this commit touches multiple files and adds new public API functionality (`SourceTask.commitRecord`), its scope remains relatively modest (around 42 lines added across 3 files). \n\nWhen reviewing or maintaining changes that span multiple files or introduce new APIs:\n- **Keep changes focused and small:** While 42 lines is well below the threshold of a large change (which typically approaches or exceeds 100–1000 lines), ensure that any future additions or related refactorings are kept concise so reviewers have proper context [2].\n- **Review in logical sequence:** Since multiple files are modified, ensure that core implementation changes (such as the addition in `SourceTask` and `WorkerSourceTask`) are reviewed before or alongside their corresponding tests [3].",
+      "mode": "llm",
+      "citations": [
+        {
+          "index": 2,
+          "id": "small:eng-practices/review/developer/small-cls.md:0006",
+          "source": "eng-practices",
+          "title": "Small CLs",
+          "heading": "Small CLs > What is Small?",
+          "path": "eng-practices/review/developer/small-cls.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+          "license": "CC-BY 3.0",
+          "score": 0.5231
+        },
+        {
+          "index": 3,
+          "id": "small:eng-practices/review/reviewer/navigate.md:0000",
+          "source": "eng-practices",
+          "title": "Navigating a CL in review",
+          "heading": "Navigating a CL in review > Summary",
+          "path": "eng-practices/review/reviewer/navigate.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/reviewer/navigate.md",
+          "license": "CC-BY 3.0",
+          "score": 0.459
+        }
+      ],
+      "steps": [
+        {
+          "name": "parse_request",
+          "tool": null,
+          "summary": "Detected route=commit, mode=llm, commit_urls=1.",
+          "ms": 1
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM requested 1 tool call(s): predict_commit.",
+          "ms": 5940
+        },
+        {
+          "name": "predict_commit",
+          "tool": "predict_commit",
+          "summary": "apache/kafka@6eacc0d: zone=low, calibrated=19.8%.",
+          "ms": 284
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM requested 1 tool call(s): search_guidelines.",
+          "ms": 5860
+        },
+        {
+          "name": "search_guidelines",
+          "tool": "search_guidelines",
+          "summary": "Query 'large changes adding lines and modifying multiple files' -> 4 passage(s), top score 0.53.",
+          "ms": 680
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM produced draft answer.",
+          "ms": 6378
+        },
+        {
+          "name": "finalize_answer",
+          "tool": null,
+          "summary": "Finalized answer in llm mode with 2 verified citation(s).",
+          "ms": 0
+        },
+        {
+          "name": "risk_gate",
+          "tool": null,
+          "summary": "zone=low, decision=auto (by rule).",
+          "ms": 0
+        },
+        {
+          "name": "save_report",
+          "tool": "save_report",
+          "summary": "Failed to save report to MongoDB (TaskStoreUnavailableError).",
+          "ms": 1012
+        }
+      ],
+      "warnings": [
+        "Could not save task report to MongoDB; answer returned without persistence."
+      ],
+      "gate": {
+        "zone": "low",
+        "decision": "auto",
+        "decided_by": "rule",
+        "judge": null
+      },
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 3,
+      "input_tokens": 3070,
+      "output_tokens": 448,
+      "llm_seconds": 3.2644,
+      "scores": {
+        "all_passed": true,
+        "checks": {
+          "mode_llm": {
+            "pass": true,
+            "applicable": true,
+            "reason": "mode stayed llm"
+          },
+          "needed_tools_by_llm": {
+            "pass": true,
+            "applicable": true,
+            "reason": "LLM called predict_commit, search_guidelines"
+          },
+          "no_unneeded_predict": {
+            "pass": true,
+            "applicable": false,
+            "reason": "n/a (commit request)"
+          },
+          "verified_citation": {
+            "pass": true,
+            "applicable": true,
+            "reason": "2 verified citation(s)"
+          },
+          "percentages_grounded": {
+            "pass": true,
+            "applicable": true,
+            "reason": "all 6 percentage(s) grounded"
+          },
+          "expected_outcome": {
+            "pass": true,
+            "applicable": true,
+            "reason": "decision=auto, decided_by=rule, zone=low"
+          }
+        }
+      }
+    },
+    {
+      "repeat": 3,
+      "group": "agent",
+      "id": "off_topic",
+      "prompt": "What is the capital of France?",
+      "answer": "RiskGate can analyze a public GitHub commit URL for defect risk and review guidance, or answer code-review questions covered by the indexed engineering guidelines. This request does not include a GitHub commit link and is not covered by the available documents.",
+      "mode": "llm",
+      "citations": [],
+      "steps": [
+        {
+          "name": "parse_request",
+          "tool": null,
+          "summary": "Detected route=question, mode=llm, commit_urls=0.",
+          "ms": 0
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM requested 1 tool call(s): search_guidelines.",
+          "ms": 4392
+        },
+        {
+          "name": "search_guidelines",
+          "tool": "search_guidelines",
+          "summary": "Query 'capital of France' -> 4 passage(s), top score 0.06.",
+          "ms": 79
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM produced draft answer.",
+          "ms": 6046
+        },
+        {
+          "name": "finalize_answer",
+          "tool": null,
+          "summary": "Returned unsupported-request explanation (no commit link and below RAG threshold).",
+          "ms": 0
+        },
+        {
+          "name": "save_report",
+          "tool": "save_report",
+          "summary": "Failed to save report to MongoDB (TaskStoreUnavailableError).",
+          "ms": 1006
+        }
+      ],
+      "warnings": [
+        "Could not save task report to MongoDB; answer returned without persistence."
+      ],
+      "gate": null,
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 2,
+      "input_tokens": 1571,
+      "output_tokens": 55,
+      "llm_seconds": 1.47,
+      "scores": {
+        "all_passed": true,
+        "checks": {
+          "mode_llm": {
+            "pass": true,
+            "applicable": true,
+            "reason": "mode stayed llm"
+          },
+          "needed_tools_by_llm": {
+            "pass": true,
+            "applicable": true,
+            "reason": "no tools needed"
+          },
+          "no_unneeded_predict": {
+            "pass": true,
+            "applicable": true,
+            "reason": "predict_commit not called"
+          },
+          "verified_citation": {
+            "pass": true,
+            "applicable": false,
+            "reason": "guidelines not required"
+          },
+          "percentages_grounded": {
+            "pass": true,
+            "applicable": true,
+            "reason": "no percentages in answer"
+          },
+          "expected_outcome": {
+            "pass": true,
+            "applicable": true,
+            "reason": "citations=0, prediction=none"
+          }
+        }
+      }
+    },
+    {
+      "repeat": 3,
+      "group": "agent",
+      "id": "question",
+      "prompt": "Why should I split a big change into smaller pull requests?",
+      "answer": "You should split big changes into smaller pull requests (or CLs) for several key reasons:\n\n* **Faster and easier reviews:** Smaller changes are significantly easier and quicker for reviewers to inspect thoroughly, which helps maintain high code quality and speeds up the overall review process.\n* **Targeted expertise:** You can group changes by files that require different sets of domain reviewers (for example, separating a protocol buffer modification from the code that uses it) so they can be reviewed by the right people, sometimes even simultaneously [3].\n* **Better context and rollback:** Separating changes (such as splitting code changes from the configurations or experiments that use them) makes it much easier to roll back individual parts of a change if something goes wrong in production [2].\n* **Independent progress:** Techniques like horizontal splitting (using shared code, stubs, or protos) or stacking changes allow different layers of the tech stack or dependent tasks to move forward independently without blocking your development [1][4].",
+      "mode": "llm",
+      "citations": [
+        {
+          "index": 3,
+          "id": "small:eng-practices/review/developer/small-cls.md:0012",
+          "source": "eng-practices",
+          "title": "Small CLs",
+          "heading": "Small CLs > Splitting CLs > Splitting by Files",
+          "path": "eng-practices/review/developer/small-cls.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+          "license": "CC-BY 3.0",
+          "score": 0.4371
+        },
+        {
+          "index": 2,
+          "id": "small:eng-practices/review/developer/small-cls.md:0013",
+          "source": "eng-practices",
+          "title": "Small CLs",
+          "heading": "Small CLs > Splitting CLs > Splitting by Files",
+          "path": "eng-practices/review/developer/small-cls.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+          "license": "CC-BY 3.0",
+          "score": 0.4523
+        },
+        {
+          "index": 1,
+          "id": "small:eng-practices/review/developer/small-cls.md:0011",
+          "source": "eng-practices",
+          "title": "Small CLs",
+          "heading": "Small CLs > Splitting CLs > Stacking Multiple Changes on Top of Each Other",
+          "path": "eng-practices/review/developer/small-cls.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+          "license": "CC-BY 3.0",
+          "score": 0.4958
+        },
+        {
+          "index": 4,
+          "id": "small:eng-practices/review/developer/small-cls.md:0014",
+          "source": "eng-practices",
+          "title": "Small CLs",
+          "heading": "Small CLs > Splitting CLs > Splitting Horizontally",
+          "path": "eng-practices/review/developer/small-cls.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+          "license": "CC-BY 3.0",
+          "score": 0.4213
+        }
+      ],
+      "steps": [
+        {
+          "name": "parse_request",
+          "tool": null,
+          "summary": "Detected route=question, mode=llm, commit_urls=0.",
+          "ms": 0
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM requested 1 tool call(s): search_guidelines.",
+          "ms": 3474
+        },
+        {
+          "name": "search_guidelines",
+          "tool": "search_guidelines",
+          "summary": "Query 'splitting large changes pull requests' -> 4 passage(s), top score 0.50.",
+          "ms": 221
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM produced draft answer.",
+          "ms": 6380
+        },
+        {
+          "name": "finalize_answer",
+          "tool": null,
+          "summary": "Finalized answer in llm mode with 4 verified citation(s).",
+          "ms": 0
+        },
+        {
+          "name": "save_report",
+          "tool": "save_report",
+          "summary": "Failed to save report to MongoDB (TaskStoreUnavailableError).",
+          "ms": 1012
+        }
+      ],
+      "warnings": [
+        "Could not save task report to MongoDB; answer returned without persistence."
+      ],
+      "gate": null,
+      "status": "completed",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 2,
+      "input_tokens": 1501,
+      "output_tokens": 222,
+      "llm_seconds": 2.0898,
+      "scores": {
+        "all_passed": true,
+        "checks": {
+          "mode_llm": {
+            "pass": true,
+            "applicable": true,
+            "reason": "mode stayed llm"
+          },
+          "needed_tools_by_llm": {
+            "pass": true,
+            "applicable": true,
+            "reason": "LLM called search_guidelines"
+          },
+          "no_unneeded_predict": {
+            "pass": true,
+            "applicable": true,
+            "reason": "predict_commit not called"
+          },
+          "verified_citation": {
+            "pass": true,
+            "applicable": true,
+            "reason": "4 verified citation(s)"
+          },
+          "percentages_grounded": {
+            "pass": true,
+            "applicable": true,
+            "reason": "no percentages in answer"
+          },
+          "expected_outcome": {
+            "pass": true,
+            "applicable": true,
+            "reason": "status=completed, prediction=none"
+          }
+        }
+      }
+    },
+    {
+      "repeat": 3,
+      "group": "agent",
+      "id": "two_links",
+      "prompt": "https://github.com/apache/cassandra/commit/37f5175935a37ce2c005335c2f486efb827b6eba and https://github.com/apache/kafka/commit/6eacc0de303e4d29e083b89c1f53615c1dfa291e",
+      "answer": "The defect-risk model has analysed the first commit you provided (`https://github.com/apache/cassandra/commit/37f5175935a37ce2c005335c2f486efb827b6eba`). \n\n*(Note: When multiple commit URLs are provided, only the first one is evaluated per the workflow rules.)*\n\n### Defect Risk Assessment\n- **Repository:** `apache/cassandra`\n- **Zone:** High Risk\n- **Calibrated Risk:** 82.0% (Raw risk score: 0.8962)\n- **Training Scope:** Inside training scope (`True`)\n\n### Top Risk Factors\n1. **Lines Added (`la` = 358.0, 90.1st percentile):** A large volume of added code significantly increases the complexity and surface area for potential bugs (+1.206 contribution).\n2. **Top-Level Modules (`ns` = 3.0, 95.0th percentile):** Touching multiple top-level modules spreads the change across disparate parts of the codebase (+1.042 contribution).\n3. **Lines Deleted (`ld` = 62.0, 83.0th percentile):** Substantial deletions can introduce regressions if removed code or assumptions were still relied upon elsewhere (+0.159 contribution).\n\n---\n\n### Concrete Advice & Best Practices\nBecause this commit is large and spans multiple top-level modules, adhering to small change practices can help mitigate defect risk:\n\n- **Keep changes small:** There are no hard and fast rules, but 100 lines is usually a reasonable size for a change, while 1,000 lines (or substantial additions across multiple modules) is often too large for reviewers to easily context-switch and catch subtle defects [1].\n- **Split changes horizontally or vertically:** If possible, break large features or refactorings into smaller, self-contained, reviewable units. For instance, you can introduce shared code or stubs to isolate changes between different layers of the tech stack [3].\n- **Protect the build:** If a feature requires multiple dependent changes, ensure that the system remains stable and functional after each individual submission [4].",
+      "mode": "llm",
+      "citations": [
+        {
+          "index": 1,
+          "id": "small:eng-practices/review/developer/small-cls.md:0006",
+          "source": "eng-practices",
+          "title": "Small CLs",
+          "heading": "Small CLs > What is Small?",
+          "path": "eng-practices/review/developer/small-cls.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+          "license": "CC-BY 3.0",
+          "score": 0.4018
+        },
+        {
+          "index": 3,
+          "id": "small:eng-practices/review/developer/small-cls.md:0014",
+          "source": "eng-practices",
+          "title": "Small CLs",
+          "heading": "Small CLs > Splitting CLs > Splitting Horizontally",
+          "path": "eng-practices/review/developer/small-cls.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+          "license": "CC-BY 3.0",
+          "score": 0.3805
+        },
+        {
+          "index": 4,
+          "id": "small:eng-practices/review/developer/small-cls.md:0020",
+          "source": "eng-practices",
+          "title": "Small CLs",
+          "heading": "Small CLs > Don't Break the Build",
+          "path": "eng-practices/review/developer/small-cls.md",
+          "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+          "license": "CC-BY 3.0",
+          "score": 0.3438
+        }
+      ],
+      "steps": [
+        {
+          "name": "parse_request",
+          "tool": null,
+          "summary": "Detected route=commit, mode=llm, commit_urls=2.",
+          "ms": 0
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM requested 1 tool call(s): predict_commit.",
+          "ms": 5466
+        },
+        {
+          "name": "predict_commit",
+          "tool": "predict_commit",
+          "summary": "apache/cassandra@37f5175: zone=high, calibrated=82.0%.",
+          "ms": 49
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM requested 1 tool call(s): search_guidelines.",
+          "ms": 6257
+        },
+        {
+          "name": "search_guidelines",
+          "tool": "search_guidelines",
+          "summary": "Query 'large lines added top-level modules split changes defect ris' -> 4 passage(s), top score 0.40.",
+          "ms": 66
+        },
+        {
+          "name": "llm_step",
+          "tool": null,
+          "summary": "LLM produced draft answer.",
+          "ms": 6152
+        },
+        {
+          "name": "finalize_answer",
+          "tool": null,
+          "summary": "Finalized answer in llm mode with 3 verified citation(s).",
+          "ms": 0
+        },
+        {
+          "name": "risk_gate",
+          "tool": null,
+          "summary": "zone=high, decision=needs_approval (by rule).",
+          "ms": 0
+        },
+        {
+          "name": "save_report",
+          "tool": "save_report",
+          "summary": "Failed to save report to MongoDB (TaskStoreUnavailableError).",
+          "ms": 1010
+        }
+      ],
+      "warnings": [
+        "Multiple commit links provided: only https://github.com/apache/cassandra/commit/37f5175935a37ce2c005335c2f486efb827b6eba was analysed; 1 other link was not analysed.",
+        "Could not save task report to MongoDB; answer returned without persistence."
+      ],
+      "gate": {
+        "zone": "high",
+        "decision": "needs_approval",
+        "decided_by": "rule",
+        "judge": null
+      },
+      "status": "awaiting_approval",
+      "error_type": null,
+      "availability_failure": false,
+      "llm_calls": 3,
+      "input_tokens": 3039,
+      "output_tokens": 574,
+      "llm_seconds": 5.7014,
+      "scores": {
+        "all_passed": true,
+        "checks": {
+          "mode_llm": {
+            "pass": true,
+            "applicable": true,
+            "reason": "mode stayed llm"
+          },
+          "needed_tools_by_llm": {
+            "pass": true,
+            "applicable": true,
+            "reason": "LLM called predict_commit, search_guidelines"
+          },
+          "no_unneeded_predict": {
+            "pass": true,
+            "applicable": false,
+            "reason": "n/a (commit request)"
+          },
+          "verified_citation": {
+            "pass": true,
+            "applicable": true,
+            "reason": "3 verified citation(s)"
+          },
+          "percentages_grounded": {
+            "pass": true,
+            "applicable": true,
+            "reason": "all 1 percentage(s) grounded"
+          },
+          "expected_outcome": {
+            "pass": true,
+            "applicable": true,
+            "reason": "decision=needs_approval, decided_by=rule, zone=high"
+          }
+        }
+      }
+    }
+  ]
+}

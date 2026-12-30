@@ -15,14 +15,17 @@ services:
 
   backend:
     image: ${DOCKERHUB_USER:-angel1028}/riskgate-backend:${TAG:-latest}
-    build: ./backend
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
     env_file:
       - path: .env
         required: false
     environment:
       MONGODB_URI: mongodb://mongo:27017
+    # Publish on loopback only so task read endpoints and the API are not exposed on the LAN.
     ports:
-      - "8000:8000"
+      - "127.0.0.1:8000:8000"
     depends_on:
       mongo:
         condition: service_healthy
@@ -32,8 +35,9 @@ services:
     build: ./frontend
     environment:
       BACKEND_URL: http://backend:8000
+    # Publish on loopback only so the review UI is reachable only from this machine.
     ports:
-      - "8501:8501"
+      - "127.0.0.1:8501:8501"
     depends_on:
       - backend
 

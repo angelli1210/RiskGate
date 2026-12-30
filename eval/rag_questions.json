@@ -1,0 +1,228 @@
+[
+  {
+    "id": "q01",
+    "question": "When should a reviewer approve a pull request that is not completely perfect?",
+    "answerable": true,
+    "gold": [
+      {
+        "path": "eng-practices/review/reviewer/standard.md",
+        "heading": "The Standard of Code Review"
+      }
+    ],
+    "must_include": [
+      "code health",
+      "improve"
+    ],
+    "key_points": [
+      "Approve once the change definitely improves the overall code health of the system, even if it is not perfect.",
+      "There is no perfect code, only better code: balance progress against the importance of the requested changes, and do not ask for every tiny detail.",
+      "Limit: do not approve a change that makes the code health worse (only an emergency can justify that)."
+    ]
+  },
+  {
+    "id": "q02",
+    "question": "How quickly am I expected to respond after someone sends me a code review?",
+    "answerable": true,
+    "gold": [
+      {
+        "path": "eng-practices/review/reviewer/speed.md",
+        "heading": "Speed of Code Reviews > How Fast Should Code Reviews Be?"
+      }
+    ],
+    "must_include": [
+      "business day",
+      "focused"
+    ],
+    "key_points": [
+      "Shortly after the request comes in, if you are not in the middle of a focused task.",
+      "One business day is the maximum time to respond."
+    ]
+  },
+  {
+    "id": "q03",
+    "question": "How should I phrase critical feedback in a code review so it stays constructive and does not feel personal?",
+    "answerable": true,
+    "gold": [
+      {
+        "path": "eng-practices/review/reviewer/comments.md",
+        "heading": "How to write code review comments > Courtesy"
+      }
+    ],
+    "must_include": [
+      "courteous",
+      "about the code"
+    ],
+    "key_points": [
+      "Be courteous and respectful: comment on the code, never on the developer.",
+      "Useful extra: explain why, for example the effect on the system."
+    ]
+  },
+  {
+    "id": "q04",
+    "question": "What signs should I watch for when checking whether a change is harder to understand than necessary?",
+    "answerable": true,
+    "gold": [
+      {
+        "path": "eng-practices/review/reviewer/looking-for.md",
+        "heading": "What to look for in a code review > Complexity"
+      }
+    ],
+    "must_include": [
+      "over-engineering",
+      "generic"
+    ],
+    "key_points": [
+      "Lines, functions or classes cannot be understood quickly by code readers.",
+      "Developers are likely to introduce bugs when they call or change the code.",
+      "Over-engineering: the code is more generic than needed, or adds functions that nobody needs now."
+    ]
+  },
+  {
+    "id": "q05",
+    "question": "Why is it better to break a big feature into several smaller pull requests?",
+    "answerable": true,
+    "gold": [
+      {
+        "path": "eng-practices/review/developer/small-cls.md",
+        "heading": "Small CLs > Why Write Small CLs?"
+      }
+    ],
+    "must_include": [
+      "more quickly",
+      "more thoroughly",
+      "merge"
+    ],
+    "key_points": [
+      "Reviewed more quickly and more thoroughly, and less likely to introduce bugs.",
+      "Less wasted work if rejected, easier to merge, easier to design well, less blocking, simpler to roll back.",
+      "An answer needs several of these reasons, not all of them."
+    ]
+  },
+  {
+    "id": "q06",
+    "question": "What should the very first line of a commit or changelist description look like?",
+    "answerable": true,
+    "gold": [
+      {
+        "path": "eng-practices/review/developer/cl-descriptions.md",
+        "heading": "Writing good CL descriptions > First Line"
+      }
+    ],
+    "must_include": [
+      "short summary",
+      "complete sentence",
+      "imperative"
+    ],
+    "key_points": [
+      "A short summary of what is being done, that can stand alone.",
+      "A complete sentence written as an order (imperative), followed by an empty line."
+    ]
+  },
+  {
+    "id": "q07",
+    "question": "If a reviewer says they do not understand a piece of my code, should I just explain it in a review reply?",
+    "answerable": true,
+    "gold": [
+      {
+        "path": "eng-practices/review/developer/handling-comments.md",
+        "heading": "How to handle reviewer comments > Fix the Code"
+      }
+    ],
+    "must_include": [
+      "clarify",
+      "code comment"
+    ],
+    "key_points": [
+      "No: first make the code itself clearer.",
+      "If that is not possible, add a code comment that explains why the code is there.",
+      "An explanation only in the review tool is the last choice, because it does not help future readers."
+    ]
+  },
+  {
+    "id": "q08",
+    "question": "What should I look for in source code to verify that state-changing endpoints are defended against CSRF?",
+    "answerable": true,
+    "gold": [
+      {
+        "path": "owasp-crg/pages/reviewing-code-for-cross-site-request-forgery-issues.md",
+        "heading": "Reviewing Code for Cross-Site Request Forgery Issues > How to Locate the Potentially Vulnerable Code"
+      },
+      {
+        "path": "owasp-crg/pages/reviewing-code-for-cross-site-request-forgery-issues.md",
+        "heading": "Reviewing Code for Cross-Site Request Forgery Issues > How to Locate the Potentially Vulnerable Code > Transaction Drive Thru > An eye for an eye, A request for a request"
+      },
+      {
+        "path": "owasp-crg/pages/reviewing-code-for-cross-site-request-forgery-issues.md",
+        "heading": "Reviewing Code for Cross-Site Request Forgery Issues > Vulnerable Patterns for CSRF"
+      },
+      {
+        "path": "owasp-crg/pages/reviewing-code-for-cross-site-request-forgery-issues.md",
+        "heading": "Reviewing Code for Cross-Site Request Forgery Issues > Good Patterns and procedures to prevent CSRF"
+      }
+    ],
+    "must_include": [
+      "unique identifier",
+      "session"
+    ],
+    "key_points": [
+      "A unique, random identifier is sent with every request or form, and the application checks it against the user's session.",
+      "A valid session ID or cookie alone is not enough.",
+      "Another control: ask the user to confirm the transaction, for example by entering the password again."
+    ]
+  },
+  {
+    "id": "q09",
+    "question": "What makes a secure code review different from a regular review, and what is it trying to verify?",
+    "answerable": true,
+    "gold": [
+      {
+        "path": "owasp-crg/current/chapter_002/methodology2.2.md",
+        "heading": "Methodology (cont.) > 2.2 What is Secure Code Review?"
+      },
+      {
+        "path": "owasp-crg/current/chapter_002/methodology2.3.md",
+        "heading": "Methodology (cont.) > 2.3 What is the diference between Code Review and Secure Code Review?"
+      }
+    ],
+    "must_include": [
+      "logical controls",
+      "work as intended",
+      "security considerations"
+    ],
+    "key_points": [
+      "Different: security considerations, such as company security standards, are at the front of the decisions; high-risk code is reviewed in more depth by reviewers with security skills and context.",
+      "It verifies that the proper security and logical controls are present, work as intended and are invoked in the right places."
+    ]
+  },
+  {
+    "id": "q10",
+    "question": "Why is catching security bugs during code review more effective than waiting until later in the development lifecycle?",
+    "answerable": true,
+    "gold": [
+      {
+        "path": "owasp-crg/current/chapter_002/methodology.md",
+        "heading": "Methodology"
+      }
+    ],
+    "must_include": [
+      "penetration testing",
+      "real risk"
+    ],
+    "key_points": [
+      "Bugs are found earlier: it is quicker than finding them in testing or production, where they must be investigated, re-coded, re-reviewed, re-released and re-tested.",
+      "Also accepted: a human reviewer sees the context and the real risk, and review together with penetration testing makes security checks more cost effective."
+    ]
+  },
+  {
+    "id": "q11",
+    "question": "How do I configure horizontal pod autoscaling with custom Prometheus metrics in Kubernetes?",
+    "answerable": false,
+    "gold": null
+  },
+  {
+    "id": "q12",
+    "question": "What is the difference between React Server Components and Next.js App Router client boundaries?",
+    "answerable": false,
+    "gold": null
+  }
+]

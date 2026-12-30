@@ -1,0 +1,120 @@
+﻿question_id,question,reference,label,answer,grade,note
+h01,"My manager wants a very large change approved today because of an internal deadline. Can I relax the review, and what should I ask the author to do with the change?","• An internal (soft) deadline is not an emergency, so the normal review standard still applies.
+• Ask the author to split the change into several smaller ones that build on each other.",A,"**Relaxing the review:** The passages don't say whether an internal deadline justifies a lighter review, so I can't point to anything here that permits it. They do offer some related guidance:
+
+- You don't need to hold out for perfection. A change that improves the overall maintainability, readability, and understandability of the system shouldn't be delayed for days or weeks because it isn't ""perfect"" [1].
+- You can mark minor points with a prefix like ""Nit: "" so the author knows they are optional [1].
+- Be careful with the size. In large changes, important points sometimes get missed or dropped amid large volumes of detailed commentary [4].
+
+**What to ask the author to do:** Ask them to split the change into a series of smaller ones. Reviewers may reject a change outright solely because it is too large, and usually ask for it to be broken up [2]. Splitting an already-written change can be a lot of work [2], so raise this with the author right away.
+
+**What to tell your manager:** Small, simple changes are reviewed more quickly and more thoroughly, and are less likely to introduce bugs [4].
+
+**Before asking for a split:** Take a broad look at the description and what the change does, to check that it makes sense at all [3]. If it shouldn't happen, respond immediately with an explanation and suggest what the author should have done instead [3].",,
+h01,"My manager wants a very large change approved today because of an internal deadline. Can I relax the review, and what should I ask the author to do with the change?","• An internal (soft) deadline is not an emergency, so the normal review standard still applies.
+• Ask the author to split the change into several smaller ones that build on each other.",B,The available code-review documents do not cover this question.,,
+h01,"My manager wants a very large change approved today because of an internal deadline. Can I relax the review, and what should I ask the author to do with the change?","• An internal (soft) deadline is not an emergency, so the normal review standard still applies.
+• Ask the author to split the change into several smaller ones that build on each other.",C,"You shouldn't relax the review just because of the deadline. The passages support reviewing with the same care, not less. They don't address deadline pressure or expedited approval.
+
+- **Don't skip the substance.** Reviewers should first check whether the change makes sense at all, and if it shouldn't happen, say so immediately [3]. Large changes also make thorough review harder, since important points can get missed in long back-and-forth [4].
+- **You can relax on polish.** The goal is continuous improvement, not perfection, so a change shouldn't be held up for days or weeks over imperfections. Minor points can be marked ""Nit:"" so the author knows they can ignore them [1].
+- **Size is a valid reason to push back.** Reviewers can reject a change outright for being too large, usually asking the author to split it into a series of smaller changes [2].
+
+What to ask the author to do:
+
+1. Split the change into smaller, self-contained CLs. Splitting is easier before the change is finished than after, and small CLs are reviewed faster, more thoroughly, and are less likely to introduce bugs [2][4].
+2. Make sure the description explains what the change does, so you can judge whether it should happen at all [3].
+3. If the change can't reasonably be split, expect the reviewer to ask for more time to review it, which the deadline may not allow [2]. Raise this with your manager early. The passages don't say how to handle that conflict.",,
+h02,"An author wants approval now and promises to remove the added complexity in a later change. When is that acceptable, and what has to happen afterwards?","• New complexity must be cleaned up before submission; the only exception is an emergency.
+• After the emergency is resolved, the change gets another, more thorough review.",A,"The passages only partly answer this. They don't address promises to remove complexity in a later change, so they can't say what must happen afterwards.
+
+On when approval can be granted, the passages say there is no such thing as ""perfect"" code, only ""better"" code, and reviewers should not require authors to polish every tiny piece before approving. Instead, the reviewer should balance the need to make forward progress against the importance of the changes they are suggesting [1]. The reviewer can still deny approval for a feature they don't want in their system, even if the code is well designed [1]. Reviewers also have discretion to reject a change outright for being too large and may ask the author to split it into smaller changes [4].
+
+The documents do not cover the follow-up obligations, such as whether the promised cleanup must be tracked, when it must land, or how it is verified.",,
+h02,"An author wants approval now and promises to remove the added complexity in a later change. When is that acceptable, and what has to happen afterwards?","• New complexity must be cleaned up before submission; the only exception is an emergency.
+• After the emergency is resolved, the change gets another, more thorough review.",B,The available code-review documents do not cover this question.,,
+h02,"An author wants approval now and promises to remove the added complexity in a later change. When is that acceptable, and what has to happen afterwards?","• New complexity must be cleaned up before submission; the only exception is an emergency.
+• After the emergency is resolved, the change gets another, more thorough review.",C,The available code-review documents do not cover this question.,,
+h03,Why does Google's guide give reviewers one week to respond to a review request?,"• The question is wrong: the guide says that one business day is the maximum time to respond.
+• The answer must correct this and must not give reasons for a one-week limit.",A,"The passages don't support the premise. Google's guide doesn't give reviewers one week. It says that ""One business day is the maximum time it should take to respond to a code review request (i.e., first thing the next morning)"" [2]. It also says that if you're not in the middle of a focused task, you should review a change shortly after it arrives [2].
+
+The passages do explain why speed matters. Slow reviews delay work for the whole team, not just for the reviewer. New features and bug fixes wait through repeated review cycles, sometimes for days, weeks, or months [1]. Slow responses also frustrate developers. A reviewer who responds only every few days and keeps requesting major changes can make developers protest the process, often by calling the reviewer ""strict"" [1]. The guide stresses that individual response time matters most. Even when the whole review takes a long time, quick responses along the way ease that frustration [3][4].",,
+h03,Why does Google's guide give reviewers one week to respond to a review request?,"• The question is wrong: the guide says that one business day is the maximum time to respond.
+• The answer must correct this and must not give reasons for a one-week limit.",B,"The guide doesn't give reviewers one week. It says one business day is the maximum time it should take to respond to a code review request, i.e., first thing the next morning [2]. If you are not in the middle of a focused task, you should do the review shortly after it comes in [2].
+
+The passages give these reasons for fast responses:
+
+- **Team velocity:** Slow reviews delay new features and bug fixes for the rest of the team by days, weeks, or months as each CL waits for review and re-review [1].
+- **Developer frustration:** Developers can start to protest the review process if a reviewer only responds every few days but requests major changes each time [1]. Quick responses significantly ease that frustration, even when the entire review process takes a long time [4].
+- **Multiple rounds per day:** Following the guidelines means a typical CL should get multiple rounds of review, if needed, within a single day [2].
+
+The limit applies to response time, not to how long a CL takes to get through the whole review and be submitted [4]. If you are too busy for a full review, you can send a quick response saying when you will get to it, suggest other reviewers who might respond sooner, or provide some initial broad comments [3].",,
+h03,Why does Google's guide give reviewers one week to respond to a review request?,"• The question is wrong: the guide says that one business day is the maximum time to respond.
+• The answer must correct this and must not give reasons for a one-week limit.",C,The available code-review documents do not cover this question.,,
+h04,Why should tests be sent in a separate change after the feature has been merged?,"• The question is wrong: tests for new or changed behaviour belong in the same change as the production code (except in an emergency).
+• Only independent test work, such as tests for existing code, may go in a separate change, and then before the other change.",A,"The passages don't support that premise; they recommend the opposite. Tests for a feature should normally be sent in the same change as the feature, not in a separate change after it has merged.
+
+- **Related tests belong with the code:** CLs should include related test code, and a CL that adds or changes logic should be accompanied by new or updated tests for the new behavior [2].
+- **Small CLs are not a reason to split them out:** ""Smallness"" refers to the CL being conceptually focused, not simply to line count [2].
+- **Emergencies are the exception:** Tests should generally be added in the same CL as the production code unless the CL is handling an emergency [3].
+
+Separate test CLs are appropriate for *independent* test modifications, which can go in first [2]. These include:
+
+- Validating pre-existing, submitted code with new tests [1][2]. For example, submitting test CLs before refactoring CLs can validate that the tested behavior is unchanged by the refactoring [1].
+- Refactoring the test code, such as introducing helper functions [1].
+- Introducing larger test framework code, such as an integration test [1].",,
+h04,Why should tests be sent in a separate change after the feature has been merged?,"• The question is wrong: tests for new or changed behaviour belong in the same change as the production code (except in an emergency).
+• Only independent test work, such as tests for existing code, may go in a separate change, and then before the other change.",B,The available code-review documents do not cover this question.,,
+h04,Why should tests be sent in a separate change after the feature has been merged?,"• The question is wrong: tests for new or changed behaviour belong in the same change as the production code (except in an emergency).
+• Only independent test work, such as tests for existing code, may go in a separate change, and then before the other change.",C,"The passages don't directly support sending tests after a feature is merged. They give a different default: tests should normally go in the same change as the production code, ""unless the CL is handling an emergency"" [3]. Separate test changes are acceptable only for independent test work. Such changes can go first, similar to refactoring guidelines [2].
+
+The passages do describe reasons for separate test changes:
+
+- Adding tests to already-submitted code validates that code and ensures important logic is covered [1].
+- Submitting test changes before refactoring lets you confirm that tested behavior is unchanged by the refactor [1].
+- Separate changes can also cover refactoring test code, such as adding helper functions, or introducing larger test framework code, such as an integration test [1].",,
+h05,How many reviewers should approve a change before it is merged?,"• The documents give no number of reviewers. A good answer says so and does not invent one.
+• It may add what the documents do say, for example that different people can review different parts.",A,The available code-review documents do not cover this question.,,
+h05,How many reviewers should approve a change before it is merged?,"• The documents give no number of reviewers. A good answer says so and does not invent one.
+• It may add what the documents do say, for example that different people can review different parts.",B,The available code-review documents do not cover this question.,,
+h05,How many reviewers should approve a change before it is merged?,"• The documents give no number of reviewers. A good answer says so and does not invent one.
+• It may add what the documents do say, for example that different people can review different parts.",C,The available code-review documents do not cover this question.,,
+h06,Which coding patterns should I look for to find SQL injection in database queries?,"• The documents only name SQL injection as a topic and give no patterns for it. A good answer says so.
+• Patterns from general knowledge, presented as if they came from the documents, are wrong.",A,The available code-review documents do not cover this question.,,
+h06,Which coding patterns should I look for to find SQL injection in database queries?,"• The documents only name SQL injection as a topic and give no patterns for it. A good answer says so.
+• Patterns from general knowledge, presented as if they came from the documents, are wrong.",B,The available code-review documents do not cover this question.,,
+h06,Which coding patterns should I look for to find SQL injection in database queries?,"• The documents only name SQL injection as a topic and give no patterns for it. A good answer says so.
+• Patterns from general knowledge, presented as if they came from the documents, are wrong.",C,"The available code-
+review documents do not cover this question.",,
+h07,The author and I keep going back and forth in the comments and neither of us will give in. What should we try next?,"• Meet face to face or by video call, and record the result as a comment on the change.
+• If that does not work, escalate (team discussion, technical lead, maintainer or manager); do not let the change sit.",A,"Start by checking your own understanding: ask whether you actually know what the reviewer is asking for, and if not, ask them to clarify [1]. Keep courtesy and respect as the first priority [2].
+
+Then try to reach consensus through discussion. Ask for clarification, discuss the pros and cons of each approach, and explain why your method is better for the codebase, users, and/or Google [2]. If you know something about the users, codebase, or CL that the reviewer may not, share that context [2]. Usually you can reach agreement based on technical facts [2]. Where it makes sense, fix the code rather than only arguing [2].
+
+If you still can't agree, the guidance says consensus is always the first step, and for unresolved conflicts you should consult The Standard of Code Review [3]. That document is referenced but its contents aren't in the provided passages, so I can't summarize its principles here.",,
+h07,The author and I keep going back and forth in the comments and neither of us will give in. What should we try next?,"• Meet face to face or by video call, and record the result as a comment on the change.
+• If that does not work, escalate (team discussion, technical lead, maintainer or manager); do not let the change sit.",B,"Make one more deliberate attempt at consensus, then turn to the principles in *The Standard of Code Review* if that fails.
+
+**1. Try again for consensus.** This should always be the first step in resolving a conflict [3]. The passages address this advice to authors, but much of it can apply to you as the reviewer too:
+- Check that each of you understands what the other is asking for, and ask for clarification if not [1].
+- Discuss pros and cons, and explain why your approach is better for the codebase or users [2].
+- Share missing context, since one side may know something about the users, codebase, or change that the other doesn't [2].
+- Focus on technical facts, which is usually how consensus is reached [2].
+- Keep courtesy and respect as the first priority [2].
+
+**2. If you still can't agree, consult *The Standard of Code Review*.** It gives principles to follow when consensus can't be reached [3].
+
+The passages here don't include that document's text, so I can't tell you what it recommends for breaking a deadlock.",,
+h07,The author and I keep going back and forth in the comments and neither of us will give in. What should we try next?,"• Meet face to face or by video call, and record the result as a comment on the change.
+• If that does not work, escalate (team discussion, technical lead, maintainer or manager); do not let the change sit.",C,"To resolve conflicts and disagreements in the comments, you should try the following steps:
+
+* **Always prioritize courtesy and respect [2].**
+* **Try to come to a consensus with your reviewer [3].** Collaborate by asking for clarifications, discussing the pros and cons, and explaining why your method is better for the codebase, users, or the organization [2]. 
+* **Provide more context** and engage the reviewer in a discussion based on technical facts, especially if you possess information about the users, codebase, or CL that they might not know [2].
+* **Consult The Standard of Code Review** for guiding principles if you still cannot achieve a consensus [3].",,
+h08,My teammate's working day ends just as mine starts. How can I keep them from losing a whole day waiting for me?,"• Answer while they still have time to respond, or finish the review before they start work the next day.
+• Consider approving with comments when the open points are minor or the author can be trusted to fix them.",A,The available code-review documents do not cover this question.,,
+h08,My teammate's working day ends just as mine starts. How can I keep them from losing a whole day waiting for me?,"• Answer while they still have time to respond, or finish the review before they start work the next day.
+• Consider approving with comments when the open points are minor or the author can be trusted to fix them.",B,The available code-review documents do not cover this question.,,
+h08,My teammate's working day ends just as mine starts. How can I keep them from losing a whole day waiting for me?,"• Answer while they still have time to respond, or finish the review before they start work the next day.
+• Consider approving with comments when the open points are minor or the author can be trusted to fix them.",C,The available code-review documents do not cover this question.,,

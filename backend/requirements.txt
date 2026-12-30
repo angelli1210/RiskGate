@@ -1,4 +1,8 @@
-# Backend image. When the model is served, add scikit-learn==1.9.1 and joblib==1.6.0 (same as ../requirements.txt).
 fastapi==0.121.3
 uvicorn==0.38.0
 pymongo==4.15.4
+scikit-learn==1.9.1
+joblib==1.6.0
+pandas==3.1.1
+requests==2.34.2
+httpx==0.28.1

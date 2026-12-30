@@ -1,17 +1,33 @@
-import os
+"""RiskGate FastAPI entrypoint."""
+
+from contextlib import asynccontextmanager
 
 from fastapi import FastAPI
-from pymongo import MongoClient
 
-app = FastAPI(title="RiskGate API")
-mongo = MongoClient(os.environ.get("MONGODB_URI", "mongodb://localhost:27017"), serverSelectionTimeoutMS=2000)
+import agent_api
+import ask_api
+import db
+import predict_api
+import predictor
+
+
+@asynccontextmanager
+async def lifespan(_app: FastAPI):
+    predictor.load_bundle()  # Fail fast on missing model or sklearn mismatch.
+    yield
+
+
+app = FastAPI(title="RiskGate API", lifespan=lifespan)
+app.include_router(predict_api.router)
+app.include_router(ask_api.router)
+app.include_router(agent_api.router)
 
 
 @app.get("/health")
 def health():
     try:
-        mongo.admin.command("ping")
-        db = "ok"
-    except Exception as e:  # report, don't crash: health must answer even when Mongo is down
-        db = f"error: {type(e).__name__}"
-    return {"status": "ok", "mongo": db}
+        predictor.load_bundle()
+        model_status = "ok"
+    except Exception as exc:  # report, don't crash: health must answer
+        model_status = f"error: {type(exc).__name__}"
+    return {"status": "ok", "mongo": db.ping(), "model": model_status}

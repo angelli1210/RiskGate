@@ -1,0 +1,659 @@
+{
+  "min_score": 0.35,
+  "retrieval": {
+    "small": {
+      "config": "small",
+      "k": 4,
+      "hit_at_1": 0.7,
+      "hit_at_4": 0.9,
+      "mrr": 0.7833,
+      "answerable_top1_scores": {
+        "min": 0.4213,
+        "mean": 0.6059,
+        "max": 0.7924,
+        "values": [
+          0.5164,
+          0.7398,
+          0.6098,
+          0.4213,
+          0.4276,
+          0.5636,
+          0.7924,
+          0.5684,
+          0.7659,
+          0.654
+        ]
+      },
+      "unanswerable_top1_scores": {
+        "min": 0.1972,
+        "mean": 0.2136,
+        "max": 0.23,
+        "values": [
+          0.1972,
+          0.23
+        ]
+      },
+      "suggested_min_score": 0.3256,
+      "per_question": [
+        {
+          "id": "q01",
+          "answerable": true,
+          "rank": 3,
+          "top1_score": 0.5164,
+          "top1_path": "eng-practices/review/reviewer/pushback.md",
+          "top1_heading": "Handling pushback in code reviews > Who is right?"
+        },
+        {
+          "id": "q02",
+          "answerable": true,
+          "rank": 1,
+          "top1_score": 0.7398,
+          "top1_path": "eng-practices/review/reviewer/speed.md",
+          "top1_heading": "Speed of Code Reviews > How Fast Should Code Reviews Be?"
+        },
+        {
+          "id": "q03",
+          "answerable": true,
+          "rank": 1,
+          "top1_score": 0.6098,
+          "top1_path": "eng-practices/review/reviewer/comments.md",
+          "top1_heading": "How to write code review comments > Courtesy"
+        },
+        {
+          "id": "q04",
+          "answerable": true,
+          "rank": null,
+          "top1_score": 0.4213,
+          "top1_path": "eng-practices/review/reviewer/looking-for.md",
+          "top1_heading": "What to look for in a code review > Every Line"
+        },
+        {
+          "id": "q05",
+          "answerable": true,
+          "rank": 2,
+          "top1_score": 0.4276,
+          "top1_path": "eng-practices/review/developer/small-cls.md",
+          "top1_heading": "Small CLs > When are Large CLs Okay?"
+        },
+        {
+          "id": "q06",
+          "answerable": true,
+          "rank": 1,
+          "top1_score": 0.5636,
+          "top1_path": "eng-practices/review/developer/cl-descriptions.md",
+          "top1_heading": "Writing good CL descriptions > First Line"
+        },
+        {
+          "id": "q07",
+          "answerable": true,
+          "rank": 1,
+          "top1_score": 0.7924,
+          "top1_path": "eng-practices/review/developer/handling-comments.md",
+          "top1_heading": "How to handle reviewer comments > Fix the Code"
+        },
+        {
+          "id": "q08",
+          "answerable": true,
+          "rank": 1,
+          "top1_score": 0.5684,
+          "top1_path": "owasp-crg/pages/reviewing-code-for-cross-site-request-forgery-issues.md",
+          "top1_heading": "Reviewing Code for Cross-Site Request Forgery Issues > How to Locate the Potentially Vulnerable Code"
+        },
+        {
+          "id": "q09",
+          "answerable": true,
+          "rank": 1,
+          "top1_score": 0.7659,
+          "top1_path": "owasp-crg/current/chapter_002/methodology2.2.md",
+          "top1_heading": "Methodology (cont.) > 2.2 What is Secure Code Review?"
+        },
+        {
+          "id": "q10",
+          "answerable": true,
+          "rank": 1,
+          "top1_score": 0.654,
+          "top1_path": "owasp-crg/current/chapter_002/methodology.md",
+          "top1_heading": "Methodology"
+        },
+        {
+          "id": "q11",
+          "answerable": false,
+          "rank": null,
+          "top1_score": 0.1972,
+          "top1_path": "eng-practices/review/developer/small-cls.md",
+          "top1_heading": "Small CLs > Splitting CLs > Splitting Horizontally & Vertically"
+        },
+        {
+          "id": "q12",
+          "answerable": false,
+          "rank": null,
+          "top1_score": 0.23,
+          "top1_path": "eng-practices/review/developer/small-cls.md",
+          "top1_heading": "Small CLs > Splitting CLs > Splitting Horizontally"
+        }
+      ]
+    },
+    "large": {
+      "config": "large",
+      "k": 4,
+      "hit_at_1": 0.3,
+      "hit_at_4": 0.9,
+      "mrr": 0.575,
+      "answerable_top1_scores": {
+        "min": 0.4276,
+        "mean": 0.5916,
+        "max": 0.7924,
+        "values": [
+          0.5154,
+          0.7398,
+          0.5833,
+          0.4572,
+          0.4276,
+          0.5128,
+          0.7924,
+          0.5282,
+          0.6889,
+          0.6705
+        ]
+      },
+      "unanswerable_top1_scores": {
+        "min": 0.1972,
+        "mean": 0.2136,
+        "max": 0.23,
+        "values": [
+          0.1972,
+          0.23
+        ]
+      },
+      "suggested_min_score": 0.3288,
+      "per_question": [
+        {
+          "id": "q01",
+          "answerable": true,
+          "rank": 2,
+          "top1_score": 0.5154,
+          "top1_path": "eng-practices/review/reviewer/pushback.md",
+          "top1_heading": "Handling pushback in code reviews > Who is right?"
+        },
+        {
+          "id": "q02",
+          "answerable": true,
+          "rank": 1,
+          "top1_score": 0.7398,
+          "top1_path": "eng-practices/review/reviewer/speed.md",
+          "top1_heading": "Speed of Code Reviews > How Fast Should Code Reviews Be?"
+        },
+        {
+          "id": "q03",
+          "answerable": true,
+          "rank": 2,
+          "top1_score": 0.5833,
+          "top1_path": "eng-practices/review/developer/handling-comments.md",
+          "top1_heading": "How to handle reviewer comments > Don't Take it Personally"
+        },
+        {
+          "id": "q04",
+          "answerable": true,
+          "rank": null,
+          "top1_score": 0.4572,
+          "top1_path": "eng-practices/review/reviewer/looking-for.md",
+          "top1_heading": "What to look for in a code review > Functionality"
+        },
+        {
+          "id": "q05",
+          "answerable": true,
+          "rank": 2,
+          "top1_score": 0.4276,
+          "top1_path": "eng-practices/review/developer/small-cls.md",
+          "top1_heading": "Small CLs > When are Large CLs Okay?"
+        },
+        {
+          "id": "q06",
+          "answerable": true,
+          "rank": 2,
+          "top1_score": 0.5128,
+          "top1_path": "eng-practices/review/developer/cl-descriptions.md",
+          "top1_heading": "Writing good CL descriptions > Body is Informative"
+        },
+        {
+          "id": "q07",
+          "answerable": true,
+          "rank": 1,
+          "top1_score": 0.7924,
+          "top1_path": "eng-practices/review/developer/handling-comments.md",
+          "top1_heading": "How to handle reviewer comments > Fix the Code"
+        },
+        {
+          "id": "q08",
+          "answerable": true,
+          "rank": 2,
+          "top1_score": 0.5282,
+          "top1_path": "owasp-crg/pages/reviewing-code-for-cross-site-request-forgery-issues.md",
+          "top1_heading": "Reviewing Code for Cross-Site Request Forgery Issues > Related Security Activities > How to Test for CSRF Vulnerabilities"
+        },
+        {
+          "id": "q09",
+          "answerable": true,
+          "rank": 1,
+          "top1_score": 0.6889,
+          "top1_path": "owasp-crg/current/chapter_002/methodology2.2.md",
+          "top1_heading": "Methodology (cont.) > 2.2 What is Secure Code Review?"
+        },
+        {
+          "id": "q10",
+          "answerable": true,
+          "rank": 4,
+          "top1_score": 0.6705,
+          "top1_path": "owasp-crg/current/chapter_002/methodology2.4.md",
+          "top1_heading": "Methodology (cont.) > 2.4 Determining the Scale of a Secure Source Code Review"
+        },
+        {
+          "id": "q11",
+          "answerable": false,
+          "rank": null,
+          "top1_score": 0.1972,
+          "top1_path": "eng-practices/review/developer/small-cls.md",
+          "top1_heading": "Small CLs > Splitting CLs > Splitting Horizontally & Vertically"
+        },
+        {
+          "id": "q12",
+          "answerable": false,
+          "rank": null,
+          "top1_score": 0.23,
+          "top1_path": "eng-practices/review/developer/small-cls.md",
+          "top1_heading": "Small CLs > Splitting CLs > Splitting Horizontally"
+        }
+      ]
+    }
+  },
+  "answers": {
+    "config": "small",
+    "citation_validity_rate": 1.0,
+    "gold_section_cited_rate": 0.8,
+    "must_include_phrase_share": 0.6087,
+    "unanswerable_refusal_rate": 1.0,
+    "answers": [
+      {
+        "id": "q01",
+        "question": "When should a reviewer approve a pull request that is not completely perfect?",
+        "answerable": true,
+        "mode": "answered",
+        "grounded": true,
+        "top1_score": 0.5164,
+        "citations_valid": true,
+        "answer": "A reviewer should approve a pull request that is not completely perfect by balancing the need to make forward progress against the importance of the suggested changes, as there is no such thing as \"perfect\" code [3]. Reviewers should avoid requiring the author to polish every tiny piece of a change list (CL) before granting approval [3].",
+        "citations": [
+          {
+            "index": 3,
+            "id": "small:eng-practices/review/reviewer/standard.md:0003",
+            "source": "eng-practices",
+            "title": "The Standard of Code Review",
+            "heading": "The Standard of Code Review",
+            "path": "eng-practices/review/reviewer/standard.md",
+            "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/reviewer/standard.md",
+            "license": "CC-BY 3.0",
+            "score": 0.4994
+          }
+        ],
+        "gold_cited": true,
+        "must_include_found": [],
+        "must_include_share": 0.0
+      },
+      {
+        "id": "q02",
+        "question": "How quickly am I expected to respond after someone sends me a code review?",
+        "answerable": true,
+        "mode": "answered",
+        "grounded": true,
+        "top1_score": 0.7398,
+        "citations_valid": true,
+        "answer": "You should respond shortly after a code review comes in, provided you are not in the middle of a focused task [1]. One business day is the maximum time it should take to respond (such as first thing the next morning) [1].",
+        "citations": [
+          {
+            "index": 1,
+            "id": "small:eng-practices/review/reviewer/speed.md:0003",
+            "source": "eng-practices",
+            "title": "Speed of Code Reviews",
+            "heading": "Speed of Code Reviews > How Fast Should Code Reviews Be?",
+            "path": "eng-practices/review/reviewer/speed.md",
+            "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/reviewer/speed.md",
+            "license": "CC-BY 3.0",
+            "score": 0.7398
+          }
+        ],
+        "gold_cited": true,
+        "must_include_found": [
+          "business day",
+          "focused"
+        ],
+        "must_include_share": 1.0
+      },
+      {
+        "id": "q03",
+        "question": "How should I phrase critical feedback in a code review so it stays constructive and does not feel personal?",
+        "answerable": true,
+        "mode": "answered",
+        "grounded": true,
+        "top1_score": 0.6098,
+        "citations_valid": true,
+        "answer": "To keep critical feedback constructive and ensure it does not feel personal, you should always make your comments about the *code* rather than about the *developer* [1]. For example, avoid phrasing questions in a way that targets the person directly (such as asking why *you* used threads), as focusing strictly on the code helps maintain courtesy and respect [1].",
+        "citations": [
+          {
+            "index": 1,
+            "id": "small:eng-practices/review/reviewer/comments.md:0001",
+            "source": "eng-practices",
+            "title": "How to write code review comments",
+            "heading": "How to write code review comments > Courtesy",
+            "path": "eng-practices/review/reviewer/comments.md",
+            "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/reviewer/comments.md",
+            "license": "CC-BY 3.0",
+            "score": 0.6098
+          }
+        ],
+        "gold_cited": true,
+        "must_include_found": [],
+        "must_include_share": 0.0
+      },
+      {
+        "id": "q04",
+        "question": "What signs should I watch for when checking whether a change is harder to understand than necessary?",
+        "answerable": true,
+        "mode": "answered",
+        "grounded": true,
+        "top1_score": 0.4213,
+        "citations_valid": true,
+        "answer": "When checking whether a change is harder to understand than necessary, you should watch for the following signs:\n\n* **Difficulty in reading the code:** If you find it too hard to read and understand what all the code is doing, and it is slowing down your review, it is a sign that the change may be harder to understand than necessary [1]. \n* **Impacting future readability:** If you struggle to understand the code, it is very likely that other developers will as well [1].",
+        "citations": [
+          {
+            "index": 1,
+            "id": "small:eng-practices/review/reviewer/looking-for.md:0019",
+            "source": "eng-practices",
+            "title": "What to look for in a code review",
+            "heading": "What to look for in a code review > Every Line",
+            "path": "eng-practices/review/reviewer/looking-for.md",
+            "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/reviewer/looking-for.md",
+            "license": "CC-BY 3.0",
+            "score": 0.4213
+          }
+        ],
+        "gold_cited": false,
+        "must_include_found": [],
+        "must_include_share": 0.0
+      },
+      {
+        "id": "q05",
+        "question": "Why is it better to break a big feature into several smaller pull requests?",
+        "answerable": true,
+        "mode": "answered",
+        "grounded": true,
+        "top1_score": 0.4276,
+        "citations_valid": true,
+        "answer": "Based on the provided documents, breaking a big feature into several smaller pull requests (CLs) provides the following benefits:\n\n* **Reviewed more quickly:** Reviewers can easily find a few minutes multiple times to review small changes rather than needing to set aside a large block of time [3].\n* **Reviewed more thoroughly:** Large changes can frustrate reviewers and authors with heavy commentary, causing important points to be missed, whereas small changes avoid this [3].\n* **Less likely to introduce bugs:** Making fewer changes makes it easier for both the author and the reviewer to reason about the impact and spot introduced bugs [3].\n* **Less wasted work if rejected:** If a huge change is rejected because the overall direction is wrong, a lot of work is wasted [2].\n* **Easier to merge:** Large changes take a long time to work on, leading to frequent merge conflicts and the need to merge often [2].\n* **Easier to design well:** It is much easier to polish the design and code health of a small change than to refine all details of a large one [2].\n* **Less blocking on reviews:** Sending self-contained portions allows you to keep coding while waiting for reviews [4].\n* **Simpler to roll back:** Large changes are more likely to touch files updated between submission and rollback, complicating the rollback process, whereas smaller changes are simpler [4].",
+        "citations": [
+          {
+            "index": 3,
+            "id": "small:eng-practices/review/developer/small-cls.md:0000",
+            "source": "eng-practices",
+            "title": "Small CLs",
+            "heading": "Small CLs > Why Write Small CLs?",
+            "path": "eng-practices/review/developer/small-cls.md",
+            "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+            "license": "CC-BY 3.0",
+            "score": 0.3952
+          },
+          {
+            "index": 2,
+            "id": "small:eng-practices/review/developer/small-cls.md:0001",
+            "source": "eng-practices",
+            "title": "Small CLs",
+            "heading": "Small CLs > Why Write Small CLs?",
+            "path": "eng-practices/review/developer/small-cls.md",
+            "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+            "license": "CC-BY 3.0",
+            "score": 0.3959
+          },
+          {
+            "index": 4,
+            "id": "small:eng-practices/review/developer/small-cls.md:0002",
+            "source": "eng-practices",
+            "title": "Small CLs",
+            "heading": "Small CLs > Why Write Small CLs?",
+            "path": "eng-practices/review/developer/small-cls.md",
+            "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md",
+            "license": "CC-BY 3.0",
+            "score": 0.382
+          }
+        ],
+        "gold_cited": true,
+        "must_include_found": [
+          "more quickly",
+          "more thoroughly",
+          "merge"
+        ],
+        "must_include_share": 1.0
+      },
+      {
+        "id": "q06",
+        "question": "What should the very first line of a commit or changelist description look like?",
+        "answerable": true,
+        "mode": "answered",
+        "grounded": true,
+        "top1_score": 0.5636,
+        "citations_valid": true,
+        "answer": "The very first line of a commit or changelist (CL) description should have the following characteristics:\n\n* It should be a short summary of specifically what is being done by the CL [1][4].\n* It must be followed by a blank line [1].\n* It should stand alone so that future code searchers can skim through code history much faster without needing to read the entire CL or its whole description [1][4].\n* By tradition, it should be a complete sentence written as an imperative sentence (as though it were an order, such as saying \"Delete the FizzBuzz RPC...\" instead of \"Deleting the FizzBuzz RPC...\") [1][4].",
+        "citations": [
+          {
+            "index": 1,
+            "id": "small:eng-practices/review/developer/cl-descriptions.md:0003",
+            "source": "eng-practices",
+            "title": "Writing good CL descriptions",
+            "heading": "Writing good CL descriptions > First Line",
+            "path": "eng-practices/review/developer/cl-descriptions.md",
+            "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/cl-descriptions.md",
+            "license": "CC-BY 3.0",
+            "score": 0.5636
+          },
+          {
+            "index": 4,
+            "id": "small:eng-practices/review/developer/cl-descriptions.md:0004",
+            "source": "eng-practices",
+            "title": "Writing good CL descriptions",
+            "heading": "Writing good CL descriptions > First Line",
+            "path": "eng-practices/review/developer/cl-descriptions.md",
+            "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/cl-descriptions.md",
+            "license": "CC-BY 3.0",
+            "score": 0.4991
+          }
+        ],
+        "gold_cited": true,
+        "must_include_found": [
+          "short summary",
+          "complete sentence",
+          "imperative"
+        ],
+        "must_include_share": 1.0
+      },
+      {
+        "id": "q07",
+        "question": "If a reviewer says they do not understand a piece of my code, should I just explain it in a review reply?",
+        "answerable": true,
+        "mode": "answered",
+        "grounded": true,
+        "top1_score": 0.7924,
+        "citations_valid": true,
+        "answer": "No, your first response should not be to just explain it in a review reply [1]. \n\nInstead, your first response should be to clarify the code itself [1][2]. If the code cannot be clarified, you should add a code comment explaining why the code is there [1]. You should only provide an explanation in the code review tool as a last resort, such as if a comment seems pointless [1], or in limited circumstances like when a reviewer asks about something normal readers of the code would have already known [2]. \n\nExplaining it only in the code review tool is discouraged because it does not help future readers of the code [1][2].",
+        "citations": [
+          {
+            "index": 1,
+            "id": "small:eng-practices/review/developer/handling-comments.md:0004",
+            "source": "eng-practices",
+            "title": "How to handle reviewer comments",
+            "heading": "How to handle reviewer comments > Fix the Code",
+            "path": "eng-practices/review/developer/handling-comments.md",
+            "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/handling-comments.md",
+            "license": "CC-BY 3.0",
+            "score": 0.7924
+          },
+          {
+            "index": 2,
+            "id": "small:eng-practices/review/reviewer/comments.md:0009",
+            "source": "eng-practices",
+            "title": "How to write code review comments",
+            "heading": "How to write code review comments > Accepting Explanations",
+            "path": "eng-practices/review/reviewer/comments.md",
+            "url": "https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/reviewer/comments.md",
+            "license": "CC-BY 3.0",
+            "score": 0.6898
+          }
+        ],
+        "gold_cited": true,
+        "must_include_found": [
+          "clarify",
+          "code comment"
+        ],
+        "must_include_share": 1.0
+      },
+      {
+        "id": "q08",
+        "question": "What should I look for in source code to verify that state-changing endpoints are defended against CSRF?",
+        "answerable": true,
+        "mode": "answered",
+        "grounded": true,
+        "top1_score": 0.5684,
+        "citations_valid": true,
+        "answer": "To verify that state-changing or transaction endpoints are defended against CSRF, you should look for the following in the source code and page rendering:\n\n* **Compensating controls and confirmation requests:** Check whether the application includes compensating controls or prompts the user for confirmation (such as requiring them to re-enter their password) before committing a transaction when an HTTP request is received [1][4].\n* **Unique identifiers in rendered links:** Check the page rendering to see if any unique identifiers are appended to the links rendered by the application in the user's browser [1].",
+        "citations": [
+          {
+            "index": 1,
+            "id": "small:owasp-crg/pages/reviewing-code-for-cross-site-request-forgery-issues.md:0007",
+            "source": "owasp-crg",
+            "title": "Reviewing Code for Cross-Site Request Forgery Issues",
+            "heading": "Reviewing Code for Cross-Site Request Forgery Issues > How to Locate the Potentially Vulnerable Code",
+            "path": "owasp-crg/pages/reviewing-code-for-cross-site-request-forgery-issues.md",
+            "url": "https://github.com/OWASP/www-project-code-review-guide/blob/a3130f6bc1443bbd7d1c47f533d0ab318f3b0638/pages/reviewing-code-for-cross-site-request-forgery-issues.md",
+            "license": "CC-BY-SA 4.0",
+            "score": 0.5684
+          },
+          {
+            "index": 4,
+            "id": "small:owasp-crg/pages/reviewing-code-for-cross-site-request-forgery-issues.md:0010",
+            "source": "owasp-crg",
+            "title": "Reviewing Code for Cross-Site Request Forgery Issues",
+            "heading": "Reviewing Code for Cross-Site Request Forgery Issues > How to Locate the Potentially Vulnerable Code > Transaction Drive Thru > An eye for an eye, A request for a request",
+            "path": "owasp-crg/pages/reviewing-code-for-cross-site-request-forgery-issues.md",
+            "url": "https://github.com/OWASP/www-project-code-review-guide/blob/a3130f6bc1443bbd7d1c47f533d0ab318f3b0638/pages/reviewing-code-for-cross-site-request-forgery-issues.md",
+            "license": "CC-BY-SA 4.0",
+            "score": 0.5088
+          }
+        ],
+        "gold_cited": true,
+        "must_include_found": [
+          "unique identifier"
+        ],
+        "must_include_share": 0.5
+      },
+      {
+        "id": "q09",
+        "question": "What makes a secure code review different from a regular review, and what is it trying to verify?",
+        "answerable": true,
+        "mode": "answered",
+        "grounded": true,
+        "top1_score": 0.7659,
+        "citations_valid": true,
+        "answer": "A secure code review differs from a regular code review because its review process structure places security considerations\u2014such as company security standards\u2014at the forefront of decision-making [2][3]. It also ensures that high-risk code is reviewed in greater depth, that reviewers have the correct security context, and that reviewers possess the necessary skills and secure coding knowledge to effectively evaluate the code [3].\n\nA secure code review is trying to verify:\n* That proper security and logical controls are present, work as intended, and have been invoked in the right places [4].\n* That the application has been developed to be \"self-defending\" in its given environment [4].\n* That application developers are following secure development techniques [4].",
+        "citations": [
+          {
+            "index": 2,
+            "id": "small:owasp-crg/current/chapter_002/methodology2.3.md:0001",
+            "source": "owasp-crg",
+            "title": "Methodology (cont.)",
+            "heading": "Methodology (cont.) > 2.3 What is the diference between Code Review and Secure Code Review?",
+            "path": "owasp-crg/current/chapter_002/methodology2.3.md",
+            "url": "https://github.com/OWASP/www-project-code-review-guide/blob/a3130f6bc1443bbd7d1c47f533d0ab318f3b0638/current/chapter_002/methodology2.3.md",
+            "license": "CC-BY-SA 4.0",
+            "score": 0.7645
+          },
+          {
+            "index": 3,
+            "id": "small:owasp-crg/current/chapter_002/methodology2.3.md:0002",
+            "source": "owasp-crg",
+            "title": "Methodology (cont.)",
+            "heading": "Methodology (cont.) > 2.3 What is the diference between Code Review and Secure Code Review?",
+            "path": "owasp-crg/current/chapter_002/methodology2.3.md",
+            "url": "https://github.com/OWASP/www-project-code-review-guide/blob/a3130f6bc1443bbd7d1c47f533d0ab318f3b0638/current/chapter_002/methodology2.3.md",
+            "license": "CC-BY-SA 4.0",
+            "score": 0.7569
+          },
+          {
+            "index": 4,
+            "id": "small:owasp-crg/current/chapter_002/methodology2.2.md:0001",
+            "source": "owasp-crg",
+            "title": "Methodology (cont.)",
+            "heading": "Methodology (cont.) > 2.2 What is Secure Code Review?",
+            "path": "owasp-crg/current/chapter_002/methodology2.2.md",
+            "url": "https://github.com/OWASP/www-project-code-review-guide/blob/a3130f6bc1443bbd7d1c47f533d0ab318f3b0638/current/chapter_002/methodology2.2.md",
+            "license": "CC-BY-SA 4.0",
+            "score": 0.7319
+          }
+        ],
+        "gold_cited": true,
+        "must_include_found": [
+          "logical controls",
+          "work as intended",
+          "security considerations"
+        ],
+        "must_include_share": 1.0
+      },
+      {
+        "id": "q10",
+        "question": "Why is catching security bugs during code review more effective than waiting until later in the development lifecycle?",
+        "answerable": true,
+        "mode": "answered",
+        "grounded": true,
+        "top1_score": 0.654,
+        "citations_valid": true,
+        "answer": "Catching security bugs earlier through a secure code review is more effective because it is quicker to conduct a review and find bugs that way compared to finding them later during testing or in production [3]. Waiting until later stages like testing or production significantly increases the time and effort required to find a bug, investigate it, re-code, re-review, re-release, and re-test [3].",
+        "citations": [
+          {
+            "index": 3,
+            "id": "small:owasp-crg/current/chapter_002/methodology2.4.md:0011",
+            "source": "owasp-crg",
+            "title": "Methodology (cont.)",
+            "heading": "Methodology (cont.) > 2.4 Determining the Scale of a Secure Source Code Review",
+            "path": "owasp-crg/current/chapter_002/methodology2.4.md",
+            "url": "https://github.com/OWASP/www-project-code-review-guide/blob/a3130f6bc1443bbd7d1c47f533d0ab318f3b0638/current/chapter_002/methodology2.4.md",
+            "license": "CC-BY-SA 4.0",
+            "score": 0.6351
+          }
+        ],
+        "gold_cited": false,
+        "must_include_found": [],
+        "must_include_share": 0.0
+      },
+      {
+        "id": "q11",
+        "question": "How do I configure horizontal pod autoscaling with custom Prometheus metrics in Kubernetes?",
+        "answerable": false,
+        "mode": "insufficient_evidence",
+        "grounded": false,
+        "top1_score": 0.1972,
+        "citations_valid": true,
+        "answer": "The available code-review documents do not cover this question.",
+        "citations": [],
+        "refused": true
+      },
+      {
+        "id": "q12",
+        "question": "What is the difference between React Server Components and Next.js App Router client boundaries?",
+        "answerable": false,
+        "mode": "insufficient_evidence",
+        "grounded": false,
+        "top1_score": 0.23,
+        "citations_valid": true,
+        "answer": "The available code-review documents do not cover this question.",
+        "citations": [],
+        "refused": true
+      }
+    ]
+  }
+}

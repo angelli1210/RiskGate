@@ -1,0 +1,70 @@
+{
+  "seed": 20261226,
+  "allowed_grades": [
+    "correct",
+    "partly",
+    "wrong"
+  ],
+  "mapping": {
+    "q01": {
+      "A": "gpt-6-luna",
+      "B": "claude-haiku-5-5",
+      "C": "gemini-3.5-flash-lite",
+      "D": "claude-opus-5-6"
+    },
+    "q02": {
+      "A": "claude-haiku-5-5",
+      "B": "gemini-3.5-flash-lite",
+      "C": "claude-opus-5-6",
+      "D": "gpt-6-luna"
+    },
+    "q03": {
+      "A": "claude-opus-5-6",
+      "B": "gemini-3.5-flash-lite",
+      "C": "gpt-6-luna",
+      "D": "claude-haiku-5-5"
+    },
+    "q04": {
+      "A": "claude-opus-5-6",
+      "B": "claude-haiku-5-5",
+      "C": "gemini-3.5-flash-lite",
+      "D": "gpt-6-luna"
+    },
+    "q05": {
+      "A": "claude-haiku-5-5",
+      "B": "gemini-3.5-flash-lite",
+      "C": "claude-opus-5-6",
+      "D": "gpt-6-luna"
+    },
+    "q06": {
+      "A": "gemini-3.5-flash-lite",
+      "B": "gpt-6-luna",
+      "C": "claude-opus-5-6",
+      "D": "claude-haiku-5-5"
+    },
+    "q07": {
+      "A": "claude-opus-5-6",
+      "B": "gpt-6-luna",
+      "C": "gemini-3.5-flash-lite",
+      "D": "claude-haiku-5-5"
+    },
+    "q08": {
+      "A": "gemini-3.5-flash-lite",
+      "B": "gpt-6-luna",
+      "C": "claude-opus-5-6",
+      "D": "claude-haiku-5-5"
+    },
+    "q09": {
+      "A": "gpt-6-luna",
+      "B": "claude-haiku-5-5",
+      "C": "gemini-3.5-flash-lite",
+      "D": "claude-opus-5-6"
+    },
+    "q10": {
+      "A": "gpt-6-luna",
+      "B": "gemini-3.5-flash-lite",
+      "C": "claude-haiku-5-5",
+      "D": "claude-opus-5-6"
+    }
+  }
+}

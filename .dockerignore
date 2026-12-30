@@ -1,0 +1,35 @@
+# Large / non-runtime directories
+data/
+papers/
+course_materials/
+research/
+notebooks/
+tests/
+eval/
+scripts/
+backend/rag_store/
+
+# Version control, virtualenvs, Python caches
+.git
+.gitignore
+.venv
+**/.venv
+venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment and secret files (never send to Docker build context)
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

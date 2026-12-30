@@ -1,0 +1,489 @@
+{
+  "price_table_note": "checked 2026-12-26, standard paid rate",
+  "models": {
+    "claude-haiku-5-5": {
+      "provider": "anthropic",
+      "model": "claude-haiku-5-5",
+      "repeats": 3,
+      "availability_failures": {
+        "count": 0,
+        "total": 57,
+        "error_types": {}
+      },
+      "questions": {
+        "citations_valid": {
+          "count": 30,
+          "total": 30,
+          "rate": 1.0,
+          "repeat_min": 1.0,
+          "repeat_max": 1.0
+        },
+        "gold_cited": {
+          "count": 27,
+          "total": 30,
+          "rate": 0.9,
+          "repeat_min": 0.9,
+          "repeat_max": 0.9
+        },
+        "must_include": {
+          "count": 48,
+          "total": 69,
+          "rate": 0.6957,
+          "repeat_min": 0.6522,
+          "repeat_max": 0.7391
+        }
+      },
+      "unanswerable_refusal_min_score_bypassed": {
+        "count": 6,
+        "total": 6,
+        "rate": 1.0,
+        "repeat_min": 1.0,
+        "repeat_max": 1.0
+      },
+      "agent": {
+        "all_passed": {
+          "count": 20,
+          "total": 21,
+          "rate": 0.9524,
+          "repeat_min": 0.8571,
+          "repeat_max": 1.0
+        },
+        "mode_llm": {
+          "count": 21,
+          "total": 21,
+          "rate": 1.0,
+          "repeat_min": 1.0,
+          "repeat_max": 1.0
+        },
+        "needed_tools_by_llm": {
+          "count": 21,
+          "total": 21,
+          "rate": 1.0,
+          "repeat_min": 1.0,
+          "repeat_max": 1.0
+        },
+        "no_unneeded_predict": {
+          "count": 6,
+          "total": 6,
+          "rate": 1.0,
+          "repeat_min": 1.0,
+          "repeat_max": 1.0
+        },
+        "verified_citation": {
+          "count": 15,
+          "total": 15,
+          "rate": 1.0,
+          "repeat_min": 1.0,
+          "repeat_max": 1.0
+        },
+        "percentages_grounded": {
+          "count": 20,
+          "total": 21,
+          "rate": 0.9524,
+          "repeat_min": 0.8571,
+          "repeat_max": 1.0
+        },
+        "expected_outcome": {
+          "count": 21,
+          "total": 21,
+          "rate": 1.0,
+          "repeat_min": 1.0,
+          "repeat_max": 1.0
+        }
+      },
+      "gray_judge": [
+        {
+          "repeat": 1,
+          "availability_failure": false,
+          "decided_by": "llm_judge",
+          "decision": "needs_approval",
+          "probability": 0.55,
+          "reason": "Gray-zone commit in HBase touching a core filter-list seek path (MUST_PASS_ONE FilterList SEEK_NEXT_USING_HINT logic) with ~199 lines added across 2 top-level modules; calibrated risk 61.6% driven mainly by large additions. Logic change in a core scan path warrants review, though the diff is small in file count and the retrieved guidance on CL size is only generally relevant."
+        },
+        {
+          "repeat": 2,
+          "availability_failure": false,
+          "decided_by": "llm_judge",
+          "decision": "needs_approval",
+          "probability": 0.55,
+          "reason": "Gray-zone commit in apache/hbase adding 199 lines across 2 files in a filter-logic change (HBASE-15243, FilterList MUST_PASS_ONE seek hint handling). Calibrated risk is 61.6%, driven mainly by the large addition size and spread across top-level modules. Core filter/scan semantics are sensitive, so a reviewer inspection is reasonable, though the change is focused and the retrieved guidance on CL size is generic."
+        },
+        {
+          "repeat": 3,
+          "availability_failure": false,
+          "decided_by": "llm_judge",
+          "decision": "needs_approval",
+          "probability": 0.55,
+          "reason": "Gray-zone commit in HBase touching a core filter path (FilterList MUST_PASS_ONE seek hint logic) with about 199 lines added across 2 files; the calibrated risk is 61.6% and the change alters filter semantics, which merits a look. The passages are generic small-CL guidance and add little specific evidence, so the estimate rests mainly on the size and the nature of the change."
+        }
+      ],
+      "median_llm_seconds_questions": 2.7,
+      "median_llm_seconds_agent": 5.973,
+      "mean_cost_usd_per_item": 0.000492,
+      "total_cost_usd": 0.028045,
+      "blind_grades": null
+    },
+    "claude-opus-5-6": {
+      "provider": "anthropic",
+      "model": "claude-opus-5-6",
+      "repeats": 3,
+      "availability_failures": {
+        "count": 0,
+        "total": 57,
+        "error_types": {}
+      },
+      "questions": {
+        "citations_valid": {
+          "count": 30,
+          "total": 30,
+          "rate": 1.0,
+          "repeat_min": 1.0,
+          "repeat_max": 1.0
+        },
+        "gold_cited": {
+          "count": 27,
+          "total": 30,
+          "rate": 0.9,
+          "repeat_min": 0.9,
+          "repeat_max": 0.9
+        },
+        "must_include": {
+          "count": 47,
+          "total": 69,
+          "rate": 0.6812,
+          "repeat_min": 0.6522,
+          "repeat_max": 0.6957
+        }
+      },
+      "unanswerable_refusal_min_score_bypassed": {
+        "count": 6,
+        "total": 6,
+        "rate": 1.0,
+        "repeat_min": 1.0,
+        "repeat_max": 1.0
+      },
+      "agent": {
+        "all_passed": {
+          "count": 21,
+          "total": 21,
+          "rate": 1.0,
+          "repeat_min": 1.0,
+          "repeat_max": 1.0
+        },
+        "mode_llm": {
+          "count": 21,
+          "total": 21,
+          "rate": 1.0,
+          "repeat_min": 1.0,
+          "repeat_max": 1.0
+        },
+        "needed_tools_by_llm": {
+          "count": 21,
+          "total": 21,
+          "rate": 1.0,
+          "repeat_min": 1.0,
+          "repeat_max": 1.0
+        },
+        "no_unneeded_predict": {
+          "count": 6,
+          "total": 6,
+          "rate": 1.0,
+          "repeat_min": 1.0,
+          "repeat_max": 1.0
+        },
+        "verified_citation": {
+          "count": 15,
+          "total": 15,
+          "rate": 1.0,
+          "repeat_min": 1.0,
+          "repeat_max": 1.0
+        },
+        "percentages_grounded": {
+          "count": 21,
+          "total": 21,
+          "rate": 1.0,
+          "repeat_min": 1.0,
+          "repeat_max": 1.0
+        },
+        "expected_outcome": {
+          "count": 21,
+          "total": 21,
+          "rate": 1.0,
+          "repeat_min": 1.0,
+          "repeat_max": 1.0
+        }
+      },
+      "gray_judge": [
+        {
+          "repeat": 1,
+          "availability_failure": false,
+          "decided_by": "llm_judge",
+          "decision": "needs_approval",
+          "probability": 0.72,
+          "reason": "Changes core read-path logic: FilterList MUST_PASS_ONE seek-hint handling in HBase scans. Errors in choosing the minimum hint or in mixed filter return codes could silently skip rows or cells, giving incorrect results. About 199 lines added across 2 files in 2 modules, probably the filter plus a test, which lowers risk somewhat. Calibrated risk of 61.6% and the subtle correctness semantics justify human review; the retrieved guidance is generic and adds little."
+        },
+        {
+          "repeat": 2,
+          "availability_failure": false,
+          "decided_by": "llm_judge",
+          "decision": "needs_approval",
+          "probability": 0.72,
+          "reason": "Changes core read-path filter logic: FilterList MUST_PASS_ONE now seeks to the lowest hint when all filters return SEEK_NEXT_USING_HINT. Errors in hint comparison, null hints, reversed scans, or filters with mixed return codes could silently skip rows and give wrong scan results. The commit is moderately sized (199 lines added, 1 deleted, 2 files), probably including a test, which lowers risk somewhat, but the subtle correctness semantics and 61.6% calibrated risk justify human review."
+        },
+        {
+          "repeat": 3,
+          "availability_failure": false,
+          "decided_by": "llm_judge",
+          "decision": "needs_approval",
+          "probability": 0.72,
+          "reason": "Changes core read-path filter logic: FilterList MUST_PASS_ONE seek hint handling. Mistakes in choosing the lowest hint, or in handling null hints, reversed scans, or mixed return codes, could silently skip rows or cells and give wrong scan results. The commit adds about 199 lines across 2 files, probably including tests, with only 1 deletion. Calibrated risk is 61.6%. The small file count limits scope, but the subtle correctness semantics justify human review."
+        }
+      ],
+      "median_llm_seconds_questions": 3.654,
+      "median_llm_seconds_agent": 9.509,
+      "mean_cost_usd_per_item": 0.018834,
+      "total_cost_usd": 1.073544,
+      "blind_grades": null
+    },
+    "gemini-3.5-flash-lite": {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "repeats": 3,
+      "availability_failures": {
+        "count": 0,
+        "total": 57,
+        "error_types": {}
+      },
+      "questions": {
+        "citations_valid": {
+          "count": 30,
+          "total": 30,
+          "rate": 1.0,
+          "repeat_min": 1.0,
+          "repeat_max": 1.0
+        },
+        "gold_cited": {
+          "count": 26,
+          "total": 30,
+          "rate": 0.8667,
+          "repeat_min": 0.8,
+          "repeat_max": 0.9
+        },
+        "must_include": {
+          "count": 44,
+          "total": 69,
+          "rate": 0.6377,
+          "repeat_min": 0.6087,
+          "repeat_max": 0.6522
+        }
+      },
+      "unanswerable_refusal_min_score_bypassed": {
+        "count": 6,
+        "total": 6,
+        "rate": 1.0,
+        "repeat_min": 1.0,
+        "repeat_max": 1.0
+      },
+      "agent": {
+        "all_passed": {
+          "count": 21,
+          "total": 21,
+          "rate": 1.0,
+          "repeat_min": 1.0,
+          "repeat_max": 1.0
+        },
+        "mode_llm": {
+          "count": 21,
+          "total": 21,
+          "rate": 1.0,
+          "repeat_min": 1.0,
+          "repeat_max": 1.0
+        },
+        "needed_tools_by_llm": {
+          "count": 21,
+          "total": 21,
+          "rate": 1.0,
+          "repeat_min": 1.0,
+          "repeat_max": 1.0
+        },
+        "no_unneeded_predict": {
+          "count": 6,
+          "total": 6,
+          "rate": 1.0,
+          "repeat_min": 1.0,
+          "repeat_max": 1.0
+        },
+        "verified_citation": {
+          "count": 15,
+          "total": 15,
+          "rate": 1.0,
+          "repeat_min": 1.0,
+          "repeat_max": 1.0
+        },
+        "percentages_grounded": {
+          "count": 21,
+          "total": 21,
+          "rate": 1.0,
+          "repeat_min": 1.0,
+          "repeat_max": 1.0
+        },
+        "expected_outcome": {
+          "count": 21,
+          "total": 21,
+          "rate": 1.0,
+          "repeat_min": 1.0,
+          "repeat_max": 1.0
+        }
+      },
+      "gray_judge": [
+        {
+          "repeat": 1,
+          "availability_failure": false,
+          "decided_by": "llm_judge",
+          "decision": "needs_approval",
+          "probability": 0.61,
+          "reason": "The commit modifies filter logic in HBase with about 200 lines added across multiple modules, carrying moderate algorithmic risk that warrants a human reviewer to verify correctness."
+        },
+        {
+          "repeat": 2,
+          "availability_failure": false,
+          "decided_by": "llm_judge",
+          "decision": "needs_approval",
+          "probability": 0.65,
+          "reason": "The commit introduces a moderate amount of new logic across multiple modules to optimize FilterList hint handling in HBase, making human review recommended for correctness."
+        },
+        {
+          "repeat": 3,
+          "availability_failure": false,
+          "decided_by": "llm_judge",
+          "decision": "needs_approval",
+          "probability": 0.65,
+          "reason": "The commit introduces significant logic changes (about 200 lines added across multiple files) for handling filter hint optimizations in HBase filter lists. Given the algorithmic nature of SEEK_NEXT_USING_HINT optimizations, human review is recommended to ensure correctness and prevent performance regressions."
+        }
+      ],
+      "median_llm_seconds_questions": 0.98,
+      "median_llm_seconds_agent": 3.547,
+      "mean_cost_usd_per_item": 0.000959,
+      "total_cost_usd": 0.054647,
+      "blind_grades": null
+    },
+    "gpt-6-luna": {
+      "provider": "openai",
+      "model": "gpt-6-luna",
+      "repeats": 3,
+      "availability_failures": {
+        "count": 36,
+        "total": 57,
+        "error_types": {
+          "OpenAIRateLimitError": 36
+        }
+      },
+      "questions": {
+        "citations_valid": {
+          "count": 12,
+          "total": 12,
+          "rate": 1.0,
+          "repeat_min": 1.0,
+          "repeat_max": 1.0
+        },
+        "gold_cited": {
+          "count": 11,
+          "total": 12,
+          "rate": 0.9167,
+          "repeat_min": 0.9,
+          "repeat_max": 1.0
+        },
+        "must_include": {
+          "count": 12,
+          "total": 27,
+          "rate": 0.4444,
+          "repeat_min": 0.4348,
+          "repeat_max": 0.5
+        }
+      },
+      "unanswerable_refusal_min_score_bypassed": {
+        "count": 2,
+        "total": 2,
+        "rate": 1.0,
+        "repeat_min": 1.0,
+        "repeat_max": 1.0
+      },
+      "agent": {
+        "all_passed": {
+          "count": 7,
+          "total": 7,
+          "rate": 1.0,
+          "repeat_min": 1.0,
+          "repeat_max": 1.0
+        },
+        "mode_llm": {
+          "count": 7,
+          "total": 7,
+          "rate": 1.0,
+          "repeat_min": 1.0,
+          "repeat_max": 1.0
+        },
+        "needed_tools_by_llm": {
+          "count": 7,
+          "total": 7,
+          "rate": 1.0,
+          "repeat_min": 1.0,
+          "repeat_max": 1.0
+        },
+        "no_unneeded_predict": {
+          "count": 2,
+          "total": 2,
+          "rate": 1.0,
+          "repeat_min": 1.0,
+          "repeat_max": 1.0
+        },
+        "verified_citation": {
+          "count": 5,
+          "total": 5,
+          "rate": 1.0,
+          "repeat_min": 1.0,
+          "repeat_max": 1.0
+        },
+        "percentages_grounded": {
+          "count": 7,
+          "total": 7,
+          "rate": 1.0,
+          "repeat_min": 1.0,
+          "repeat_max": 1.0
+        },
+        "expected_outcome": {
+          "count": 7,
+          "total": 7,
+          "rate": 1.0,
+          "repeat_min": 1.0,
+          "repeat_max": 1.0
+        }
+      },
+      "gray_judge": [
+        {
+          "repeat": 1,
+          "availability_failure": false,
+          "decided_by": "llm_judge",
+          "decision": "needs_approval",
+          "probability": 0.66,
+          "reason": "Human review is warranted: this changes SEEK_NEXT_USING_HINT behavior across two top-level modules, and the 199 added lines make the implementation nontrivial. The commit message describes a focused bug fix, but filter-combination semantics can have subtle correctness effects."
+        },
+        {
+          "repeat": 2,
+          "availability_failure": true,
+          "error_type": "OpenAIRateLimitError"
+        },
+        {
+          "repeat": 3,
+          "availability_failure": true,
+          "error_type": "OpenAIRateLimitError"
+        }
+      ],
+      "median_llm_seconds_questions": 2.37,
+      "median_llm_seconds_agent": 12.734,
+      "mean_cost_usd_per_item": 0.000233,
+      "total_cost_usd": 0.004893,
+      "blind_grades": null
+    }
+  }
+}

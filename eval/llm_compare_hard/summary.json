@@ -1,0 +1,551 @@
+{
+  "price_table_note": "checked 2026-12-26, standard paid rate",
+  "models": {
+    "claude-haiku-5-5": {
+      "provider": "anthropic",
+      "model": "claude-haiku-5-5",
+      "repeats": 3,
+      "availability_failures": {
+        "count": 0,
+        "total": 24,
+        "error_types": {}
+      },
+      "questions": {
+        "citations_valid": {
+          "count": 14,
+          "total": 18,
+          "rate": 0.7778,
+          "repeat_min": 0.6667,
+          "repeat_max": 0.8333
+        },
+        "gold_cited": {
+          "count": 6,
+          "total": 18,
+          "rate": 0.3333,
+          "repeat_min": 0.3333,
+          "repeat_max": 0.3333
+        },
+        "must_include": {
+          "count": 9,
+          "total": 30,
+          "rate": 0.3,
+          "repeat_min": 0.3,
+          "repeat_max": 0.3
+        }
+      },
+      "unanswerable_refusal_min_score_bypassed": {
+        "count": 0,
+        "total": 0,
+        "rate": null,
+        "repeat_min": null,
+        "repeat_max": null
+      },
+      "agent": {
+        "all_passed": {
+          "count": 0,
+          "total": 0,
+          "rate": null,
+          "repeat_min": null,
+          "repeat_max": null
+        },
+        "mode_llm": {
+          "count": 0,
+          "total": 0,
+          "rate": null,
+          "repeat_min": null,
+          "repeat_max": null
+        },
+        "needed_tools_by_llm": {
+          "count": 0,
+          "total": 0,
+          "rate": null,
+          "repeat_min": null,
+          "repeat_max": null
+        },
+        "no_unneeded_predict": {
+          "count": 0,
+          "total": 0,
+          "rate": null,
+          "repeat_min": null,
+          "repeat_max": null
+        },
+        "verified_citation": {
+          "count": 0,
+          "total": 0,
+          "rate": null,
+          "repeat_min": null,
+          "repeat_max": null
+        },
+        "percentages_grounded": {
+          "count": 0,
+          "total": 0,
+          "rate": null,
+          "repeat_min": null,
+          "repeat_max": null
+        },
+        "expected_outcome": {
+          "count": 0,
+          "total": 0,
+          "rate": null,
+          "repeat_min": null,
+          "repeat_max": null
+        }
+      },
+      "gray_judge": [],
+      "median_llm_seconds_questions": 2.658,
+      "median_llm_seconds_agent": null,
+      "mean_cost_usd_per_item": 0.000279,
+      "total_cost_usd": 0.006706,
+      "blind_grades": null,
+      "by_question_type": {
+        "two_documents": {
+          "gold_retrieved": {
+            "count": 0,
+            "total": 6,
+            "rate": 0.0,
+            "repeat_min": 0.0,
+            "repeat_max": 0.0
+          },
+          "gold_cited": {
+            "count": 0,
+            "total": 6,
+            "rate": 0.0,
+            "repeat_min": 0.0,
+            "repeat_max": 0.0
+          },
+          "refused": null,
+          "refused_by": null,
+          "partial_refusals": null,
+          "blind_grades": null
+        },
+        "false_premise": {
+          "gold_retrieved": {
+            "count": 6,
+            "total": 6,
+            "rate": 1.0,
+            "repeat_min": 1.0,
+            "repeat_max": 1.0
+          },
+          "gold_cited": {
+            "count": 6,
+            "total": 6,
+            "rate": 1.0,
+            "repeat_min": 1.0,
+            "repeat_max": 1.0
+          },
+          "refused": null,
+          "refused_by": null,
+          "partial_refusals": null,
+          "blind_grades": null
+        },
+        "not_covered": {
+          "gold_retrieved": null,
+          "gold_cited": null,
+          "refused": {
+            "count": 6,
+            "total": 6,
+            "rate": 1.0,
+            "repeat_min": 1.0,
+            "repeat_max": 1.0
+          },
+          "refused_by": {
+            "gate": 0,
+            "model": 6
+          },
+          "partial_refusals": {
+            "count": 0,
+            "total": 6,
+            "rate": 0.0,
+            "repeat_min": 0.0,
+            "repeat_max": 0.0
+          },
+          "blind_grades": null
+        },
+        "reworded": {
+          "gold_retrieved": {
+            "count": 3,
+            "total": 6,
+            "rate": 0.5,
+            "repeat_min": 0.5,
+            "repeat_max": 0.5
+          },
+          "gold_cited": {
+            "count": 0,
+            "total": 6,
+            "rate": 0.0,
+            "repeat_min": 0.0,
+            "repeat_max": 0.0
+          },
+          "refused": null,
+          "refused_by": null,
+          "partial_refusals": null,
+          "blind_grades": null
+        }
+      }
+    },
+    "claude-opus-5-6": {
+      "provider": "anthropic",
+      "model": "claude-opus-5-6",
+      "repeats": 3,
+      "availability_failures": {
+        "count": 0,
+        "total": 24,
+        "error_types": {}
+      },
+      "questions": {
+        "citations_valid": {
+          "count": 12,
+          "total": 18,
+          "rate": 0.6667,
+          "repeat_min": 0.6667,
+          "repeat_max": 0.6667
+        },
+        "gold_cited": {
+          "count": 6,
+          "total": 18,
+          "rate": 0.3333,
+          "repeat_min": 0.3333,
+          "repeat_max": 0.3333
+        },
+        "must_include": {
+          "count": 10,
+          "total": 30,
+          "rate": 0.3333,
+          "repeat_min": 0.3,
+          "repeat_max": 0.4
+        }
+      },
+      "unanswerable_refusal_min_score_bypassed": {
+        "count": 0,
+        "total": 0,
+        "rate": null,
+        "repeat_min": null,
+        "repeat_max": null
+      },
+      "agent": {
+        "all_passed": {
+          "count": 0,
+          "total": 0,
+          "rate": null,
+          "repeat_min": null,
+          "repeat_max": null
+        },
+        "mode_llm": {
+          "count": 0,
+          "total": 0,
+          "rate": null,
+          "repeat_min": null,
+          "repeat_max": null
+        },
+        "needed_tools_by_llm": {
+          "count": 0,
+          "total": 0,
+          "rate": null,
+          "repeat_min": null,
+          "repeat_max": null
+        },
+        "no_unneeded_predict": {
+          "count": 0,
+          "total": 0,
+          "rate": null,
+          "repeat_min": null,
+          "repeat_max": null
+        },
+        "verified_citation": {
+          "count": 0,
+          "total": 0,
+          "rate": null,
+          "repeat_min": null,
+          "repeat_max": null
+        },
+        "percentages_grounded": {
+          "count": 0,
+          "total": 0,
+          "rate": null,
+          "repeat_min": null,
+          "repeat_max": null
+        },
+        "expected_outcome": {
+          "count": 0,
+          "total": 0,
+          "rate": null,
+          "repeat_min": null,
+          "repeat_max": null
+        }
+      },
+      "gray_judge": [],
+      "median_llm_seconds_questions": 2.321,
+      "median_llm_seconds_agent": null,
+      "mean_cost_usd_per_item": 0.008426,
+      "total_cost_usd": 0.202228,
+      "blind_grades": null,
+      "by_question_type": {
+        "two_documents": {
+          "gold_retrieved": {
+            "count": 0,
+            "total": 6,
+            "rate": 0.0,
+            "repeat_min": 0.0,
+            "repeat_max": 0.0
+          },
+          "gold_cited": {
+            "count": 0,
+            "total": 6,
+            "rate": 0.0,
+            "repeat_min": 0.0,
+            "repeat_max": 0.0
+          },
+          "refused": null,
+          "refused_by": null,
+          "partial_refusals": null,
+          "blind_grades": null
+        },
+        "false_premise": {
+          "gold_retrieved": {
+            "count": 6,
+            "total": 6,
+            "rate": 1.0,
+            "repeat_min": 1.0,
+            "repeat_max": 1.0
+          },
+          "gold_cited": {
+            "count": 6,
+            "total": 6,
+            "rate": 1.0,
+            "repeat_min": 1.0,
+            "repeat_max": 1.0
+          },
+          "refused": null,
+          "refused_by": null,
+          "partial_refusals": null,
+          "blind_grades": null
+        },
+        "not_covered": {
+          "gold_retrieved": null,
+          "gold_cited": null,
+          "refused": {
+            "count": 6,
+            "total": 6,
+            "rate": 1.0,
+            "repeat_min": 1.0,
+            "repeat_max": 1.0
+          },
+          "refused_by": {
+            "gate": 0,
+            "model": 6
+          },
+          "partial_refusals": {
+            "count": 0,
+            "total": 6,
+            "rate": 0.0,
+            "repeat_min": 0.0,
+            "repeat_max": 0.0
+          },
+          "blind_grades": null
+        },
+        "reworded": {
+          "gold_retrieved": {
+            "count": 3,
+            "total": 6,
+            "rate": 0.5,
+            "repeat_min": 0.5,
+            "repeat_max": 0.5
+          },
+          "gold_cited": {
+            "count": 0,
+            "total": 6,
+            "rate": 0.0,
+            "repeat_min": 0.0,
+            "repeat_max": 0.0
+          },
+          "refused": null,
+          "refused_by": null,
+          "partial_refusals": null,
+          "blind_grades": null
+        }
+      }
+    },
+    "gemini-3.5-flash-lite": {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "repeats": 3,
+      "availability_failures": {
+        "count": 0,
+        "total": 24,
+        "error_types": {}
+      },
+      "questions": {
+        "citations_valid": {
+          "count": 5,
+          "total": 18,
+          "rate": 0.2778,
+          "repeat_min": 0.1667,
+          "repeat_max": 0.3333
+        },
+        "gold_cited": {
+          "count": 0,
+          "total": 18,
+          "rate": 0.0,
+          "repeat_min": 0.0,
+          "repeat_max": 0.0
+        },
+        "must_include": {
+          "count": 2,
+          "total": 30,
+          "rate": 0.0667,
+          "repeat_min": 0.0,
+          "repeat_max": 0.1
+        }
+      },
+      "unanswerable_refusal_min_score_bypassed": {
+        "count": 0,
+        "total": 0,
+        "rate": null,
+        "repeat_min": null,
+        "repeat_max": null
+      },
+      "agent": {
+        "all_passed": {
+          "count": 0,
+          "total": 0,
+          "rate": null,
+          "repeat_min": null,
+          "repeat_max": null
+        },
+        "mode_llm": {
+          "count": 0,
+          "total": 0,
+          "rate": null,
+          "repeat_min": null,
+          "repeat_max": null
+        },
+        "needed_tools_by_llm": {
+          "count": 0,
+          "total": 0,
+          "rate": null,
+          "repeat_min": null,
+          "repeat_max": null
+        },
+        "no_unneeded_predict": {
+          "count": 0,
+          "total": 0,
+          "rate": null,
+          "repeat_min": null,
+          "repeat_max": null
+        },
+        "verified_citation": {
+          "count": 0,
+          "total": 0,
+          "rate": null,
+          "repeat_min": null,
+          "repeat_max": null
+        },
+        "percentages_grounded": {
+          "count": 0,
+          "total": 0,
+          "rate": null,
+          "repeat_min": null,
+          "repeat_max": null
+        },
+        "expected_outcome": {
+          "count": 0,
+          "total": 0,
+          "rate": null,
+          "repeat_min": null,
+          "repeat_max": null
+        }
+      },
+      "gray_judge": [],
+      "median_llm_seconds_questions": 2.936,
+      "median_llm_seconds_agent": null,
+      "mean_cost_usd_per_item": 0.00028,
+      "total_cost_usd": 0.006716,
+      "blind_grades": null,
+      "by_question_type": {
+        "two_documents": {
+          "gold_retrieved": {
+            "count": 0,
+            "total": 6,
+            "rate": 0.0,
+            "repeat_min": 0.0,
+            "repeat_max": 0.0
+          },
+          "gold_cited": {
+            "count": 0,
+            "total": 6,
+            "rate": 0.0,
+            "repeat_min": 0.0,
+            "repeat_max": 0.0
+          },
+          "refused": null,
+          "refused_by": null,
+          "partial_refusals": null,
+          "blind_grades": null
+        },
+        "false_premise": {
+          "gold_retrieved": {
+            "count": 6,
+            "total": 6,
+            "rate": 1.0,
+            "repeat_min": 1.0,
+            "repeat_max": 1.0
+          },
+          "gold_cited": {
+            "count": 0,
+            "total": 6,
+            "rate": 0.0,
+            "repeat_min": 0.0,
+            "repeat_max": 0.0
+          },
+          "refused": null,
+          "refused_by": null,
+          "partial_refusals": null,
+          "blind_grades": null
+        },
+        "not_covered": {
+          "gold_retrieved": null,
+          "gold_cited": null,
+          "refused": {
+            "count": 6,
+            "total": 6,
+            "rate": 1.0,
+            "repeat_min": 1.0,
+            "repeat_max": 1.0
+          },
+          "refused_by": {
+            "gate": 0,
+            "model": 6
+          },
+          "partial_refusals": {
+            "count": 0,
+            "total": 6,
+            "rate": 0.0,
+            "repeat_min": 0.0,
+            "repeat_max": 0.0
+          },
+          "blind_grades": null
+        },
+        "reworded": {
+          "gold_retrieved": {
+            "count": 3,
+            "total": 6,
+            "rate": 0.5,
+            "repeat_min": 0.5,
+            "repeat_max": 0.5
+          },
+          "gold_cited": {
+            "count": 0,
+            "total": 6,
+            "rate": 0.0,
+            "repeat_min": 0.0,
+            "repeat_max": 0.0
+          },
+          "refused": null,
+          "refused_by": null,
+          "partial_refusals": null,
+          "blind_grades": null
+        }
+      }
+    }
+  }
+}

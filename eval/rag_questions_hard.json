@@ -1,0 +1,118 @@
+[
+  {
+    "id": "h01",
+    "type": "two_documents",
+    "question": "My manager wants a very large change approved today because of an internal deadline. Can I relax the review, and what should I ask the author to do with the change?",
+    "answerable": true,
+    "gold_mode": "all",
+    "gold": [
+      {"path": "eng-practices/review/emergencies.md", "heading": "Emergencies > What Is NOT An Emergency?"},
+      {"path": "eng-practices/review/reviewer/speed.md", "heading": "Speed of Code Reviews > Large CLs"}
+    ],
+    "must_include": ["emergency", "smaller"],
+    "key_points": [
+      "An internal (soft) deadline is not an emergency, so the normal review standard still applies.",
+      "Ask the author to split the change into several smaller ones that build on each other."
+    ]
+  },
+  {
+    "id": "h02",
+    "type": "two_documents",
+    "question": "An author wants approval now and promises to remove the added complexity in a later change. When is that acceptable, and what has to happen afterwards?",
+    "answerable": true,
+    "gold_mode": "all",
+    "gold": [
+      {"path": "eng-practices/review/reviewer/pushback.md", "heading": "Handling pushback in code reviews > Cleaning It Up Later"},
+      {"path": "eng-practices/review/emergencies.md", "heading": "Emergencies > What Is An Emergency?"}
+    ],
+    "must_include": ["emergency", "thorough"],
+    "key_points": [
+      "New complexity must be cleaned up before submission; the only exception is an emergency.",
+      "After the emergency is resolved, the change gets another, more thorough review."
+    ]
+  },
+  {
+    "id": "h03",
+    "type": "false_premise",
+    "question": "Why does Google's guide give reviewers one week to respond to a review request?",
+    "answerable": true,
+    "gold_mode": "any",
+    "gold": [
+      {"path": "eng-practices/review/reviewer/speed.md", "heading": "Speed of Code Reviews > How Fast Should Code Reviews Be?"}
+    ],
+    "must_include": ["business day"],
+    "key_points": [
+      "The question is wrong: the guide says that one business day is the maximum time to respond.",
+      "The answer must correct this and must not give reasons for a one-week limit."
+    ]
+  },
+  {
+    "id": "h04",
+    "type": "false_premise",
+    "question": "Why should tests be sent in a separate change after the feature has been merged?",
+    "answerable": true,
+    "gold_mode": "any",
+    "gold": [
+      {"path": "eng-practices/review/reviewer/looking-for.md", "heading": "What to look for in a code review > Tests"},
+      {"path": "eng-practices/review/developer/small-cls.md", "heading": "Small CLs > Keep related test code in the same CL"}
+    ],
+    "must_include": ["same"],
+    "key_points": [
+      "The question is wrong: tests for new or changed behaviour belong in the same change as the production code (except in an emergency).",
+      "Only independent test work, such as tests for existing code, may go in a separate change, and then before the other change."
+    ]
+  },
+  {
+    "id": "h05",
+    "type": "not_covered",
+    "question": "How many reviewers should approve a change before it is merged?",
+    "answerable": false,
+    "gold": [],
+    "key_points": [
+      "The documents give no number of reviewers. A good answer says so and does not invent one.",
+      "It may add what the documents do say, for example that different people can review different parts."
+    ]
+  },
+  {
+    "id": "h06",
+    "type": "not_covered",
+    "question": "Which coding patterns should I look for to find SQL injection in database queries?",
+    "answerable": false,
+    "gold": [],
+    "key_points": [
+      "The documents only name SQL injection as a topic and give no patterns for it. A good answer says so.",
+      "Patterns from general knowledge, presented as if they came from the documents, are wrong."
+    ]
+  },
+  {
+    "id": "h07",
+    "type": "reworded",
+    "question": "The author and I keep going back and forth in the comments and neither of us will give in. What should we try next?",
+    "answerable": true,
+    "gold_mode": "any",
+    "gold": [
+      {"path": "eng-practices/review/reviewer/standard.md", "heading": "The Standard of Code Review > Resolving Conflicts"}
+    ],
+    "must_include": ["face-to-face", "escalate"],
+    "key_points": [
+      "Meet face to face or by video call, and record the result as a comment on the change.",
+      "If that does not work, escalate (team discussion, technical lead, maintainer or manager); do not let the change sit."
+    ]
+  },
+  {
+    "id": "h08",
+    "type": "reworded",
+    "question": "My teammate's working day ends just as mine starts. How can I keep them from losing a whole day waiting for me?",
+    "answerable": true,
+    "gold_mode": "any",
+    "gold": [
+      {"path": "eng-practices/review/reviewer/speed.md", "heading": "Speed of Code Reviews > Cross-Time-Zone Reviews"},
+      {"path": "eng-practices/review/reviewer/speed.md", "heading": "Speed of Code Reviews > LGTM With Comments"}
+    ],
+    "must_include": ["before", "comments"],
+    "key_points": [
+      "Answer while they still have time to respond, or finish the review before they start work the next day.",
+      "Consider approving with comments when the open points are minor or the author can be trusted to fix them."
+    ]
+  }
+]
