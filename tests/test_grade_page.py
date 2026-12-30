@@ -450,7 +450,8 @@ def test_llm_compare_reads_saved_grades(tmp_path: Path) -> None:
             )
             assert status == 200
 
-    totals = llm_compare._load_blind_grades(tmp_path)
+    totals, by_type = llm_compare._load_blind_grades(tmp_path)
+    assert by_type == {}
     assert totals == {
         "model-x": {"correct": 1, "partly": 0, "wrong": 0, "total": 1},
         "model-y": {"correct": 0, "partly": 1, "wrong": 1, "total": 2},
