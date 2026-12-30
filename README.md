@@ -37,15 +37,15 @@ The comparison in `eval/llm_compare/summary.md` tests four hosted models on the 
 FastAPI and Streamlit serve a logistic regression risk model, a local Chroma index of code-review guides, a LangGraph agent, MongoDB task storage, and optional GitHub issue creation.
 
 ```mermaid
-flowchart LR
+flowchart TB
     Browser["Browser"] --> Streamlit["Streamlit (:8501)"]
 
     subgraph Backend["Backend"]
         FastAPI["FastAPI (:8000)"] --> Agent["LangGraph agent"]
         FastAPI --> PredictEndpoint["POST /predict"]
-        Agent --> PredictTool["Prediction tool"]
-        Agent --> RetrievalTool["Retrieval tool"]
-        Agent --> IssueTool["GitHub issue tool"]
+        Agent --> PredictTool["Predict"]
+        Agent --> RetrievalTool["Retrieve"]
+        Agent --> IssueTool["Issues"]
         PredictTool -->|internal API call| PredictEndpoint
         PredictEndpoint --> ModelFile[("Model file")]
         RetrievalTool --> ChromaIndex[("Chroma index")]
