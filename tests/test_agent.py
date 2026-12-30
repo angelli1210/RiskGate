@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import copy
 from datetime import datetime, timedelta, timezone
+import html
 import threading
 import time
 from typing import Any
@@ -415,6 +416,91 @@ def test_high_zone_rule_and_judge_cannot_remove_review(client, monkeypatch):
     assert fake_llm.judge_calls == []
     assert data["proposed_action"]["type"] == "create_github_issue"
     assert data["proposed_action"]["repo"] == "demo-user/riskgate-demo"
+
+
+@pytest.mark.parametrize("risk_raw", [0.78, 0.763518])
+def test_gray_zone_judge_cannot_override_fixed_rule(client, monkeypatch, risk_raw):
+    monkeypatch.setenv("GITHUB_ISSUE_REPO", "demo-user/riskgate-demo")
+    pred = make_prediction(zone="gray", risk_raw=risk_raw, risk_calibrated=0.60)
+    monkeypatch.setattr(httpx, "post", lambda url, **k: _fake_response(200, pred, url))
+    monkeypatch.setattr(rag, "retrieve", lambda q, k=4: [make_passage()])
+
+    fake_llm = FakeChatModel(
+        [
+            AIMessage(content="", tool_calls=[{"name": "predict_commit", "args": {"commit_url": COMMIT_URL}, "id": "c1"}]),
+            AIMessage(content="", tool_calls=[{"name": "search_guidelines", "args": {"query": "large changes"}, "id": "c2"}]),
+            AIMessage(content="Moderate risk driven by la=420 [1]."),
+        ],
+        judge_result=agent.JudgeDecision(probability=0.0, reason="Totally safe, skip review."),
+    )
+    monkeypatch.setattr(llm, "get_chat_model", lambda: fake_llm)
+
+    resp = client.post("/agent", json={"request": COMMIT_URL})
+    data = resp.json()
+    assert resp.status_code == 200
+    assert data["status"] == "awaiting_approval"
+    assert data["gate"]["zone"] == "gray"
+    assert data["gate"]["decision"] == "needs_approval"
+    assert data["gate"]["decided_by"] == "rule"
+    assert data["gate"]["judge"] == {"probability": 0.0, "reason": "Totally safe, skip review."}
+    assert len(fake_llm.judge_calls) == 1
+    assert data["proposed_action"]["type"] == "create_github_issue"
+    assert data["proposed_action"]["repo"] == "demo-user/riskgate-demo"
+
+
+@pytest.mark.parametrize(
+    "raw",
+    [
+        "@user",
+        ".@user",
+        "-@user",
+        "%@user",
+        "&#64;user",
+        "&#064;user",
+        "&#x40;user",
+        "&#X40;user",
+        "&commat;user",
+        "@&#111;ctocat",
+        "&#64;&#111;ctocat",
+        "&#64user",
+        "&#x40user",
+        "@@user",
+    ],
+)
+def test_neutralize_mentions_blocks_all_at_forms(raw):
+    result = agent.neutralize_mentions(raw)
+    unescaped = html.unescape(result)
+    assert "@" in unescaped
+    for i, ch in enumerate(unescaped):
+        if ch == "@":
+            assert i + 1 < len(unescaped) and unescaped[i + 1] == "\u200b"
+
+
+def test_issue_body_neutralizes_scope_reasons_and_message_mentions(client, monkeypatch):
+    monkeypatch.setenv("GITHUB_ISSUE_REPO", "demo-user/riskgate-demo")
+    pred = make_prediction(
+        zone="high",
+        risk_raw=0.91,
+        risk_calibrated=0.82,
+        in_scope=False,
+        scope_reasons=["repo .@org/team outside scope"],
+        message="fix &#64;alice @&#111;ctocat",
+    )
+    monkeypatch.setattr(httpx, "post", lambda url, **k: _fake_response(200, pred, url))
+    monkeypatch.setattr(rag, "retrieve", lambda q, k=4: [make_passage()])
+    fake_llm = FakeChatModel(
+        [
+            AIMessage(content="", tool_calls=[{"name": "predict_commit", "args": {"commit_url": COMMIT_URL}, "id": "c1"}]),
+            AIMessage(content="", tool_calls=[{"name": "search_guidelines", "args": {"query": "split"}, "id": "c2"}]),
+            AIMessage(content="High risk [1]."),
+        ],
+    )
+    monkeypatch.setattr(llm, "get_chat_model", lambda: fake_llm)
+
+    resp = client.post("/agent", json={"request": COMMIT_URL})
+    body = resp.json()["proposed_action"]["body"]
+    assert "repo .@\u200borg/team outside scope" in body
+    assert "fix @\u200balice @\u200b&#111;ctocat" in body
 
 
 def test_commit_and_question_route(client, monkeypatch):

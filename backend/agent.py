@@ -30,6 +30,7 @@ PREDICT_TIMEOUT_SECONDS = 20.0
 DEFAULT_JUDGE_THRESHOLD = 0.5
 
 # 85th percentile of raw scores on validation years 2015-2016 (+5% budget below top-10% cut-off).
+# Fixed gray-zone review floor: commits at or above this score always go to a human; the LLM judge may only add a review, never clear one.
 FALLBACK_UPPER_RAW = 0.763518
 
 _UNSET = object()
@@ -72,7 +73,7 @@ _DELIMITER_RE = re.compile(
     r"<(/?untrusted_(?:request|commit_message|passages))>",
     flags=re.IGNORECASE,
 )
-_MENTION_RE = re.compile(r"(?<![A-Za-z0-9._%+-])@([A-Za-z0-9](?:[A-Za-z0-9/_-]{0,60}))")
+_AT_ENTITY_RE = re.compile(r"&(?:commat;|#0*64(?![0-9]);?|#[xX]0*40(?![0-9a-fA-F]);?)")
 _MARKER_RE = re.compile(r"<!--\s*riskgate-task:[^>]*-->", flags=re.IGNORECASE)
 
 AGENT_SYSTEM_PROMPT = """You are RiskGate, a code-review and commit defect-risk assistant.
@@ -158,8 +159,8 @@ def _escape_delimiters(text: str) -> str:
 
 
 def neutralize_mentions(text: str) -> str:
-    """Insert a zero-width space after @ so GitHub does not notify mentioned users/teams."""
-    return _MENTION_RE.sub("@\u200b\\1", text)
+    """Decode HTML @ entities and insert a zero-width space after every @ so GitHub does not notify users/teams."""
+    return _AT_ENTITY_RE.sub("@", text).replace("@", "@\u200b")
 
 
 def _add_warning(warnings: list[str], message: str) -> None:
@@ -976,7 +977,7 @@ def _build_proposed_issue(state: AgentState, gate: dict[str, Any]) -> dict[str, 
         f"- **Gate decision:** `{gate['decision']}` via `{gate['decided_by']}`",
     ]
     if not prediction.get("in_scope", True):
-        reasons = "; ".join(prediction.get("scope_reasons") or ["outside training scope"])
+        reasons = neutralize_mentions("; ".join(prediction.get("scope_reasons") or ["outside training scope"]))
         lines.append(f"- **Scope warning:** Out of training scope ({reasons})")
 
     judge = gate.get("judge")
@@ -1003,7 +1004,7 @@ def _build_proposed_issue(state: AgentState, gate: dict[str, Any]) -> dict[str, 
         lines.append("")
         lines.append("### Sources")
         for c in citations:
-            src_title = c.get("heading") or c.get("title") or c.get("source")
+            src_title = neutralize_mentions(str(c.get("heading") or c.get("title") or c.get("source") or ""))
             src_url = c.get("url") or ""
             lines.append(f"- [{c['index']}] {src_title} ({src_url})" if src_url else f"- [{c['index']}] {src_title}")
 
@@ -1019,7 +1020,7 @@ def _build_proposed_issue(state: AgentState, gate: dict[str, Any]) -> dict[str, 
 
 
 def _evaluate_gate_node(state: AgentState, config: RunnableConfig) -> dict[str, Any]:
-    """Deterministic risk gate; optional LLM judge is only used for gray (or out-of-scope low)."""
+    """Deterministic risk gate; optional LLM judge runs on gray (or out-of-scope low) and may only add a human review, never clear one required by the fixed rule."""
     t0 = time.perf_counter()
     steps = list(state["steps"])
     warnings = list(state["warnings"])
@@ -1056,39 +1057,34 @@ def _evaluate_gate_node(state: AgentState, config: RunnableConfig) -> dict[str, 
             "judge": None,
         }
     else:
+        rule_review = risk_raw >= FALLBACK_UPPER_RAW
         chat_model = _get_config_model(config)
         threshold = get_judge_threshold()
+        judge_info: dict[str, Any] | None = None
         if chat_model is not None and not state["llm_failed"]:
             try:
                 structured_judge = chat_model.with_structured_output(JudgeDecision, method="json_schema")
                 raw_judge = structured_judge.invoke(_build_judge_messages(prediction, state["passages"]))
                 parsed = _parse_judge_output(raw_judge)
-                prob = round(float(parsed.probability), 4)
-                decision = "needs_approval" if prob >= threshold else "auto"
-                gate = {
-                    "zone": raw_zone,
-                    "decision": decision,
-                    "decided_by": "llm_judge",
-                    "judge": {"probability": prob, "reason": parsed.reason.strip()},
-                }
+                judge_info = {"probability": round(float(parsed.probability), 4), "reason": parsed.reason.strip()}
             except Exception as exc:
                 logger.warning("LLM judge failed (%s)", type(exc).__name__)
                 _add_warning(warnings, f"LLM judge failed ({type(exc).__name__}); used fallback threshold rule.")
-                decision = "needs_approval" if risk_raw >= FALLBACK_UPPER_RAW else "auto"
-                gate = {
-                    "zone": raw_zone,
-                    "decision": decision,
-                    "decided_by": "fallback_rule",
-                    "judge": None,
-                }
+
+        if judge_info is None:
+            decision, decided_by = ("needs_approval" if rule_review else "auto"), "fallback_rule"
+        elif judge_info["probability"] >= threshold:
+            decision, decided_by = "needs_approval", "llm_judge"
+        elif rule_review:
+            decision, decided_by = "needs_approval", "rule"
         else:
-            decision = "needs_approval" if risk_raw >= FALLBACK_UPPER_RAW else "auto"
-            gate = {
-                "zone": raw_zone,
-                "decision": decision,
-                "decided_by": "fallback_rule",
-                "judge": None,
-            }
+            decision, decided_by = "auto", "llm_judge"
+        gate = {
+            "zone": raw_zone,
+            "decision": decision,
+            "decided_by": decided_by,
+            "judge": judge_info,
+        }
 
     if gate["decision"] == "needs_approval":
         proposed_action = _build_proposed_issue(state, gate)

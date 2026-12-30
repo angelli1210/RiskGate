@@ -101,131 +101,10 @@ def _markdown_link(label: str, url: str) -> str:
     return f"[{safe_label}]({safe_url})"
 
 
-_REF_DEF_RE = re.compile(r"^[ ]{0,3}\[([^\]]+)\]:", re.MULTILINE)
 _ATX_HEADING_RE = re.compile(r"^((?:[ ]{0,3}>[ ]?)*)[ ]{0,3}#{1,6}[ \t]+(.+?)[ \t]*$")
 _ATX_EMPTY_HEADING_RE = re.compile(r"^((?:[ ]{0,3}>[ ]?)*)[ ]{0,3}#{1,6}[ \t]*$")
 _SETEXT_UNDERLINE_RE = re.compile(r"^[ ]{0,3}(?:=+|-+)[ \t]*$")
 _FENCE_RE = re.compile(r"^[ ]{0,3}(`{3,}|~{3,})")
-
-
-def _plain_image_text(alt: str) -> str:
-    """Format stripped Markdown image alt text as safe plain text."""
-    clean_alt = " ".join(alt.split()).replace("[", "(").replace("]", ")")
-    return f"(image: {clean_alt})" if clean_alt else "(image)"
-
-
-def _count_preceding_backslashes(text: str, index: int) -> int:
-    count = 0
-    pos = index - 1
-    while pos >= 0 and text[pos] == "\\":
-        count += 1
-        pos -= 1
-    return count
-
-
-def _find_closing_bracket(text: str, open_index: int) -> int:
-    """Find the matching ']' for '[' at open_index, or return -1."""
-    depth = 1
-    pos = open_index + 1
-    n = len(text)
-    while pos < n:
-        ch = text[pos]
-        if ch == "\\" and pos + 1 < n:
-            pos += 2
-            continue
-        if ch == "[":
-            depth += 1
-        elif ch == "]":
-            depth -= 1
-            if depth == 0:
-                return pos
-        pos += 1
-    return -1
-
-
-def _find_inline_dest_end(text: str, open_paren: int) -> int:
-    """Find the matching ')' for an inline Markdown image destination, or return -1."""
-    depth = 1
-    pos = open_paren + 1
-    n = len(text)
-    in_angle = False
-    quote: str | None = None
-    while pos < n:
-        ch = text[pos]
-        if ch == "\\" and pos + 1 < n:
-            pos += 2
-            continue
-        if quote is not None:
-            if ch == quote:
-                quote = None
-            pos += 1
-            continue
-        if in_angle:
-            if ch in {">", "\n"}:
-                in_angle = False
-            pos += 1
-            continue
-        if ch == "<" and depth == 1:
-            in_angle = True
-        elif ch in {'"', "'"} and depth == 1 and pos > open_paren + 1 and text[pos - 1].isspace():
-            quote = ch
-        elif ch == "(":
-            depth += 1
-        elif ch == ")":
-            depth -= 1
-            if depth == 0:
-                return pos
-        pos += 1
-    return -1
-
-
-def _strip_markdown_images(text: str, defined_refs: set[str] | None = None) -> str:
-    """Turn inline and reference-style Markdown images into plain text; keep ordinary links."""
-    if "![" not in text:
-        return text
-    if defined_refs is None:
-        defined_refs = {" ".join(m.group(1).split()).lower() for m in _REF_DEF_RE.finditer(text)}
-
-    out: list[str] = []
-    pos = 0
-    n = len(text)
-    while pos < n:
-        if (
-            text[pos] == "!"
-            and pos + 1 < n
-            and text[pos + 1] == "["
-            and _count_preceding_backslashes(text, pos) % 2 == 0
-        ):
-            close_alt = _find_closing_bracket(text, pos + 1)
-            if close_alt != -1:
-                raw_alt = text[pos + 2 : close_alt]
-                alt = _strip_markdown_images(raw_alt, defined_refs)
-                after = close_alt + 1
-
-                if after < n and text[after] == "(":
-                    close_dest = _find_inline_dest_end(text, after)
-                    if close_dest != -1:
-                        out.append(_plain_image_text(alt))
-                        pos = close_dest + 1
-                        continue
-
-                if after < n and text[after] == "[":
-                    close_ref = _find_closing_bracket(text, after)
-                    if close_ref != -1:
-                        out.append(_plain_image_text(alt))
-                        pos = close_ref + 1
-                        continue
-
-                norm_alt = " ".join(raw_alt.split()).lower()
-                if norm_alt and norm_alt in defined_refs:
-                    out.append(_plain_image_text(alt))
-                    pos = close_alt + 1
-                    continue
-
-        out.append(text[pos])
-        pos += 1
-
-    return "".join(out)
 
 
 def _format_heading_as_bold(heading_text: str) -> str:
@@ -286,8 +165,8 @@ def _demote_markdown_headings(text: str) -> str:
 
 
 def _prepare_answer_markdown(text: str) -> str:
-    """Neutralize Markdown images and demote headings before rendering untrusted answer text."""
-    return _demote_markdown_headings(_strip_markdown_images(text))
+    """Demote Markdown headings and neutralize images before rendering untrusted answer text."""
+    return _demote_markdown_headings(text).replace("![", r"!\[")
 
 
 def _format_timestamp(iso_value: Any) -> str:
@@ -751,7 +630,7 @@ def _render_prediction_and_factors(task: dict[str, Any]) -> None:
         if isinstance(judge, dict):
             prob = judge.get("probability")
             if isinstance(prob, (int, float)) and not isinstance(prob, bool):
-                st.caption(f"Judge estimated defect probability: {prob * 100:.1f}%")
+                st.caption(f"Judge estimate that a human should review this: {prob * 100:.1f}%")
             if judge.get("reason"):
                 st.text(f"Judge note: {judge['reason']}")
 
@@ -1184,4 +1063,5 @@ def main() -> None:
         render_history_tab(health_error)
 
 
-main()
+if __name__ == "__main__":
+    main()

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from copy import deepcopy
+import importlib.util
 from pathlib import Path
 import sys
 import types
@@ -467,14 +468,71 @@ def test_answer_strips_images_demotes_headings_and_keeps_links(fake_api: FakeApi
     assert "## Summary" not in review_md
     assert "### Action items" not in review_md
     assert "![" not in review_md
-    assert "https://evil.example/pixel.gif" not in review_md
-    assert "https://evil.example/pic.png" not in review_md
-    assert "(image)" in review_md
-    assert "(image: diagram)" in review_md
-    assert "(image: badge)" in review_md
-    assert "(image: logo)" in review_md
+    assert r"!\[](https://evil.example/pixel.gif)" in review_md
+    assert r'!\[diagram](https://evil.example/pic.png "t")' in review_md
+    assert r"!\[badge][img]" in review_md
+    assert r"!\[logo]" in review_md
     assert "[Eng Practices](https://google.github.io/eng-practices/)" in review_md
     assert "[Guide][ref]" in review_md
+
+
+def _load_app_module() -> types.ModuleType:
+    module = sys.modules.get("riskgate_app")
+    if module is not None:
+        return module
+    spec = importlib.util.spec_from_file_location("riskgate_app", APP_PATH)
+    assert spec is not None and spec.loader is not None
+    module = importlib.util.module_from_spec(spec)
+    sys.modules[spec.name] = module
+    try:
+        spec.loader.exec_module(module)
+    except BaseException:
+        sys.modules.pop(spec.name, None)
+        raise
+    return module
+
+
+def _has_image_token(tokens: list[Any] | None) -> bool:
+    for token in tokens or ():
+        if token.type == "image" or _has_image_token(token.children):
+            return True
+    return False
+
+
+@pytest.mark.parametrize(
+    ("payload", "expect_image_before"),
+    [
+        pytest.param("![alt](https://evil.example/a.png)", True, id="inline"),
+        pytest.param('![alt](https://evil.example/a.png "title")', True, id="inline-title"),
+        pytest.param("![alt][ref]\n\n[ref]: https://evil.example/a.png", True, id="reference"),
+        pytest.param("![alt][]\n\n[alt]: https://evil.example/a.png", True, id="collapsed-ref"),
+        pytest.param("![alt]\n\n[alt]: https://evil.example/a.png", True, id="shortcut-ref"),
+        pytest.param("![`a]b`](https://evil.example/a.png)", True, id="code-span-bracket-in-alt"),
+        pytest.param("![ref]\n\n> [ref]: https://evil.example/a.png", True, id="ref-def-in-blockquote"),
+        pytest.param("![ref]\n\n- [ref]: https://evil.example/a.png", True, id="ref-def-in-list"),
+        pytest.param("[![alt](https://evil.example/a.png)](https://example.com)", True, id="image-in-link"),
+        pytest.param("## ![alt](https://evil.example/a.png)", True, id="image-in-heading"),
+        pytest.param(r"\![a](u)", False, id="escaped-bang"),
+        pytest.param(r"\\![a](u)", True, id="escaped-backslash-before-image"),
+        pytest.param(
+            "![outer ![inner](https://evil.example/in.png)](https://evil.example/out.png)",
+            True,
+            id="nested-image-in-alt",
+        ),
+    ],
+)
+def test_prepare_answer_markdown_blocks_commonmark_images(
+    payload: str, expect_image_before: bool
+) -> None:
+    markdown_it = pytest.importorskip("markdown_it")
+    parser = markdown_it.MarkdownIt("commonmark")
+    app = _load_app_module()
+
+    assert _has_image_token(parser.parse(payload)) is expect_image_before
+
+    result = app._prepare_answer_markdown(payload)
+    assert "![" not in result
+    assert not _has_image_token(parser.parse(result))
 
 
 def test_approval_403_shows_message_clears_token_and_allows_retry(fake_api: FakeApi) -> None:
