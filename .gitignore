@@ -21,14 +21,9 @@ papers/**/*.pdf
 # Local tool settings
 .claude/
 
-# Personal planning notes (kept local only)
-SWE402_*.md
-
 # Model artifacts are rebuilt by the notebooks
 models/*.joblib
 
-# Moodle course materials (lecturer's copyright, local only)
-course_materials/
 .ego/
 
 # Session handoff notes (local only)

@@ -27,7 +27,7 @@ Every model runs with the provider's default settings, because current models re
 
 ## Rules
 - A call that fails because of a rate limit, a timeout or a server error is an availability failure. It is counted separately and is not a wrong answer.
-- With 10 questions, a difference of 1 or 2 questions counts as a tie. Between tied small models, the default is chosen by cost, speed and whether a marker can run it with a free key.
+- With 10 questions, a difference of 1 or 2 questions counts as a tie. Between tied small models, the default is chosen by cost, speed and whether other people can run it with a free key.
 - The gray-zone judge has no correct label here. Its probabilities are reported, not scored.
 - The risk zone comes from the trained classifier in code, so no language model can change it.
 
