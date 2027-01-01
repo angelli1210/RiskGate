@@ -58,7 +58,7 @@ flowchart TB
     IssueTool --> GitHubAPI
 ```
 
-The agent calls `POST /predict` instead of loading the model directly so the UI and the agent share one scoring code path.
+The agent calls `POST /predict` instead of loading the model directly, so the agent and direct API users share one scoring code path. The web UI sends its requests to `POST /agent`.
 
 ## Run it
 
@@ -169,7 +169,7 @@ python eval/rag_eval.py --answers
 | `eval/` | `rag_eval.py`, `llm_compare.py`, `grade_page.py` (local page for blind grading), question files, and result folders. |
 | `frontend/` | Streamlit web UI and frontend `Dockerfile`. |
 | `models/` | Saved logistic regression model bundle (`riskgate_model.joblib`). |
-| `notebooks/` | Data analysis, training, and calibration notebooks. |
+| [`notebooks/`](notebooks/riskgate_notebook.ipynb) | One notebook with data preparation, analysis, model training, and calibration, including all outputs. |
 | `scripts/` | Helper scripts, including document fetching (`fetch_rag_docs.py`). |
 | `tests/` | Automated tests (`pytest tests`). |
 
